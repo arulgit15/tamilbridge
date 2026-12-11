@@ -113,6 +113,11 @@ def render_carousel(lesson: dict[str, Any], lang_code: str, out_dir: str, slot_n
     examples = lesson.get("example_sentences") or []
     dialogue = lesson.get("short_dialogue") or []
 
+    tamil_str = str(loc.get("tamil_script", ""))
+    phon_str = str(loc.get("pronunciation_guide", ""))
+    tamil_px = "44px" if len(tamil_str) > 26 else ("52px" if len(tamil_str) > 16 else "60px")
+    phon_px = "25px" if len(phon_str) > 48 else "30px"
+    title_px = "42px" if len(str(onscreen.get("hook", ""))) > 48 else "48px"
     ex0 = examples[0] if examples else {"tamil": loc.get("tamil_script", ""), "transliteration": "", "english": lesson.get("english_meaning", "")}
     dlg_html = "".join(
         f"<div style='margin-bottom:14px;'><b>{html.escape(d.get('speaker',''))}:</b> "
@@ -124,9 +129,9 @@ def render_carousel(lesson: dict[str, Any], lang_code: str, out_dir: str, slot_n
     slides = [
         f"""<div class='card'>
           <div class='kicker'>BEGINNER SPOKEN TAMIL</div>
-          <div class='title'>{html.escape(str(onscreen.get('hook', loc.get('localized_title', ''))))}</div>
-          <div class='tamil'>{html.escape(str(loc.get('tamil_script', '')))}</div>
-          <div class='phonetic'>{html.escape(str(loc.get('pronunciation_guide', '')))}</div>
+          <div class='title' style='font-size:{title_px};line-height:1.3;'>{html.escape(str(onscreen.get('hook', loc.get('localized_title', ''))))}</div>
+          <div class='tamil' style='font-size:{tamil_px};line-height:1.4;'>{html.escape(tamil_str)}</div>
+          <div class='phonetic' style='font-size:{phon_px};line-height:1.45;'>{html.escape(phon_str)}</div>
         </div>
         <div class='cta-box'>SWIPE TO LEARN & PRACTICE →</div>""",
         f"""<div class='card'>
