@@ -65,7 +65,8 @@ def _slide_html(
   .card {{
     background: {card_bg}; border: 2px solid {border};
     border-left: 12px solid {brand_col}; border-radius: 24px;
-    padding: 44px; display: flex; flex-direction: column; gap: 22px;
+    padding: 40px; display: flex; flex-direction: column; gap: 20px;
+    max-height: 920px; overflow: hidden;
   }}
   .kicker {{ font-size: 22px; font-weight: 800; color: #E6A817; letter-spacing: 1.5px; text-transform: uppercase; }}
   .title {{ font-size: 50px; font-weight: 800; line-height: 1.25; color: {ink}; }}

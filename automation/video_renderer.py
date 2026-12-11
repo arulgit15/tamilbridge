@@ -91,6 +91,9 @@ def _build_beat_html(
     progress_pct = int(((beat_idx + 1) / total_beats) * 100)
 
     is_dark = style_variant == "dark_quiz"
+    tamil_size = "56px" if len(hero_tamil) > 24 else "70px"
+    explain_size = "25px" if len(explanation) > 135 else "30px"
+    sub_size = "27px" if len(subtitle_line) > 65 else "33px"
     bg_page = "#161B18" if is_dark else "#FAF7F2"
     border_col = "#2E3631" if is_dark else "#E5E0D8"
     card_bg = "#1F2622" if is_dark else "#FFFFFF"
@@ -220,18 +223,19 @@ def _build_beat_html(
     position: absolute; top: 310px; left: 72px; right: 72px; height: 860px;
     background: {card_bg}; border: 2px solid {border_col};
     border-left: 14px solid {card_accent}; border-radius: 32px;
-    padding: 58px 54px; display: flex; flex-direction: column; justify-content: center; gap: 30px;
+    padding: 50px 52px; display: flex; flex-direction: column; justify-content: center; gap: 24px;
+    overflow: hidden;
   }}
   .pill-tag {{
     align-self: flex-start; background: #F4EFE6; color: #146C78;
     padding: 10px 22px; border-radius: 12px; font-size: 24px; font-weight: 700; letter-spacing: 1px;
   }}
   .hook-big {{ font-size: 54px; line-height: 1.25; font-weight: 800; color: {ink_col}; }}
-  .tamil-hero {{ font-size: 72px; line-height: 1.35; font-weight: 800; color: {tamil_col}; padding: 12px 0; }}
-  .phonetic {{ font-size: 33px; line-height: 1.4; font-weight: 600; color: #146C78; }}
+  .tamil-hero {{ font-size: {tamil_size}; line-height: 1.32; font-weight: 800; color: {tamil_col}; padding: 8px 0; }}
+  .phonetic {{ font-size: 32px; line-height: 1.38; font-weight: 600; color: #146C78; }}
   .explain-box {{
-    font-size: 31px; line-height: 1.5; color: #363D38;
-    background: #FAF7F2; padding: 24px 28px; border-radius: 20px;
+    font-size: {explain_size}; line-height: 1.45; color: #363D38;
+    background: #FAF7F2; padding: 22px 26px; border-radius: 20px;
   }}
   .example-card {{
     font-size: 36px; line-height: 1.45; font-weight: 700; color: #161B18;
@@ -255,10 +259,10 @@ def _build_beat_html(
     font-size: 32px; font-weight: 700; text-align: center;
   }}
   .subtitle-box {{
-    position: absolute; top: 1215px; left: 72px; right: 72px;
+    position: absolute; top: 1215px; left: 72px; right: 72px; max-height: 225px; overflow: hidden;
     background: {sub_bg}; color: #FAF7F2;
-    padding: 28px 36px; border-radius: 24px;
-    font-size: 34px; line-height: 1.4; font-weight: 600; text-align: center;
+    padding: 24px 34px; border-radius: 24px;
+    font-size: {sub_size}; line-height: 1.38; font-weight: 600; text-align: center;
   }}
   .progress-wrap {{
     position: absolute; top: 1475px; left: 72px; right: 72px;
