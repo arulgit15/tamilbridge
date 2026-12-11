@@ -57,13 +57,18 @@ def localize_master_via_gemini(master: dict[str, Any], target_lang: str, qa_feed
 Localize this master Tamil lesson into {target_lang} ({lang_label}):
 {json.dumps({k: v for k, v in master.items() if k != 'localizations'}, ensure_ascii=False, indent=2)}
 {feedback_note}
+IMPORTANT GROWTH RULES:
+- Do NOT mention any PDF or link-in-bio download.
+- End with a comment-first & save-first CTA in {lang_label} (e.g. ask viewers to comment their answer or comment their language for Part 2, and save the post).
+- Make the hook curiosity-driven so viewers watch to the end.
+
 Return STRICT JSON for ONLY this localization object:
 {{
   "localized_title": "...",
   "natural_explanation": "...",
   "tamil_script": "{master['tamil_script']}",
   "pronunciation_guide": "...",
-  "voiceover_script": "20-30s spoken hook, Tamil pronunciation cue, explanation, example, 2s recall quiz, CTA",
+  "voiceover_script": "20-30s spoken hook, Tamil pronunciation cue, explanation, example, 2s recall quiz, comment+save CTA",
   "onscreen_text": {{
     "hook": "<= 70 chars scroll-stopping hook in {lang_label}",
     "hero_tamil": "{master['tamil_script']}",
@@ -77,9 +82,9 @@ Return STRICT JSON for ONLY this localization object:
     {{"start": 9.0, "end": 14.0, "text": "..."}},
     {{"start": 14.0, "end": 19.0, "text": "..."}}
   ],
-  "caption": "SEO line 1 hook + value bullets + engagement question + PDF/follow CTA",
+  "caption": "SEO line 1 searchable hook + value bullets + engagement question + comment-for-Part-2 & save CTA (NO PDF mention)",
   "keywords_hashtags": ["#LearnTamil", "#SpokenTamil", "..."],
-  "cta": "...",
+  "cta": "Save this & comment your answer below!",
   "quiz_prompt": "...",
   "reel_production_instructions": "..."
 }}
@@ -92,16 +97,24 @@ def obtain_verified_lesson(
     target_lang: str,
     day_index: int = 0,
     allow_offline_deterministic: bool = True,
+    used_pairs: set[tuple[str, str]] | None = None,
 ) -> tuple[dict[str, Any], QAResult]:
     """
-    Pick a lesson from the 31-lesson catalog; auto-localize via Gemini if needed
+    Pick a non-duplicate lesson from the 31-lesson catalog; auto-localize via Gemini if needed
     and enforce Strict QA (up to 3 attempts).
     """
     all_lessons = load_seeded_lessons()
     if not all_lessons:
         raise RuntimeError("No curriculum lessons found in curriculum/.")
 
-    candidate = all_lessons[(day_index + slot_num - 1) % len(all_lessons)]
+    used = used_pairs or set()
+    start_idx = (day_index + slot_num - 1) % len(all_lessons)
+    candidate = all_lessons[start_idx]
+    for offset in range(len(all_lessons)):
+        probe = all_lessons[(start_idx + offset) % len(all_lessons)]
+        if (probe["lesson_id"], target_lang) not in used:
+            candidate = probe
+            break
 
     # 1) Already has cached localization for target_lang
     if target_lang in (candidate.get("localizations") or {}):

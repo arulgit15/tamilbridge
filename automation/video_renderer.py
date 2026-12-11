@@ -352,7 +352,7 @@ def render_reel_video(
         "-i",
         audio_path,
         "-vf",
-        "fps=30,format=yuv420p",
+        "fps=30,scale=1134:2016,crop=1080:1920:'(iw-ow)/2+18*sin(t*0.7)':'(ih-oh)/2+14*cos(t*0.5)',format=yuv420p",
         "-c:v",
         "libx264",
         "-preset",

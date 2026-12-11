@@ -36,12 +36,42 @@ SLOT_FORMAT = {
 LANG_ROTATION = ["en", "ms", "fr", "de", "ja", "ko", "si"]
 
 
+SLOT_LANG_POOLS = {
+    1: ["ja", "ko", "ms"],          # 09:00 AM IST -> Tokyo/Seoul/KL midday
+    2: ["en"],                      # 12:30 PM IST -> Global EN + EU morning
+    3: ["fr", "de", "si", "ms"],    # 03:30 PM IST -> EU late morning + LK/MY afternoon
+    4: ["en", "fr", "de", "si"],    # 06:30 PM IST -> US morning + EU afternoon + LK evening
+    5: ["si", "en", "fr", "de"],    # 09:00 PM IST -> LK prime time + US/EU daytime
+}
+
+
 def pick_language(slot_num: int, day_index: int, override: str | None) -> str:
     if override:
         return override
-    if slot_num == 2:
-        return "en"
-    return LANG_ROTATION[(day_index + slot_num) % len(LANG_ROTATION)]
+    pool = SLOT_LANG_POOLS.get(slot_num, LANG_ROTATION)
+    return pool[day_index % len(pool)]
+
+
+def fetch_recent_used_pairs() -> set[tuple[str, str]]:
+    """Fetch recently published (lesson_id, language_code) pairs from Google Sheet to prevent duplicates."""
+    webhook = os.environ.get("APPS_SCRIPT_WEBHOOK_URL", "").strip()
+    if not webhook:
+        return set()
+    try:
+        r = requests.get(webhook, timeout=15)
+        if not r.ok:
+            return set()
+        runs = r.json().get("runs") or []
+        used: set[tuple[str, str]] = set()
+        for row in runs:
+            if row.get("Status") == "published":
+                lid = str(row.get("Lesson ID", "")).strip()
+                lang = str(row.get("Language", "")).strip().lower()
+                if lid and lang:
+                    used.add((lid, lang))
+        return used
+    except Exception:
+        return set()
 
 
 def log_run(payload: dict) -> None:
@@ -81,11 +111,13 @@ def main() -> None:
 
     print(f"=== TAMILBRIDGE ZERO-DB PIPELINE | Slot {args.slot} ({fmt}) | Lang={lang} | DryRun={is_dry} ===")
 
+    used_pairs = fetch_recent_used_pairs()
     lesson, qa = obtain_verified_lesson(
         slot_num=args.slot,
         target_lang=lang,
         day_index=day_index,
         allow_offline_deterministic=True,
+        used_pairs=used_pairs,
     )
     lesson_id = lesson.get("lesson_id", "UNKNOWN")
 
