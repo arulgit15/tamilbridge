@@ -47,9 +47,11 @@ def pick_language(slot_num: int, day_index: int, override: str | None) -> str:
 def log_run(payload: dict) -> None:
     webhook = os.environ.get("APPS_SCRIPT_WEBHOOK_URL", "").strip()
     if not webhook:
+        print("[WARN] APPS_SCRIPT_WEBHOOK_URL is not set; skipping Google Sheet log.")
         return
     try:
-        requests.post(webhook, json={"type": "upload_log", **payload}, timeout=15)
+        resp = requests.post(webhook, json={"type": "upload_log", **payload}, timeout=15)
+        print(f"[SHEET LOG] HTTP {resp.status_code} | {resp.text[:120]}")
     except Exception as exc:
         print(f"[WARN] Apps Script webhook log failed: {exc}")
 
