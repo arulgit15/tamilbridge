@@ -167,14 +167,18 @@ def publish_reel(video_url: str, caption: str) -> dict[str, str]:
         data={"file_url": video_url, "description": caption, "access_token": token},
         timeout=60,
     )
-    fb_pub.raise_for_status()
-    fb_id = fb_pub.json().get("id", "")
+    if fb_pub.ok:
+        fb_id = fb_pub.json().get("id", "")
+        fb_url = f"https://www.facebook.com/{fb_id}"
+    else:
+        print(f"[WARN] Facebook Page video publish failed ({fb_pub.status_code}): {fb_pub.text}")
+        fb_id, fb_url = "", ""
 
     return {
         "ig_post_id": ig_media_id,
         "ig_post_url": f"https://www.instagram.com/reel/{ig_media_id}/",
         "fb_post_id": fb_id,
-        "fb_post_url": f"https://www.facebook.com/{fb_id}",
+        "fb_post_url": fb_url,
     }
 
 
@@ -216,27 +220,36 @@ def publish_carousel(image_urls: list[str], caption: str) -> dict[str, str]:
     ig_pub.raise_for_status()
     ig_media_id = ig_pub.json()["id"]
 
+    fb_id, fb_url = "", ""
     attached_media = []
+    fb_ok = True
     for url in image_urls:
         p = requests.post(
             f"{GRAPH_BASE}/{page_id}/photos",
             data={"url": url, "published": "false", "access_token": token},
             timeout=60,
         )
-        p.raise_for_status()
+        if not p.ok:
+            print(f"[WARN] Facebook Page photo upload failed ({p.status_code}): {p.text}")
+            fb_ok = False
+            break
         attached_media.append({"media_fbid": p.json()["id"]})
 
-    fb_pub = requests.post(
-        f"{GRAPH_BASE}/{page_id}/feed",
-        json={"message": caption, "attached_media": attached_media, "access_token": token},
-        timeout=60,
-    )
-    fb_pub.raise_for_status()
-    fb_id = fb_pub.json().get("id", "")
+    if fb_ok and attached_media:
+        fb_pub = requests.post(
+            f"{GRAPH_BASE}/{page_id}/feed",
+            json={"message": caption, "attached_media": attached_media, "access_token": token},
+            timeout=60,
+        )
+        if fb_pub.ok:
+            fb_id = fb_pub.json().get("id", "")
+            fb_url = f"https://www.facebook.com/{fb_id}"
+        else:
+            print(f"[WARN] Facebook Page feed publish failed ({fb_pub.status_code}): {fb_pub.text}")
 
     return {
         "ig_post_id": ig_media_id,
         "ig_post_url": f"https://www.instagram.com/p/{ig_media_id}/",
         "fb_post_id": fb_id,
-        "fb_post_url": f"https://www.facebook.com/{fb_id}",
+        "fb_post_url": fb_url,
     }
