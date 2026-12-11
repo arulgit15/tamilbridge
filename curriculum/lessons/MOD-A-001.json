@@ -1,0 +1,210 @@
+{
+  "lesson_id": "MOD-A-001",
+  "module": "A",
+  "topic": "Short vs. Long Vowels Change Everything",
+  "learning_objective": "Distinguish short 'a' (அ) from long 'aa' (ஆ) in spoken Tamil so you don't accidentally say the wrong word.",
+  "tamil_phrase": "படம் vs பாடம்",
+  "tamil_script": "படம் (pa-dam) vs பாடம் (paa-dam)",
+  "transliteration": "pa-ḍam (picture/movie) vs paa-ḍam (lesson)",
+  "english_meaning": "Movie/Picture vs Lesson",
+  "spoken_equivalent": "படம் (paḍam) / பாடம் (paaḍam) — spoken length stays strictly distinct!",
+  "formal_equivalent": "Identical in formal and spoken Tamil.",
+  "regional_variations": "Vowel length contrast (short vs. long) is identical across Indian Tamil, Sri Lankan Tamil, and Malaysian/Singaporean Tamil.",
+  "example_sentences": [
+    {
+      "tamil": "இன்னைக்கு ஒரு நல்ல படம் பாத்தேன்.",
+      "transliteration": "in-naik-ku o-ru nal-la pa-ḍam paa-thēn",
+      "english": "I watched a good movie today."
+    },
+    {
+      "tamil": "இன்னைக்கு ஒரு தமிழ் பாடம் படிச்சேன்.",
+      "transliteration": "in-naik-ku o-ru ta-miḻ paa-ḍam pa-ḍich-chēn",
+      "english": "I studied a Tamil lesson today."
+    }
+  ],
+  "short_dialogue": [
+    { "speaker": "A", "tamil": "என்ன பண்றீங்க?", "transliteration": "en-na paṇ-ṟīṅ-ga?", "english": "What are you doing?" },
+    { "speaker": "B", "tamil": "தமிழ் பாடம் படிக்கிறேன். அப்புறம் படம் பாக்கலாம்!", "transliteration": "ta-miḻ paa-ḍam pa-ḍik-ki-ṟēn. ap-pu-ṟam pa-ḍam paak-ka-laam!", "english": "I'm studying a Tamil lesson. Later we can watch a movie!" }
+  ],
+  "pronunciation_guidance": "Hold 'பா' (paa) for roughly twice the duration of 'ப' (pa). Don't change the pitch—just hold the open 'ah' vowel longer.",
+  "common_mistakes": "English, French, and Sinhala beginners often rush long vowels when speaking fast, turning 'paa-ḍam' (lesson) into 'pa-ḍam' (movie).",
+  "practice_question": "Which word means 'lesson': படம் (pa-ḍam) or பாடம் (paa-dam)?",
+  "answer_key": "பாடம் (paa-dam) with the long 'aa' vowel means 'lesson'; படம் (pa-ḍam) means 'picture/movie'.",
+  "localizations": {
+    "en": {
+      "localized_title": "One Extra Beat Changes the Whole Word in Tamil",
+      "natural_explanation": "In English, stretching a vowel sounds dramatic; in Tamil, stretching a vowel creates a completely different word. Short 'pa-dam' means movie, while holding the 'aa' makes 'paa-dam'—lesson.",
+      "tamil_script": "படம் vs பாடம்",
+      "pronunciation_guide": "pa-ḍam (quick 'u' in cup) vs paa-ḍam (long 'aa' in father)",
+      "voiceover_script": "In Tamil, holding a vowel for half a second longer changes the whole word! Listen: பாடம் (paa-dam) means lesson, but படம் (pa-dam) means movie. Say both out loud right now: படம்... பாடம். Quick test: if you tell a friend 'naan paa-dam paathen', did you watch a movie or study? Drop your answer below and save this!",
+      "onscreen_text": {
+        "hook": "1 Vowel Beat = A Different Word",
+        "hero_tamil": "படம் vs பாடம்",
+        "phonetic": "pa-ḍam (Movie) • paa-ḍam (Lesson)",
+        "example": "தமிழ் பாடம் (Tamil Lesson)",
+        "quiz": "Which one means LESSON?"
+      },
+      "subtitles": [
+        { "start": 0.0, "end": 3.5, "text": "In Tamil, holding a vowel half a second longer changes the whole word." },
+        { "start": 3.5, "end": 8.0, "text": "படம் (pa-dam) = Movie. பாடம் (paa-dam) = Lesson." },
+        { "start": 8.0, "end": 13.0, "text": "Repeat after me: படம் ... பாடம்." },
+        { "start": 13.0, "end": 18.0, "text": "Quiz: Which word means LESSON? Comment below!" }
+      ],
+      "caption": "Why stretching one vowel in Tamil changes the entire meaning 👇\n\n• படம் (pa-ḍam) = Picture / Movie\n• பாடம் (paa-dam) = Lesson\n\nEnglish speakers often rush long vowels in fast speech—slow down just 0.5 seconds on 'paa' and locals will understand you immediately.\n\nComment 'LESSON' or 'MOVIE' to test yourself! Save this for your Tamil pronunciation practice.",
+      "keywords_hashtags": ["#LearnTamil", "#SpokenTamil", "#TamilPronunciation", "#TamilForBeginners", "#TamilBridge"],
+      "cta": "Save this post & comment your answer below!",
+      "quiz_prompt": "How do you say 'Tamil lesson' in spoken Tamil?",
+      "reel_production_instructions": "Format: 9:16 Reel (18s). Beat 1 (0-3.5s): Split card comparing short vs long bar. Beat 2 (3.5-8s): Highlight 'ப' vs 'பா' in Terracotta #C84B31 with length wave bar (1x vs 2x). Beat 3 (8-13s): Pause prompt for listener repeat. Beat 4 (13-18s): Quiz countdown + Save CTA."
+    },
+    "ms": {
+      "localized_title": "Panjangkan Satu Bunyi Vokal, Terus Lain Maksud dalam Bahasa Tamil!",
+      "natural_explanation": "Dalam Bahasa Melayu, bunyi 'a' pendek atau panjang tidak ubah maksud perkataan. Tetapi dalam Bahasa Tamil, 'pa-dam' bermaksud filem/gambar, manakala 'paa-dam' (tarik bunyi 'aa') bermaksud pelajaran!",
+      "tamil_script": "படம் vs பாடம்",
+      "pronunciation_guide": "pa-ḍam (pendek, laju) vs paa-ḍam (tarik 'aa' 2 harakat)",
+      "voiceover_script": "Dalam Bahasa Tamil, kalau awak tarik satu huruf vokal lebih panjang, terus jadi perkataan lain! Dengar ni: படம் (pa-dam) maksudnya filem. பாடம் (paa-dam) maksudnya pelajaran. Cuba sebut: படம்... பாடம். Kuiz cepat: yang mana satu bermaksud 'pelajaran'? Komen di bawah dan simpan video ni!",
+      "onscreen_text": {
+        "hook": "1 Bunyi Panjang = Maksud Lain!",
+        "hero_tamil": "படம் vs பாடம்",
+        "phonetic": "pa-ḍam (Filem) • paa-ḍam (Pelajaran)",
+        "example": "தமிழ் பாடம் (Pelajaran Tamil)",
+        "quiz": "Yang mana bermaksud PELAJARAN?"
+      },
+      "subtitles": [
+        { "start": 0.0, "end": 4.0, "text": "Dalam Tamil, tarik vokal lebih panjang terus tukar maksud!" },
+        { "start": 4.0, "end": 8.5, "text": "படம் (pa-dam) = Filem. பாடம் (paa-dam) = Pelajaran." },
+        { "start": 8.5, "end": 13.0, "text": "Cuba sebut: படம் ... பாடம்." },
+        { "start": 13.0, "end": 18.0, "text": "Kuiz: Mana satu maksudnya PELAJARAN? Komen sekarang!" }
+      ],
+      "caption": "Jangan keliru antara 'filem' dan 'pelajaran' dalam Bahasa Tamil! 🇲🇾\n\n• படம் (pa-dam) = Gambar / Filem\n• பாடம் (paa-dam) = Pelajaran\n\nTip mudah: tahan bunyi 'paa' selama 2 harakat.\n\nKomen jawapan anda & simpan pos ini untuk ulang kaji harian!",
+      "keywords_hashtags": ["#BelajarBahasaTamil", "#BahasaTamil", "#TamilMalaysia", "#TamilMudah", "#TamilBridge"],
+      "cta": "Simpan video ini & komen jawapan anda!",
+      "quiz_prompt": "Apakah maksud 'பாடம்' (paa-dam)?",
+      "reel_production_instructions": "9:16 Reel (18s). Malay badge pill '🇲🇾 BM → தமிழ்'. Visual length meter showing '1x' vs '2x'. Native Malay edge-tts voiceover + ta-IN pronunciation clip."
+    },
+    "fr": {
+      "localized_title": "En tamoul, allonger une voyelle change complètement le mot !",
+      "natural_explanation": "En français, on ne distingue pas vraiment les voyelles courtes et longues. En tamoul, c'est essentiel : « pa-dam » signifie film ou image, tandis que « paa-dam » (en tenant le 'a') signifie leçon !",
+      "tamil_script": "படம் vs பாடம்",
+      "pronunciation_guide": "pa-dam (bref) vs paa-dam (le 'a' tenu deux fois plus longtemps)",
+      "voiceover_script": "En tamoul, tenir une voyelle une demi-seconde de plus change tout le mot ! Écoutez : படம் (pa-dam) veut dire film. பாடம் (paa-dam) veut dire leçon. Répétez à voix haute : படம்... பாடம். Petit quiz : lequel veut dire « leçon » ? Répondez en commentaire et enregistrez cette vidéo !",
+      "onscreen_text": {
+        "hook": "1 Voyelle Longue = Un Autre Mot",
+        "hero_tamil": "படம் vs பாடம்",
+        "phonetic": "pa-dam (Film) • paa-dam (Leçon)",
+        "example": "தமிழ் பாடம் (Leçon de tamoul)",
+        "quiz": "Lequel veut dire LEÇON ?"
+      },
+      "subtitles": [
+        { "start": 0.0, "end": 4.0, "text": "En tamoul, allonger une voyelle change totalement le sens." },
+        { "start": 4.0, "end": 8.5, "text": "படம் (pa-dam) = Film. பாடம் (paa-dam) = Leçon." },
+        { "start": 8.5, "end": 13.0, "text": "Répétez : படம் ... பாடம்." },
+        { "start": 13.0, "end": 18.0, "text": "Quiz : lequel signifie LEÇON ? Dites-le en commentaire !" }
+      ],
+      "caption": "Le piège classique des francophones en tamoul : la durée des voyelles ! 🇫🇷\n\n• படம் (pa-dam) = Film / Image\n• பாடம் (paa-dam) = Leçon\n\nTenez bien le « aa » deux fois plus longtemps sans changer d'intonation.\n\nEnregistrez ce Reel pour réviser et répondez au quiz en commentaire !",
+      "keywords_hashtags": ["#ApprendreLeTamoul", "#TamoulFacile", "#LangueTamoule", "#TamoulDébutant", "#TamilBridge"],
+      "cta": "Enregistrez ce Reel et répondez en commentaire !",
+      "quiz_prompt": "Que signifie « பாடம் » (paa-dam) ?",
+      "reel_production_instructions": "9:16 Reel (18s). French badge '🇫🇷 FR → தமிழ்'. Highlight vowel duration bar."
+    },
+    "de": {
+      "localized_title": "Ein längerer Vokal macht im Tamil ein völlig anderes Wort!",
+      "natural_explanation": "Wie im Deutschen (z. B. Stadt vs. Staat) verändert die Vokallänge im Tamil die Bedeutung komplett: „pa-dam“ heißt Film oder Bild, aber „paa-dam“ mit langem „a“ heißt Lektion!",
+      "tamil_script": "படம் vs பாடம்",
+      "pronunciation_guide": "pa-dam (kurzes a) vs paa-dam (langes aa wie in 'Staat')",
+      "voiceover_script": "Im Tamil ändert eine halbe Sekunde Vokallänge das ganze Wort! Hör zu: படம் (pa-dam) bedeutet Film. பாடம் (paa-dam) bedeutet Lektion. Sprich laut nach: படம்... பாடம். Kurzes Quiz: Welches Wort bedeutet Lektion? Schreib es in die Kommentare und speichere das Video!",
+      "onscreen_text": {
+        "hook": "Kurzes A vs. Langes AA im Tamil",
+        "hero_tamil": "படம் vs பாடம்",
+        "phonetic": "pa-dam (Film) • paa-dam (Lektion)",
+        "example": "தமிழ் பாடம் (Tamil-Lektion)",
+        "quiz": "Welches Wort heißt LEKTION?"
+      },
+      "subtitles": [
+        { "start": 0.0, "end": 4.0, "text": "Im Tamil ändert die Vokallänge die komplette Bedeutung." },
+        { "start": 4.0, "end": 8.5, "text": "படம் (pa-dam) = Film. பாடம் (paa-dam) = Lektion." },
+        { "start": 8.5, "end": 13.0, "text": "Sprich nach: படம் ... பாடம்." },
+        { "start": 13.0, "end": 18.0, "text": "Quiz: Welches Wort heißt LEKTION? Schreib's unten rein!" }
+      ],
+      "caption": "Genau wie „Stadt“ vs. „Staat“ im Deutschen zählt im Tamil jede Vokallänge! 🇩🇪🇨🇭🇦🇹\n\n• படம் (pa-dam) = Film / Bild\n• பாடம் (paa-dam) = Lektion\n\nSpeichere diesen Beitrag zum Üben und schreib deine Antwort ins Kommentarfeld!",
+      "keywords_hashtags": ["#TamilLernen", "#GesprochenesTamil", "#TamilFürAnfänger", "#SprachenLernen", "#TamilBridge"],
+      "cta": "Speichern & Antwort kommentieren!",
+      "quiz_prompt": "Was bedeutet பாடம் (paa-dam)?",
+      "reel_production_instructions": "9:16 Reel (18s). German badge '🇩🇪 DE → தமிழ்'. Show 'Stadt vs Staat' comparison subtly in subtitle."
+    },
+    "ja": {
+      "localized_title": "母音の長さを変えるだけで全く別のタミル語に！",
+      "natural_explanation": "日本語の「おばさん」と「おばあさん」のように、タミル語でも母音の長さが意味を変えます。短い「pa-dam（パダム）」は映画、長い「paa-dam（パーダム）」はレッスンという意味です！",
+      "tamil_script": "படம் vs பாடம்",
+      "pronunciation_guide": "pa-dam（パダム：短く） vs paa-dam（パーダム：「アー」を2拍伸ばす）",
+      "voiceover_script": "タミル語では母音を少し伸ばすだけで全く別の言葉になります！聞いてください：படம்（パダム）は映画。பாடம்（パーダム）はレッスン。声に出して言ってみましょう：படம்... பாடம்。クイズです：「レッスン」はどちら？コメントで教えてくださいね！",
+      "onscreen_text": {
+        "hook": "母音1拍で意味が変わる！",
+        "hero_tamil": "படம் vs பாடம்",
+        "phonetic": "パダム (映画) • パーダム (レッスン)",
+        "example": "தமிழ் பாடம் (タミル語レッスン)",
+        "quiz": "「レッスン」はどっち？"
+      },
+      "subtitles": [
+        { "start": 0.0, "end": 4.0, "text": "日本語の「おばさん／おばあさん」と同じ！長音で意味が変わります。" },
+        { "start": 4.0, "end": 8.5, "text": "படம் (パダム) = 映画 ／ பாடம் (パーダム) = レッスン" },
+        { "start": 8.5, "end": 13.0, "text": "声に出して：படம் ... பாடம்" },
+        { "start": 13.0, "end": 18.0, "text": "クイズ：「レッスン」はどっち？コメントして保存しよう！" }
+      ],
+      "caption": "日本語話者ならすぐ理解できるタミル語のコツ！🇯🇵\n\n• படம் (パダム) = 映画・写真\n• பாடம் (パーダム) = レッスン・授業\n\n長母音「アー」を2拍しっかり伸ばすのがポイントです。\n\n復習用に保存して、クイズの答えをコメントしてください！",
+      "keywords_hashtags": ["#タミル語", "#タミル語学習", "#タミル語初心者", "#語学学習", "#TamilBridge"],
+      "cta": "保存してコメントで答えてね！",
+      "quiz_prompt": "「பாடம்」の意味は何ですか？",
+      "reel_production_instructions": "9:16 Reel (18s). Japanese badge '🇯🇵 JP → தமிழ்'. Ensure Noto Sans JP font."
+    },
+    "ko": {
+      "localized_title": "모음 길이 하나로 완전히 달라지는 타밀어 단어!",
+      "natural_explanation": "타밀어에서는 모음을 짧게 발음하느냐 길게 발음하느냐에 따라 뜻이 완전히 바뀝니다. 짧게 'pa-dam(파담)'은 영화, 길게 'paa-dam(파아담)'은 수업/레슨이라는 뜻이에요!",
+      "tamil_script": "படம் vs பாடம்",
+      "pronunciation_guide": "pa-dam (파담 - 짧게) vs paa-dam (파아담 - '아'를 길게 2박자)",
+      "voiceover_script": "타밀어에서는 모음을 0.5초만 길게 발음해도 완전히 다른 단어가 됩니다! 들어보세요: படம்(파담)은 영화. பாடம்(파아담)은 수업입니다. 따라 해 보세요: படம்... பாடம். 퀴즈: '수업'을 뜻하는 단어는 무엇일까요? 댓글로 남기고 저장해 두세요!",
+      "onscreen_text": {
+        "hook": "모음 길이 = 완전히 다른 뜻!",
+        "hero_tamil": "படம் vs பாடம்",
+        "phonetic": "파담 (영화) • 파아담 (수업)",
+        "example": "தமிழ் பாடம் (타밀어 수업)",
+        "quiz": "'수업'은 어느 쪽일까요?"
+      },
+      "subtitles": [
+        { "start": 0.0, "end": 4.0, "text": "타밀어는 모음 길이에 따라 단어 뜻이 완전히 바뀝니다." },
+        { "start": 4.0, "end": 8.5, "text": "படம் (파담) = 영화 • பாடம் (파아담) = 수업" },
+        { "start": 8.5, "end": 13.0, "text": "따라 해 보세요: படம் ... பாடம்" },
+        { "start": 13.0, "end": 18.0, "text": "퀴즈: '수업'은 어느 단어? 댓글로 맞혀보세요!" }
+      ],
+      "caption": "타밀어 초보자가 가장 먼저 익혀야 할 모음 길이 차이! 🇰🇷\n\n• படம் (파담) = 영화 / 그림\n• பாடம் (파아담) = 수업 / 레슨\n\n'파아' 부분을 두 박자 정도 길게 발음하는 것이 핵심입니다.\n\n저장해 두고 퀴즈 정답을 댓글에 남겨주세요!",
+      "keywords_hashtags": ["#타밀어", "#타밀어공부", "#타밀어기초", "#인도언어", "#TamilBridge"],
+      "cta": "저장하고 댓글로 정답을 맞혀보세요!",
+      "quiz_prompt": "'பாடம்'의 뜻은 무엇인가요?",
+      "reel_production_instructions": "9:16 Reel (18s). Korean badge '🇰🇷 KR → தமிழ்'. Ensure Noto Sans KR font."
+    },
+    "si": {
+      "localized_title": "දෙමළ භාෂාවේ කෙටි සහ දිගු ස්වරයකින් වචනයේ තේරුමම වෙනස් වෙනවා!",
+      "natural_explanation": "සිංහලයේ 'කල' සහ 'කාල' වගේම, දෙමළ භාෂාවේදීත් ස්වරය දිගට හෝ කෙටියෙන් උච්චාරණය කිරීමෙන් තේරුම සම්පූර්ණයෙන්ම වෙනස් වෙනවා. 'පඩම්' (පටම්) යනු චිත්‍රපටය හෝ පින්තූරය, 'පාඩම්' (පාටම්) යනු පාඩම!",
+      "tamil_script": "படம் vs பாடம்",
+      "pronunciation_guide": "pa-ḍam (පඩම් - කෙටි) vs paa-ḍam (පාඩම් - දිගු 'ආ' ශබ්දය)",
+      "voiceover_script": "දෙමළ භාෂාවේ එක අකුරක් දිගට උච්චාරණය කළොත් වචනයේ තේරුමම වෙනස් වෙනවා! අහන්න: படம் (පඩම්) කියන්නේ චිත්‍රපටය. பாடம் (පාඩම්) කියන්නේ පාඩම. හයියෙන් කියලා බලන්න: படம்... பாடம். ප්‍රශ්නයක්: 'පාඩම' කියන්නේ මොන වචනයද? කමෙන්ට් කරලා මේ වීඩියෝව Save කරගන්න!",
+      "onscreen_text": {
+        "hook": "කෙටි හා දිගු ශබ්දයෙන් වෙනස් වෙන තේරුම!",
+        "hero_tamil": "படம் vs பாடம்",
+        "phonetic": "පඩම් (චිත්‍රපටය) • පාඩම් (පාඩම)",
+        "example": "தமிழ் பாடம் (දෙමළ පාඩම)",
+        "quiz": "'පාඩම' කියන්නේ කුමන වචනයද?"
+      },
+      "subtitles": [
+        { "start": 0.0, "end": 4.0, "text": "සිංහල වගේම දෙමළ භාෂාවෙත් දිගු ස්වරයෙන් තේරුම වෙනස් වෙනවා!" },
+        { "start": 4.0, "end": 8.5, "text": "படம் (පඩම්) = චිත්‍රපටය • பாடம் (පාඩම්) = පාඩම" },
+        { "start": 8.5, "end": 13.0, "text": "කියලා බලන්න: படம் ... பாடம்" },
+        { "start": 13.0, "end": 18.0, "text": "ප්‍රශ්නය: 'පාඩම' කියන්නේ මොකක්ද? කමෙන්ට් කරන්න!" }
+      ],
+      "caption": "සිංහල අපිට හරිම ලේසියෙන් තේරුම් ගන්න පුළුවන් දෙමළ රහසක්! 🇱🇰\n\n• படம் (පඩම්) = චිත්‍රපටය / පින්තූරය\n• பாடம் (පාඩම්) = පාඩම\n\nකෙටි 'ප' සහ දිගු 'පා' හරියටම වෙන් කරලා කියන්න.\n\nපිළිතුර කමෙන්ට් කරලා Save කරගන්න!",
+      "keywords_hashtags": ["#දෙමළඉගෙනගමු", "#සිංහලෙන්දෙමළ", "#LearnTamilSriLanka", "#SpokenTamil", "#TamilBridge"],
+      "cta": "වීඩියෝව Save කරලා පිළිතුර කමෙන්ට් කරන්න!",
+      "quiz_prompt": "'பாடம்' යන්නෙහි තේරුම කුමක්ද?",
+      "reel_production_instructions": "9:16 Reel (18s). Sinhala badge '🇱🇰 SI → தமிழ்'. Ensure Noto Sans Sinhala font shaping."
+    }
+  }
+}

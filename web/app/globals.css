@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+:root {
+  --bg-ivory: #faf7f2;
+  --ink-charcoal: #161b18;
+  --brand-terracotta: #c84b31;
+  --brand-teal: #146c78;
+  --brand-gold: #e6a817;
+}
+
+body {
+  background-color: var(--bg-ivory);
+  color: var(--ink-charcoal);
+}

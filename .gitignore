@@ -1,0 +1,19 @@
+# Dependencies & build artifacts
+node_modules/
+.next/
+__pycache__/
+*.pyc
+output/
+*.mp4
+*.mp3
+*.wav
+
+# Secrets
+.env
+.env.local
+.env.*.local
+service-account*.json
+
+# OS
+.DS_Store
+Thumbs.db

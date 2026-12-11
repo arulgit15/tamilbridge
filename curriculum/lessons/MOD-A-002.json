@@ -1,0 +1,202 @@
+{
+  "lesson_id": "MOD-A-002",
+  "module": "A",
+  "topic": "Pronouncing the Iconic ழ (zha) Sound Easily",
+  "learning_objective": "Produce the retroflex approximant 'ழ' (zha) comfortably without tensing up or confusing it with 'ல' (la).",
+  "tamil_phrase": "தமிழ் / பழம்",
+  "tamil_script": "தமிழ் (Ta-miḻ) • பழம் (pa-ḻam)",
+  "transliteration": "ta-miḻ / pa-ḻam",
+  "english_meaning": "Tamil / Fruit",
+  "spoken_equivalent": "In everyday Indian & Sri Lankan speech, many speakers pronounce 'ழ' cleanly as a curled-tongue 'r/l' glide, while some regional dialects soften it toward 'ள' (ḷa) or 'ய' (ya).",
+  "formal_equivalent": "Standard literary Tamil preserves distinct retroflex 'ழ' [ɻ].",
+  "regional_variations": "Educated and clear spoken Tamil across Chennai, Madurai, Jaffna, and Singapore aims for the curled-tongue [ɻ]; casual rural or fast speech in parts of Tamil Nadu may merge it with 'ள' (la) or 'ய' (ya).",
+  "example_sentences": [
+    { "tamil": "நான் தமிழ் பேசுறேன்.", "transliteration": "naan ta-miḻ pē-su-ṟēn", "english": "I speak Tamil." },
+    { "tamil": "இந்த பழம் ரொம்ப இனிப்பா இருக்கு.", "transliteration": "in-da pa-ḻam rom-ba i-nip-paa i-ruk-ku", "english": "This fruit is very sweet." }
+  ],
+  "short_dialogue": [
+    { "speaker": "A", "tamil": "உங்களுக்கு தமிழ் தெரியுமா?", "transliteration": "uṅ-ga-ḷuk-ku ta-miḻ te-ri-yu-maa?", "english": "Do you know Tamil?" },
+    { "speaker": "B", "tamil": "கொஞ்சம் கொஞ்சம் பேசுவேன்!", "transliteration": "koñ-jam koñ-jam pē-su-vēn!", "english": "I speak a little bit!" }
+  ],
+  "pronunciation_guidance": "Say the American English 'r' in 'red' or 'bird'—curl the tip of your tongue gently backward toward the roof of your mouth WITHOUT touching it, and voice a smooth 'zh/r' glide.",
+  "common_mistakes": "Trying to pronounce 'zh' like English 'z' in 'zoo' or 'zh' in 'measure' (which uses the front of the tongue instead of curling the tip back).",
+  "practice_question": "What part of your tongue moves to pronounce ழ (zha): the flat blade near the front teeth, or the tip curled gently backward?",
+  "answer_key": "The tip of your tongue curls gently backward toward the roof of the mouth without touching it.",
+  "localizations": {
+    "en": {
+      "localized_title": "How to Say 'Tamil' Like a Native (The Secret ழ Sound)",
+      "natural_explanation": "Most English speakers say 'Tah-mil' with a flat L, but the last letter in தமிழ் isn't an L—it's ழ (zha)! Think of an American 'r' in 'red': curl the tongue tip slightly back without touching the roof of your mouth.",
+      "tamil_script": "தமிழ் • பழம்",
+      "pronunciation_guide": "ta-miḻ (curl tongue tip back gently, don't touch roof of mouth)",
+      "voiceover_script": "Stop saying 'Tah-mil' with a flat L! The last letter of தமிழ் is the famous ழ sound. Here's the easiest trick: curl your tongue tip gently backward—like an American R—without touching the roof of your mouth: தமிழ்... பழம் (fruit). Try saying 'தமிழ்' out loud right now! Save this drill for daily practice.",
+      "onscreen_text": {
+        "hook": "Why 'Tah-mil' Isn't Quite Right",
+        "hero_tamil": "தமிழ் (ழ)",
+        "phonetic": "Curl tongue tip back • Never touch roof",
+        "example": "பழம் (pa-ḻam = Fruit)",
+        "quiz": "Can you curl the tip on தமிழ்?"
+      },
+      "subtitles": [
+        { "start": 0.0, "end": 4.0, "text": "The last letter of தமிழ் isn't L—it's the iconic ழ (zha) sound!" },
+        { "start": 4.0, "end": 9.0, "text": "Trick: curl your tongue tip backward without touching the roof." },
+        { "start": 9.0, "end": 14.0, "text": "Say it slowly: தமிழ் (Ta-miḻ) ... பழம் (Fruit)." },
+        { "start": 14.0, "end": 19.0, "text": "Save this drill & comment 'DONE' once you try it!" }
+      ],
+      "caption": "How to pronounce the signature Tamil letter ழ (zha) without struggling 👇\n\n1. Start with your tongue relaxed.\n2. Curl just the tip gently backward toward the roof of your mouth.\n3. Don't let it touch—let the sound glide smoothly.\n\nWords to practice: தமிழ் (Tamil) & பழம் (Fruit).\n\nSave this post to train your muscle memory!",
+      "keywords_hashtags": ["#TamilPronunciation", "#LearnTamil", "#SpokenTamil", "#TamilAlphabet", "#TamilBridge"],
+      "cta": "Save this pronunciation drill!",
+      "quiz_prompt": "Does your tongue touch the roof of your mouth on ழ?",
+      "reel_production_instructions": "9:16 Reel (19s). Show clean minimalist tongue-position SVG diagram (tip curled back, gap from palate). Highlight ழ in Turmeric Gold #E6A817."
+    },
+    "ms": {
+      "localized_title": "Cara Mudah Sebut Huruf Unik Bahasa Tamil: ழ (zha)!",
+      "natural_explanation": "Bunyi ழ (zha) tiada dalam Bahasa Melayu—ia bukan 'L' biasa dan bukan 'Z'. Bayangkan anda hendak sebut huruf 'R' gaya Inggeris Amerika sambil melengkungkan hujung lidah sedikit ke belakang tanpa menyentuh lelangit.",
+      "tamil_script": "தமிழ் • பழம்",
+      "pronunciation_guide": "ta-miḻ (lengkungkan hujung lidah ke belakang sedikit tanpa sentuh lelangit)",
+      "voiceover_script": "Ramai sebut 'Tah-mil' guna L biasa, tetapi huruf terakhir dalam தமிழ் ialah bunyi khas ழ! Caranya mudah: lengkungkan hujung lidah ke belakang sedikit tanpa menyentuh lelangit: தமிழ்... பழம் (buah). Cuba sebut sekarang dan simpan video latihan ni!",
+      "onscreen_text": {
+        "hook": "Rahsia Sebut Huruf ழ (zha)",
+        "hero_tamil": "தமிழ் (ழ)",
+        "phonetic": "Lengkung hujung lidah • Jangan sentuh lelangit",
+        "example": "பழம் (pa-ḻam = Buah)",
+        "quiz": "Cuba sebut தமிழ் sekarang!"
+      },
+      "subtitles": [
+        { "start": 0.0, "end": 4.0, "text": "Huruf terakhir தமிழ் ialah bunyi khas ழ, bukan L biasa!" },
+        { "start": 4.0, "end": 9.0, "text": "Tip: lengkungkan hujung lidah ke belakang tanpa sentuh lelangit." },
+        { "start": 9.0, "end": 14.0, "text": "Latihan: தமிழ் (Tamil) ... பழம் (Buah)." },
+        { "start": 14.0, "end": 19.0, "text": "Simpan video ini untuk latihan sebutan anda!" }
+      ],
+      "caption": "Bunyi paling ikonik dalam Bahasa Tamil: ழ (zha) 🇲🇾\n\nTip mudah untuk penutur Bahasa Melayu:\n• Lengkungkan hujung lidah ke belakang sedikit.\n• Pastikan lidah tidak menyentuh lelangit.\n\nPerkataan latihan: தமிழ் (Tamil) & பழம் (Buah).\n\nSimpan pos ini dan cuba sebut hari ini!",
+      "keywords_hashtags": ["#BelajarBahasaTamil", "#SebutanTamil", "#BahasaTamil", "#TamilMudah", "#TamilBridge"],
+      "cta": "Simpan latihan sebutan ini!",
+      "quiz_prompt": "Perlukah lidah menyentuh lelangit semasa menyebut ழ?",
+      "reel_production_instructions": "9:16 Reel (19s). Malay badge '🇲🇾 BM → தமிழ்'."
+    },
+    "fr": {
+      "localized_title": "Comment prononcer le fameux son tamoul ழ (zha) facilement",
+      "natural_explanation": "Ce son n'existe ni en français ni avec notre « R » guttural. Pour faire ழ, oubliez le fond de la gorge : recourbez doucement la pointe de la langue vers l'arrière du palais sans le toucher, comme un « R » américain très doux.",
+      "tamil_script": "தமிழ் • பழம்",
+      "pronunciation_guide": "ta-miḻ (pointe de la langue recourbée vers l'arrière, sans toucher le palais)",
+      "voiceover_script": "Le son le plus célèbre du tamoul est ழ, comme dans தமிழ் ! Ce n'est pas un R français de la gorge : recourbez simplement le bout de la langue vers l'arrière sans toucher le palais : தமிழ்... பழம் (fruit). Essayez à voix haute et enregistrez ce guide !",
+      "onscreen_text": {
+        "hook": "Le Son Secret du Tamoul : ழ",
+        "hero_tamil": "தமிழ் (ழ)",
+        "phonetic": "Recourbez la pointe • Sans toucher le palais",
+        "example": "பழம் (pa-ḻam = Fruit)",
+        "quiz": "Réussissez-vous தமிழ் ?"
+      },
+      "subtitles": [
+        { "start": 0.0, "end": 4.0, "text": "ழ n'est ni un L ni un R de la gorge !" },
+        { "start": 4.0, "end": 9.0, "text": "Recourbez la pointe de la langue sans toucher le palais." },
+        { "start": 9.0, "end": 14.0, "text": "Entraînez-vous : தமிழ் ... பழம் (fruit)." },
+        { "start": 14.0, "end": 19.0, "text": "Enregistrez ce Reel pour pratiquer chaque jour !" }
+      ],
+      "caption": "Comment maîtriser le son unique du tamoul ழ (zha) 🇫🇷\n\nPour les francophones, le secret est de ne PAS utiliser la gorge :\n1. Recourbez la pointe de la langue légèrement vers l'arrière.\n2. Ne touchez pas le palais.\n\nMots clés : தமிழ் (tamoul) et பழம் (fruit).\n\nEnregistrez pour vous entraîner !",
+      "keywords_hashtags": ["#ApprendreLeTamoul", "#PrononciationTamoule", "#TamoulDébutant", "#Langues", "#TamilBridge"],
+      "cta": "Enregistrez pour pratiquer !",
+      "quiz_prompt": "Utilise-t-on la gorge pour prononcer ழ ?",
+      "reel_production_instructions": "9:16 Reel (19s). French badge '🇫🇷 FR → தமிழ்'."
+    },
+    "de": {
+      "localized_title": "So sprichst du den typischen Tamil-Laut ழ (zha) mühelos aus",
+      "natural_explanation": "Vergiss das deutsche Rachen-R: Für das tamilische ழ rollst du die Zungenspitze sanft nach hinten Richtung Gaumen, ohne ihn zu berühren – ähnlich wie ein weiches amerikanisches R.",
+      "tamil_script": "தமிழ் • பழம்",
+      "pronunciation_guide": "ta-miḻ (Zungenspitze leicht nach hinten biegen, Gaumen nicht berühren)",
+      "voiceover_script": "Der berühmteste Laut im Tamil ist ழ – wie am Ende von தமிழ்! Benutze nicht das deutsche Rachen-R. Bieg einfach die Zungenspitze sanft nach hinten, ohne den Gaumen zu berühren: தமிழ்... பழம் (Frucht). Probier es gleich laut aus und speichere dieses Video!",
+      "onscreen_text": {
+        "hook": "Der berühmte Tamil-Laut ழ",
+        "hero_tamil": "தமிழ் (ழ)",
+        "phonetic": "Zungenspitze nach hinten • Nicht berühren",
+        "example": "பழம் (pa-ḻam = Frucht)",
+        "quiz": "Schaffst du தமிழ் laut?"
+      },
+      "subtitles": [
+        { "start": 0.0, "end": 4.0, "text": "ழ ist kein L und kein deutsches Rachen-R!" },
+        { "start": 4.0, "end": 9.0, "text": "Zungenspitze leicht zurückrollen, Gaumen nicht berühren." },
+        { "start": 9.0, "end": 14.0, "text": "Übung: தமிழ் (Tamil) ... பழம் (Frucht)." },
+        { "start": 14.0, "end": 19.0, "text": "Speichern & direkt nachsprechen!" }
+      ],
+      "caption": "So klingt das Wort „Tamil“ (தமிழ்) wirklich authentisch 🇩🇪\n\nDer Laut ழ entsteht nicht im Rachen, sondern mit einer locker nach hinten gebogenen Zungenspitze.\n\nÜbungswörter: தமிழ் (Tamil) & பழம் (Frucht).\n\nSpeichere dir diese Übung ab!",
+      "keywords_hashtags": ["#TamilLernen", "#TamilAussprache", "#TamilFürAnfänger", "#Sprachlernen", "#TamilBridge"],
+      "cta": "Speichern & laut nachsprechen!",
+      "quiz_prompt": "Darf die Zunge bei ழ den Gaumen berühren?",
+      "reel_production_instructions": "9:16 Reel (19s). German badge '🇩🇪 DE → தமிழ்'."
+    },
+    "ja": {
+      "localized_title": "タミル語ならではの音「ழ（zha）」を簡単に発音するコツ",
+      "natural_explanation": "日本語のラ行は舌先が上の歯茎に触れますが、タミル語の「ழ」は舌先を少し後ろに巻いて、口の上（口蓋）に触れずに発音します。英語のRに近い柔らかい響きです。",
+      "tamil_script": "தமிழ் • பழம்",
+      "pronunciation_guide": "タミル（舌先を軽く後ろに巻き、上あごに触れない）",
+      "voiceover_script": "タミル語の名前に使われる特別な文字「ழ」の発音ポイント！日本語の「ル」のように舌先を歯茎につけず、軽く後ろに巻いて浮かせて発音します：தமிழ்（タミル）… பழம்（果物）。今すぐ声に出して練習して、保存してくださいね！",
+      "onscreen_text": {
+        "hook": "タミル語「ழ」の舌の位置",
+        "hero_tamil": "தமிழ் (ழ)",
+        "phonetic": "舌先を軽く後ろへ • 上あごに触れない",
+        "example": "பழம் (果物)",
+        "quiz": "தமிழ் を言ってみよう！"
+      },
+      "subtitles": [
+        { "start": 0.0, "end": 4.0, "text": "「தமிழ்」の最後の文字「ழ」は日本語のラ行とは違います！" },
+        { "start": 4.0, "end": 9.0, "text": "コツ：舌先を軽く後ろに巻き、上あごに触れずに音を出します。" },
+        { "start": 9.0, "end": 14.0, "text": "練習：தமிழ்（タミル） … பழம்（果物）" },
+        { "start": 14.0, "end": 19.0, "text": "保存して毎日1回練習してみましょう！" }
+      ],
+      "caption": "日本語のラ行との違いが分かれば「ழ」は怖くない！🇯🇵\n\n• 舌先を軽く後ろに巻く\n• 上あごには絶対に触れない\n\n練習単語：தமிழ்（タミル語）／ பழம்（果物）\n\n練習用に保存してコメントで教えてください！",
+      "keywords_hashtags": ["#タミル語", "#タミル語発音", "#タミル語初心者", "#外国語学習", "#TamilBridge"],
+      "cta": "保存して発音練習しよう！",
+      "quiz_prompt": "「ழ」を発音するとき舌先は上あごに触れますか？",
+      "reel_production_instructions": "9:16 Reel (19s). Japanese badge '🇯🇵 JP → தமிழ்'."
+    },
+    "ko": {
+      "localized_title": "타밀어의 시그니처 발음 'ழ(zha)' 쉽게 내는 비법!",
+      "natural_explanation": "한국어 'ㄹ'과 달리, 타밀어 'ழ'는 혀끝이 입천장에 닿지 않아야 합니다. 혀끝을 살짝 뒤로 말아 올린 채 공기가 부드럽게 지나가게 발음해 보세요.",
+      "tamil_script": "தமிழ் • பழம்",
+      "pronunciation_guide": "타미르/타밀 (혀끝을 뒤로 살짝 말고 입천장에 대지 않기)",
+      "voiceover_script": "타밀어를 뜻하는 단어 'தமிழ்'의 마지막 글자 'ழ' 발음 팁! 한국어 'ㄹ'처럼 혀를 입천장에 대지 마세요. 혀끝을 뒤로 살짝 말아서 닿지 않게 소리를 냅니다: தமிழ்... பழம்(과일). 지금 바로 소리 내어 따라 하고 저장해 두세요!",
+      "onscreen_text": {
+        "hook": "타밀어 고유 발음 'ழ' 비법",
+        "hero_tamil": "தமிழ் (ழ)",
+        "phonetic": "혀끝을 뒤로 살짝 • 입천장에 닿지 않기",
+        "example": "பழம் (과일)",
+        "quiz": "지금 தமிழ் 발음해 보세요!"
+      },
+      "subtitles": [
+        { "start": 0.0, "end": 4.0, "text": "தமிழ்의 마지막 글자 'ழ'는 한국어 ㄹ과 다릅니다!" },
+        { "start": 4.0, "end": 9.0, "text": "비법: 혀끝을 살짝 뒤로 말되 입천장에 닿지 않게 하세요." },
+        { "start": 9.0, "end": 14.0, "text": "연습 단어: தமிழ் (타밀어) • பழம் (과일)" },
+        { "start": 14.0, "end": 19.0, "text": "저장해 두고 3번만 소리 내어 연습해 보세요!" }
+      ],
+      "caption": "타밀어에서 가장 유명한 글자 'ழ' 완벽 정복! 🇰🇷\n\n1. 혀끝을 뒤로 부드럽게 말아줍니다.\n2. 입천장에 닿지 않게 소리를 흘려보냅니다.\n\n연습 단어: தமிழ் (타밀어) / பழம் (과일)\n\n저장해 두고 매일 발음 연습해 보세요!",
+      "keywords_hashtags": ["#타밀어", "#타밀어발음", "#타밀어기초", "#타밀어공부", "#TamilBridge"],
+      "cta": "저장하고 발음을 연습해 보세요!",
+      "quiz_prompt": "'ழ' 발음 시 혀끝이 입천장에 닿아야 할까요?",
+      "reel_production_instructions": "9:16 Reel (19s). Korean badge '🇰🇷 KR → தமிழ்'."
+    },
+    "si": {
+      "localized_title": "දෙමළ භාෂාවේ විශේෂම අකුර 'ழ' හරියටම උච්චාරණය කරමු!",
+      "natural_explanation": "සිංහලයේ 'ළ' අකුර උච්චාරණය කරද්දී දිව උඩු තල්ලේ වදිනවා. නමුත් දෙමළ 'ழ' අකුරේදී දිවේ අග පසුපසට නවා උඩු තල්ලේ නොවදින ලෙස සුමට ශබ්දයක් පිට කරන්න.",
+      "tamil_script": "தமிழ் • பழம்",
+      "pronunciation_guide": "තමිළ් (දිවේ අග පසුපසට නවා තල්ලේ නොගෑවී ශබ්ද කරන්න)",
+      "voiceover_script": "දෙමළ භාෂාවේ හරිම ලස්සන ශබ්දයක් තමයි 'ழ'! සිංහල 'ළ' අකුර වගේ දිව උඩු තල්ලේ ගාවන්න එපා. දිවේ අග පොඩ්ඩක් පස්සට නවලා, තල්ලේ නොවැදී ශබ්ද කරන්න: தமிழ்... பழம் (පළතුරු). දැන් කියලා බලලා වීඩියෝව Save කරගන්න!",
+      "onscreen_text": {
+        "hook": "සිංහල 'ළ' සහ දෙමළ 'ழ' වෙනස",
+        "hero_tamil": "தமிழ் (ழ)",
+        "phonetic": "දිව පසුපසට නවන්න • තල්ලේ ගාවන්න එපා",
+        "example": "பழம் (පළතුර)",
+        "quiz": "தமிழ் හරියට කියන්න පුළුවන්ද?"
+      },
+      "subtitles": [
+        { "start": 0.0, "end": 4.0, "text": "දෙමළ 'ழ' අකුර සිංහල 'ළ' අකුරට වඩා ටිකක් වෙනස්!" },
+        { "start": 4.0, "end": 9.0, "text": "දිවේ අග පසුපසට නවන්න, නමුත් උඩු තල්ලේ ගාවන්න එපා." },
+        { "start": 9.0, "end": 14.0, "text": "පුහුණු වන්න: தமிழ் (දෙමළ) ... பழம் (පළතුර)." },
+        { "start": 14.0, "end": 19.0, "text": "හැමදාම පුහුණු වෙන්න මේක Save කරගන්න!" }
+      ],
+      "caption": "දෙමළ උච්චාරණයේ විශේෂම රහස: 'ழ' අකුර 🇱🇰\n\n• සිංහල 'ළ' = දිව තල්ලේ වදිනවා\n• දෙමළ 'ழ' = දිවේ අග පසුපසට නවලා තල්ලේ නොගෑවී ශබ්ද කරනවා\n\nපුහුණු වචන: தமிழ் (දෙමළ) සහ பழம் (පළතුර).\n\nSave කරලා උත්සාහ කර බලන්න!",
+      "keywords_hashtags": ["#දෙමළඉගෙනගමු", "#දෙමළඋච්චාරණය", "#සිංහලෙන්දෙමළ", "#LearnTamil", "#TamilBridge"],
+      "cta": "පුහුණු වෙන්න Save කරගන්න!",
+      "quiz_prompt": "දෙමළ 'ழ' ශබ්දයේදී දිව උඩු තල්ලේ ගෑවිය යුතුද?",
+      "reel_production_instructions": "9:16 Reel (19s). Sinhala badge '🇱🇰 SI → தமிழ்'."
+    }
+  }
+}

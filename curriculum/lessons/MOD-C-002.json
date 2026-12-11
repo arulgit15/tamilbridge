@@ -1,0 +1,202 @@
+{
+  "lesson_id": "MOD-C-002",
+  "module": "C",
+  "topic": "Introducing Your Name & Asking Someone's Name",
+  "learning_objective": "Introduce yourself naturally using 'என் பேரு...' and politely ask 'உங்க பேரு என்ன?' without textbook stiffness.",
+  "tamil_phrase": "என் பேரு ... / உங்க பேரு என்ன?",
+  "tamil_script": "என் பேரு ... / உங்க பேரு என்ன?",
+  "transliteration": "en pē-ru ... / uṅ-ga pē-ru en-na?",
+  "english_meaning": "My name is ... / What is your name?",
+  "spoken_equivalent": "என் பேரு [Name] (en pē-ru ...) / உங்க பேரு என்ன? (uṅ-ga pē-ru en-na?)",
+  "formal_equivalent": "எனது பெயர் ... / உங்கள் பெயர் என்ன? (e-na-du pe-yar ... / uṅ-gaḷ pe-yar en-na?)",
+  "regional_variations": "'பெயர்' (peyar) softens to 'பேரு' (pēru) in spoken Tamil across India, Singapore, and Malaysia. In Sri Lankan Tamil, both 'என்ர பேர்...' (en-ra pēr) and 'என் பேரு...' are widely understood, and 'உங்கட பேர் என்ன?' is common in casual/polite Sri Lankan speech.",
+  "example_sentences": [
+    { "tamil": "வணக்கம், என் பேரு சாம்.", "transliteration": "va-ṇak-kam, en pē-ru Sam.", "english": "Hello, my name is Sam." },
+    { "tamil": "உங்க பேரு என்ன?", "transliteration": "uṅ-ga pē-ru en-na?", "english": "What is your name? (polite)" }
+  ],
+  "short_dialogue": [
+    { "speaker": "A", "tamil": "என் பேரு அருண். உங்க பேரு என்ன?", "transliteration": "en pē-ru Arun. uṅ-ga pē-ru en-na?", "english": "My name is Arun. What's your name?" },
+    { "speaker": "B", "tamil": "என் பேரு மாயா. உங்களைப் பார்த்ததுல சந்தோஷம்!", "transliteration": "en pē-ru Maya. uṅ-ga-ḷaip paar-tha-du-la san-dō-sham!", "english": "My name is Maya. Nice to meet you!" }
+  ],
+  "pronunciation_guidance": "Hold the 'ē' in 'pē-ru' like the 'a' in 'say' (not short 'pe'). In 'uṅ-ga', 'unga' flows softly with nasal 'ng'.",
+  "common_mistakes": "Using 'உன் பேரு என்ன?' (un pēru enna = casual/singular) with older adults or new acquaintances instead of polite 'உங்க பேரு என்ன?' (uṅga pēru enna).",
+  "practice_question": "How do you ask a new colleague their name politely: 'உன் பேரு என்ன?' or 'உங்க பேரு என்ன?'?",
+  "answer_key": "உங்க பேரு என்ன? (uṅ-ga pē-ru en-na?) — always use 'உங்க' (uṅga) for polite introductions.",
+  "localizations": {
+    "en": {
+      "localized_title": "How to Introduce Yourself in Real Spoken Tamil",
+      "natural_explanation": "Textbooks teach 'எனது பெயர்' (enadu peyar), which sounds like reading a form aloud. In real life, everyone says 'என் பேரு...' (en pēru...) and politely asks 'உங்க பேரு என்ன?' (uṅga pēru enna?).",
+      "tamil_script": "என் பேரு ... / உங்க பேரு என்ன?",
+      "pronunciation_guide": "en pē-ru ... / uṅ-ga pē-ru en-na?",
+      "voiceover_script": "Skip the stiff textbook intro! In real spoken Tamil, 'name' isn't pronounced 'peyar'—it smoothly becomes 'pēru'. Say: என் பேரு [your name]! And to ask politely: உங்க பேரு என்ன? Notice 'uṅga' keeps it respectful. Practice right now: comment 'என் பேரு' followed by your name!",
+      "onscreen_text": {
+        "hook": "Stop Saying Textbook 'Enadu Peyar'",
+        "hero_tamil": "என் பேரு ... / உங்க பேரு என்ன?",
+        "phonetic": "en pē-ru ... / uṅ-ga pē-ru en-na?",
+        "example": "உங்க (uṅga) = Polite 'Your'",
+        "quiz": "Introduce yourself in comments!"
+      },
+      "subtitles": [
+        { "start": 0.0, "end": 4.0, "text": "Textbooks say 'எனது பெயர்'—real people say 'என் பேரு'!" },
+        { "start": 4.0, "end": 9.0, "text": "My name is...: என் பேரு [Name] (en pē-ru)." },
+        { "start": 9.0, "end": 14.0, "text": "What is your name? (polite): உங்க பேரு என்ன?" },
+        { "start": 14.0, "end": 19.0, "text": "Comment 'என் பேரு [Your Name]' below & save this!" }
+      ],
+      "caption": "Textbook Tamil vs. Real Spoken Tamil: Introductions 👇\n\n❌ Textbook: எனது பெயர்... (enadu peyar)\n✅ Spoken: என் பேரு... (en pē-ru)\n✅ Polite question: உங்க பேரு என்ன? (uṅ-ga pē-ru en-na?)\n\nRegional note: In Sri Lankan Tamil, you'll often hear 'என்ர பேர்' (en-ra pēr) and 'உங்கட பேர் என்ன?'.\n\nIntroduce yourself in the comments!",
+      "keywords_hashtags": ["#LearnTamil", "#SpokenTamil", "#TamilIntroduction", "#TamilForBeginners", "#TamilBridge"],
+      "cta": "Comment your intro & save this Reel!",
+      "quiz_prompt": "Which word makes the question polite: 'un' or 'uṅga'?",
+      "reel_production_instructions": "9:16 Reel (19s). Show Textbook strikethrough vs Spoken green/teal check."
+    },
+    "ms": {
+      "localized_title": "Cara Perkenalkan Nama Anda dalam Bahasa Tamil Sebenar",
+      "natural_explanation": "Dalam buku teks, nama disebut 'peyar', tetapi dalam perbualan harian semua orang sebut 'pēru'! Gunakan 'என் பேரு...' (Nama saya...) dan tanya dengan sopan 'உங்க பேரு என்ன?' (Siapa nama anda?).",
+      "tamil_script": "என் பேரு ... / உங்க பேரு என்ன?",
+      "pronunciation_guide": "en pē-ru ... / uṅ-ga pē-ru en-na?",
+      "voiceover_script": "Jangan guna ayat buku teks yang kaku! Dalam Tamil harian, sebut sahaja: என் பேரு [Nama anda] (Nama saya...). Untuk tanya orang baru dengan sopan: உங்க பேரு என்ன? (Siapa nama anda?). Cuba tulis nama anda dalam komen: என் பேரு...",
+      "onscreen_text": {
+        "hook": "Perkenalkan Diri dalam Tamil Harian",
+        "hero_tamil": "என் பேரு ... / உங்க பேரு என்ன?",
+        "phonetic": "en pē-ru (Nama saya) • uṅ-ga pē-ru en-na?",
+        "example": "உங்க (uṅ-ga) = Anda (Sopan)",
+        "quiz": "Komen: என் பேரு [Nama anda]"
+      },
+      "subtitles": [
+        { "start": 0.0, "end": 4.0, "text": "Dalam perbualan harian, 'peyar' disebut 'pēru'!" },
+        { "start": 4.0, "end": 9.0, "text": "Nama saya...: என் பேரு [Nama]." },
+        { "start": 9.0, "end": 14.0, "text": "Siapa nama anda? (sopan): உங்க பேரு என்ன?" },
+        { "start": 14.0, "end": 19.0, "text": "Komen 'என் பேரு [Nama]' & simpan video ini!" }
+      ],
+      "caption": "Cara paling natural untuk kenalkan diri dalam Bahasa Tamil 🇲🇾\n\n• என் பேரு... (Nama saya...)\n• உங்க பேரு என்ன? (Siapa nama anda?)\n\nCuba kenalkan diri anda di ruangan komen sekarang!",
+      "keywords_hashtags": ["#BelajarBahasaTamil", "#BahasaTamil", "#TamilMalaysia", "#PerkenalanTamil", "#TamilBridge"],
+      "cta": "Komen nama anda & simpan pos ini!",
+      "quiz_prompt": "Apakah maksud 'உங்க பேரு என்ன?'",
+      "reel_production_instructions": "9:16 Reel (19s). Malay badge '🇲🇾 BM → தமிழ்'."
+    },
+    "fr": {
+      "localized_title": "Se présenter naturellement en tamoul parlé",
+      "natural_explanation": "Les manuels disent « enadu peyar », mais à l'oral tout le monde dit « என் பேரு... » (en pê-rou). Pour demander le nom avec respect (« vous »), dites « உங்க பேரு என்ன? » (oun-ga pê-rou en-na ?).",
+      "tamil_script": "என் பேரு ... / உங்க பேரு என்ன?",
+      "pronunciation_guide": "en pê-rou ... / oun-ga pê-rou en-na?",
+      "voiceover_script": "Oubliez les manuels trop formels ! Dans la vraie vie en tamoul, on dit : என் பேரு [votre prénom] (Je m'appelle...). Et pour demander poliment à quelqu'un : உங்க பேரு என்ன? (Comment vous appelez-vous ?). Présentez-vous en commentaire avec « என் பேரு » !",
+      "onscreen_text": {
+        "hook": "Se Présenter Comme un Natif",
+        "hero_tamil": "என் பேரு ... / உங்க பேரு என்ன?",
+        "phonetic": "en pê-rou ... / oun-ga pê-rou en-na?",
+        "example": "உங்க = Votre (Vouvoiement)",
+        "quiz": "Écrivez votre prénom en commentaire !"
+      },
+      "subtitles": [
+        { "start": 0.0, "end": 4.0, "text": "À l'oral, « peyar » devient « pê-rou » !" },
+        { "start": 4.0, "end": 9.0, "text": "Je m'appelle... : என் பேரு [Prénom]." },
+        { "start": 9.0, "end": 14.0, "text": "Comment vous appelez-vous ? : உங்க பேரு என்ன?" },
+        { "start": 14.0, "end": 19.0, "text": "Présentez-vous en commentaire et enregistrez !" }
+      ],
+      "caption": "Se présenter naturellement en tamoul oral 🇫🇷\n\n• என் பேரு... (en pê-rou) = Je m'appelle...\n• உங்க பேரு என்ன? (oun-ga pê-rou en-na ?) = Comment vous appelez-vous ?\n\nÉcrivez « என் பேரு [Votre prénom] » en commentaire pour pratiquer !",
+      "keywords_hashtags": ["#ApprendreLeTamoul", "#TamoulOral", "#TamoulDébutant", "#SePrésenter", "#TamilBridge"],
+      "cta": "Présentez-vous en commentaire !",
+      "quiz_prompt": "Comment dit-on « Comment vous appelez-vous ? » en tamoul parlé ?",
+      "reel_production_instructions": "9:16 Reel (19s). French badge '🇫🇷 FR → தமிழ்'."
+    },
+    "de": {
+      "localized_title": "So stellst du dich im echten gesprochenen Tamil vor",
+      "natural_explanation": "Lehrbücher schreiben „enadu peyar“, doch im Alltag sagt man „என் பேரு...“ (en peh-ru = Mein Name ist...). Für die höfliche Sie-Form fragt man „உங்க பேரு என்ன?“ (unga peh-ru en-na?).",
+      "tamil_script": "என் பேரு ... / உங்க பேரு என்ன?",
+      "pronunciation_guide": "en peh-ru ... / un-ga peh-ru en-na?",
+      "voiceover_script": "Vergiss steife Lehrbuchsätze! Im echten Alltag sagt jeder: என் பேரு [dein Name] (Mein Name ist...). Und höflich fragst du: உங்க பேரு என்ன? (Wie heißen Sie?). Stell dich gleich in den Kommentaren vor und speichere dieses Video!",
+      "onscreen_text": {
+        "hook": "Name & Vorstellung im echten Tamil",
+        "hero_tamil": "என் பேரு ... / உங்க பேரு என்ன?",
+        "phonetic": "en peh-ru ... / un-ga peh-ru en-na?",
+        "example": "உங்க = Ihr (höflich)",
+        "quiz": "Schreib deinen Namen in die Kommentare!"
+      },
+      "subtitles": [
+        { "start": 0.0, "end": 4.0, "text": "Im Alltag wird aus „peyar“ ganz weich „peh-ru“!" },
+        { "start": 4.0, "end": 9.0, "text": "Mein Name ist...: என் பேரு [Name]." },
+        { "start": 9.0, "end": 14.0, "text": "Wie heißen Sie?: உங்க பேரு என்ன?" },
+        { "start": 14.0, "end": 19.0, "text": "Schreib „என் பேரு [Name]“ in die Kommentare!" }
+      ],
+      "caption": "So stellst du dich natürlich auf Tamil vor 🇩🇪🇨🇭🇦🇹\n\n• என் பேரு... = Mein Name ist...\n• உங்க பேரு என்ன? = Wie heißen Sie?\n\nRegionaler Tipp: Im Sri-Lanka-Tamil sagt man auch oft „என்ர பேர்...“ (en-ra per).\n\nStell dich gern in den Kommentaren vor!",
+      "keywords_hashtags": ["#TamilLernen", "#GesprochenesTamil", "#TamilFürAnfänger", "#Vorstellen", "#TamilBridge"],
+      "cta": "Stell dich in den Kommentaren vor!",
+      "quiz_prompt": "Was bedeutet „உங்க பேரு என்ன?“",
+      "reel_production_instructions": "9:16 Reel (19s). German badge '🇩🇪 DE → தமிழ்'."
+    },
+    "ja": {
+      "localized_title": "自然なタミル語で自己紹介！「私の名前は〜です」",
+      "natural_explanation": "教科書では「எனது பெயர்」と習いますが、実際の会話では「என் பேரு（エン・ペール）…」と言います。丁寧に名前を聞くときは「உங்க பேரு என்ன?（ウンガ・ペール・エンナ？）」で完璧です。",
+      "tamil_script": "என் பேரு ... / உங்க பேரு என்ன?",
+      "pronunciation_guide": "エン・ペール … ／ ウンガ・ペール・エンナ？",
+      "voiceover_script": "タミル語の自己紹介はとてもシンプル！会話では「என் பேரு [名前]（私の名前は〜です）」と言います。相手の名前を丁寧に聞くときは「உங்க பேரு என்ன?（お名前は何ですか？）」。ぜひコメント欄で「என் பேரு…」と自己紹介してみてください！",
+      "onscreen_text": {
+        "hook": "一番自然なタミル語の自己紹介",
+        "hero_tamil": "என் பேரு ... / உங்க பேரு என்ன?",
+        "phonetic": "エン・ペール … ／ ウンガ・ペール・エンナ？",
+        "example": "உங்க = あなたの（丁寧）",
+        "quiz": "コメントで自己紹介してみよう！"
+      },
+      "subtitles": [
+        { "start": 0.0, "end": 4.0, "text": "会話では「பெயர்」ではなく「பேரு（ペール）」と言います！" },
+        { "start": 4.0, "end": 9.0, "text": "私の名前は〜です：என் பேரு [名前]" },
+        { "start": 9.0, "end": 14.0, "text": "お名前は？：உங்க பேரு என்ன?" },
+        { "start": 14.0, "end": 19.0, "text": "保存してコメントで自分の名前を書いてみよう！" }
+      ],
+      "caption": "初対面ですぐ使えるタミル語自己紹介 🇯🇵\n\n• என் பேரு ...（私の名前は…です）\n• உங்க பேரு என்ன?（お名前は何ですか？）\n\n語順が英語ではなく「あなたの・名前・何？」と自然につながります。\n\nコメントでぜひ自己紹介してみてください！",
+      "keywords_hashtags": ["#タミル語", "#タミル語自己紹介", "#タミル語会話", "#語学学習", "#TamilBridge"],
+      "cta": "保存してコメントで自己紹介しよう！",
+      "quiz_prompt": "「お名前は何ですか？」をタミル語で何と言いますか？",
+      "reel_production_instructions": "9:16 Reel (19s). Japanese badge '🇯🇵 JP → தமிழ்'."
+    },
+    "ko": {
+      "localized_title": "타밀어로 자연스럽게 이름 말하고 묻기!",
+      "natural_explanation": "교과서의 딱딱한 표현 대신 일상에서는 'என் பேரு...(엔 빼루... = 제 이름은...)'라고 말합니다. 상대방 이름을 공손하게 물을 때는 'உங்க பேரு என்ன?(웅가 빼루 엔나?)'라고 하면 됩니다.",
+      "tamil_script": "என் பேரு ... / உங்க பேரு என்ன?",
+      "pronunciation_guide": "엔 빼루 ... / 웅가 빼루 엔나?",
+      "voiceover_script": "타밀어로 이름 소개하기, 생각보다 훨씬 쉽습니다! 말할 때는 'என் பேரு [이름]'이라고 하고, 정중하게 물어볼 때는 'உங்க பேரு என்ன?'라고 하세요. 지금 댓글에 'என் பேரு [내 이름]'을 적어 연습해 보고 저장하세요!",
+      "onscreen_text": {
+        "hook": "자연스러운 타밀어 자기소개",
+        "hero_tamil": "என் பேரு ... / உங்க பேரு என்ன?",
+        "phonetic": "엔 빼루 ... / 웅가 빼루 엔나?",
+        "example": "உங்க = 당신의 (존댓말)",
+        "quiz": "댓글로 이름을 소개해 보세요!"
+      },
+      "subtitles": [
+        { "start": 0.0, "end": 4.0, "text": "회화에서는 'பெயர்' 대신 'பேரு(빼루)'라고 발음합니다!" },
+        { "start": 4.0, "end": 9.0, "text": "제 이름은... : என் பேரு [이름]" },
+        { "start": 9.0, "end": 14.0, "text": "성함이 어떻게 되세요? : உங்க பேரு என்ன?" },
+        { "start": 14.0, "end": 19.0, "text": "댓글에 'என் பேரு [이름]'을 남기고 저장하세요!" }
+      ],
+      "caption": "만나자마자 바로 쓰는 타밀어 자기소개 🇰🇷\n\n• என் பேரு... (제 이름은...)\n• உங்க பேரு என்ன? (성함이 어떻게 되세요?)\n\n한국어처럼 '당신의 + 이름 + 무엇' 순서로 어순이 비슷해서 익히기 쉽습니다.\n\n댓글로 자기소개 연습하고 저장해 두세요!",
+      "keywords_hashtags": ["#타밀어", "#타밀어자기소개", "#타밀어회화", "#타밀어초보", "#TamilBridge"],
+      "cta": "댓글로 자기소개 연습하고 저장하세요!",
+      "quiz_prompt": "상대방 이름을 정중히 물을 때 쓰는 말은?",
+      "reel_production_instructions": "9:16 Reel (19s). Korean badge '🇰🇷 KR → தமிழ்'."
+    },
+    "si": {
+      "localized_title": "දෙමළෙන් ඔබේ නම කියන සහ අහන ස්වභාවිකම ක්‍රමය!",
+      "natural_explanation": "පොතපතේ 'எனது பெயர்' කිව්වත් කතා කරන දෙමළෙන් කියන්නේ 'என் பேரு...' (මගේ නම...) කියලයි. ලංකාවේදී 'என்ர பேர்...' සහ 'உங்கட பேர் என்ன?' කියලත් සුලබව පාවිච්චි කරනවා!",
+      "tamil_script": "என் பேரு ... / உங்க பேரு என்ன?",
+      "pronunciation_guide": "එන් පේරු ... / උංග පේරු එන්න? (ශ්‍රී ලංකා: එන්ර පේර් / උංගඩ පේර් එන්න?)",
+      "voiceover_script": "දෙමළෙන් ඔබේ නම කියන්න හරිම ලේසියි! කතාබහේදී කියන්න: என் பேரு [ඔබේ නම]. අනිත් කෙනාගෙන් ගෞරවයෙන් නම අහන්න: உங்க பேரு என்ன? (ලංකාවේ නම් உங்கட பேர் என்ன? කියලත් අහනවා). දැන් කමෙන්ට් එකකින් ඔබේ නම කියලා Save කරගන්න!",
+      "onscreen_text": {
+        "hook": "දෙමළෙන් නම කියන නිවැරදි ක්‍රමය",
+        "hero_tamil": "என் பேரு ... / உங்க பேரு என்ன?",
+        "phonetic": "එන් පේරු ... / උංග පේරු එන්න?",
+        "example": "உங்க / உங்கட = ඔබගේ (ගෞරවනීය)",
+        "quiz": "කමෙන්ට් එකෙන් නම කියන්න!"
+      },
+      "subtitles": [
+        { "start": 0.0, "end": 4.0, "text": "කතා කරන දෙමළෙන් 'பெயர்' වෙනුවට 'பேரு' කියනවා!" },
+        { "start": 4.0, "end": 9.0, "text": "මගේ නම... : என் பேரு [නම] / என்ர பேர் [නම]." },
+        { "start": 9.0, "end": 14.0, "text": "ඔබේ නම මොකක්ද?: உங்க பேரு என்ன? / உங்கட பேர் என்ன?" },
+        { "start": 14.0, "end": 19.0, "text": "කමෙන්ට් එකකින් ඔබව හඳුන්වලා දෙන්න!" }
+      ],
+      "caption": "කෙනෙක්ව හඳුනාගන්න ගමන් කියන්න පුළුවන් දෙමළ වාක්‍ය 2ක් 🇱🇰\n\n• என் பேரு... (මගේ නම...)\n• உங்க பேரு என்ன? (ඔබේ නම මොකක්ද?)\n• ශ්‍රී ලංකා ව්‍යවහාරය: என்ர பேர்... / உங்கட பேர் என்ன?\n\n'என் பேரு [ඔබේ නම]' කියලා කමෙන්ට් කරලා Save කරගන්න!",
+      "keywords_hashtags": ["#දෙමළඉගෙනගමු", "#සිංහලෙන්දෙමළ", "#TamilSriLanka", "#SpokenTamil", "#TamilBridge"],
+      "cta": "කමෙන්ට් කරලා Save කරගන්න!",
+      "quiz_prompt": "ගෞරවනීය ලෙස 'ඔබේ නම මොකක්ද?' කියා අසන්නේ කෙසේද?",
+      "reel_production_instructions": "9:16 Reel (19s). Sinhala badge '🇱🇰 SI → தமிழ்'."
+    }
+  }
+}

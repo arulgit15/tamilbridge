@@ -1,0 +1,202 @@
+{
+  "lesson_id": "MOD-C-001",
+  "module": "C",
+  "topic": "Saying Hello Naturally & Asking 'How Are You?'",
+  "learning_objective": "Greet someone politely in real spoken Tamil and know when to use வணக்கம் vs. எப்படி இருக்கீங்க / சுகமா.",
+  "tamil_phrase": "வணக்கம்! எப்படி இருக்கீங்க?",
+  "tamil_script": "வணக்கம்! எப்படி இருக்கீங்க?",
+  "transliteration": "va-ṇak-kam! ep-pa-ḍi i-ruk-kīṅ-ga?",
+  "english_meaning": "Hello! How are you?",
+  "spoken_equivalent": "எப்படி இருக்கீங்க? (ep-pa-ḍi i-ruk-kīṅ-ga?) — polite spoken form; casual with close friends: எப்படி இருக்க? (ep-pa-ḍi i-ruk-ka?)",
+  "formal_equivalent": "நலமாக இருக்கிறீர்களா? (na-la-maa-ga i-ruk-ki-ṟīr-ga-ḷaa?) — literary/news style, rarely used in casual speech.",
+  "regional_variations": "In Tamil Nadu & Singapore/Malaysia, 'எப்படி இருக்கீங்க?' (ep-pa-ḍi i-ruk-kīṅ-ga?) is the everyday polite standard. In Sri Lankan / Jaffna Tamil, 'சுகமா இருக்கிறீங்களா?' (su-ga-maa i-ruk-ki-ṟīṅ-ga-ḷaa?) or 'எப்படி இருக்கிறீங்க?' is very common and warm. 'வணக்கம்' works politely everywhere!",
+  "example_sentences": [
+    { "tamil": "வணக்கம் அண்ணா, எப்படி இருக்கீங்க?", "transliteration": "va-ṇak-kam aṇ-ṇaa, ep-pa-ḍi i-ruk-kīṅ-ga?", "english": "Hello brother, how are you?" },
+    { "tamil": "நான் நல்லா இருக்கேன், நீங்க?", "transliteration": "naan nal-laa i-ruk-kēn, nīṅ-ga?", "english": "I'm doing well, and you?" }
+  ],
+  "short_dialogue": [
+    { "speaker": "A", "tamil": "வணக்கம்! எப்படி இருக்கீங்க?", "transliteration": "va-ṇak-kam! ep-pa-ḍi i-ruk-kīṅ-ga?", "english": "Hello! How are you?" },
+    { "speaker": "B", "tamil": "நல்லா இருக்கேன்! நீங்க எப்படி இருக்கீங்க?", "transliteration": "nal-laa i-ruk-kēn! nīṅ-ga ep-pa-ḍi i-ruk-kīṅ-ga?", "english": "I'm good! How are you?" }
+  ],
+  "pronunciation_guidance": "Say 'ep-pa-ḍi' briskly (stress on 'ep'), and end 'i-ruk-kīṅ-ga' with a soft '-nga' nasal sound (like 'singer', not hard 'g' in 'finger').",
+  "common_mistakes": "Using textbook 'நலமாக இருக்கிறீர்களா?' in a coffee shop, or dropping the polite '-ங்க' (-ṅga) ending when speaking to elders or strangers.",
+  "practice_question": "What ending do you keep on 'இருக்கீங்க' to sound polite to someone new?",
+  "answer_key": "Keep the '-ங்க' (-ṅga) polite ending: எப்படி இருக்கீங்க? (ep-pa-ḍi i-ruk-kīṅ-ga?).",
+  "localizations": {
+    "en": {
+      "localized_title": "Don't Just Stop at 'Vanakkam'—Ask This Next!",
+      "natural_explanation": "'Vanakkam' is a great respectful greeting, just like 'Hello', but in real everyday conversation people immediately follow it with 'எப்படி இருக்கீங்க?' (How are you?)—or 'சுகமா இருக்கிறீங்களா?' in Sri Lankan Tamil.",
+      "tamil_script": "வணக்கம்! எப்படி இருக்கீங்க?",
+      "pronunciation_guide": "va-ṇak-kam! ep-pa-ḍi i-ruk-kīṅ-ga?",
+      "voiceover_script": "Don't stop at 'Vanakkam'! Here is how real spoken Tamil flows in the first 3 seconds of meeting someone: வணக்கம்! எப்படி இருக்கீங்க? Notice the polite '-nga' ending at the end. And to reply, just say: நல்லா இருக்கேன்! (I'm good!). Try replying to me right now—எப்படி இருக்கீங்க? Save this for your next conversation!",
+      "onscreen_text": {
+        "hook": "Speak Tamil Like People Actually Talk",
+        "hero_tamil": "வணக்கம்! எப்படி இருக்கீங்க?",
+        "phonetic": "va-ṇak-kam! ep-pa-ḍi i-ruk-kīṅ-ga?",
+        "example": "Reply: நல்லா இருக்கேன்! (I'm good!)",
+        "quiz": "Reply in comments: நல்லா இருக்கேன்!"
+      },
+      "subtitles": [
+        { "start": 0.0, "end": 4.0, "text": "Don't stop at 'Vanakkam'! Add this natural follow-up:" },
+        { "start": 4.0, "end": 9.0, "text": "எப்படி இருக்கீங்க? (ep-pa-ḍi i-ruk-kīṅ-ga?) = How are you?" },
+        { "start": 9.0, "end": 14.5, "text": "And reply warmly: நல்லா இருக்கேன்! (I'm doing good!)" },
+        { "start": 14.5, "end": 20.0, "text": "Note: In Sri Lankan Tamil, 'சுகமா?' is also very common!" }
+      ],
+      "caption": "Your first real spoken Tamil conversation in 2 lines 👇\n\nA: வணக்கம்! எப்படி இருக்கீங்க? (Hello! How are you?)\nB: நல்லா இருக்கேன்! நீங்க? (I'm good! And you?)\n\nRegional note: In Sri Lankan Tamil, you'll also often hear 'சுகமா இருக்கிறீங்களா?' (Are you well?).\n\nComment 'நல்லா இருக்கேன்' (or 'nal-laa i-ruk-kēn') to practice!",
+      "keywords_hashtags": ["#LearnTamil", "#SpokenTamil", "#TamilGreetings", "#Vanakkam", "#TamilBridge"],
+      "cta": "Comment your reply & save this lesson!",
+      "quiz_prompt": "How do you say 'I am good' in spoken Tamil?",
+      "reel_production_instructions": "9:16 Reel (20s). Terracotta & Teal split dialogue card. Show Spoken vs Textbook tag + Sri Lankan regional pill."
+    },
+    "ms": {
+      "localized_title": "Jangan Cakap 'Vanakkam' Sahaja—Sambung Dengan Ayat Ini!",
+      "natural_explanation": "Di Malaysia dan Tamil Nadu, selepas sebut 'Vanakkam', orang biasanya terus tanya khabar secara mesra: 'எப்படி இருக்கீங்க?' (Apa khabar?). Akhiran '-ங்க' (-nga) menandakan bahasa yang sopan.",
+      "tamil_script": "வணக்கம்! எப்படி இருக்கீங்க?",
+      "pronunciation_guide": "va-ṇak-kam! ep-pa-ḍi i-ruk-kīṅ-ga?",
+      "voiceover_script": "Jangan berhenti pada 'Vanakkam' sahaja! Bila berjumpa kawan atau orang baru, sambung dengan: எப்படி இருக்கீங்க? (Apa khabar?). Jawapannya mudah: நல்லா இருக்கேன்! (Saya sihat!). Cuba jawab soalan saya sekarang: எப்படி இருக்கீங்க? Simpan video ni!",
+      "onscreen_text": {
+        "hook": "Cara Sapa Orang dalam Tamil Sebenar",
+        "hero_tamil": "எப்படி இருக்கீங்க?",
+        "phonetic": "ep-pa-ḍi i-ruk-kīṅ-ga? (Apa khabar?)",
+        "example": "நல்லா இருக்கேன்! (Saya sihat!)",
+        "quiz": "Jawab di komen: நல்லா இருக்கேன்!"
+      },
+      "subtitles": [
+        { "start": 0.0, "end": 4.0, "text": "Jangan berhenti setakat 'Vanakkam' sahaja!" },
+        { "start": 4.0, "end": 9.0, "text": "Tanya khabar dengan sopan: எப்படி இருக்கீங்க?" },
+        { "start": 9.0, "end": 14.5, "text": "Cara jawab: நல்லா இருக்கேன்! (Saya sihat / baik!)" },
+        { "start": 14.5, "end": 20.0, "text": "Simpan dan komen jawapan anda hari ini!" }
+      ],
+      "caption": "Perbualan Tamil pertama anda dalam 2 baris sahaja 🇲🇾\n\n• வணக்கம்! எப்படி இருக்கீங்க? (Helo! Apa khabar?)\n• நல்லா இருக்கேன்! (Saya sihat!)\n\nNota budaya: Akhiran '-nga' menjadikan ayat lebih sopan kepada orang yang lebih tua atau baru dikenali.\n\nSimpan pos ini untuk rujukan harian!",
+      "keywords_hashtags": ["#BelajarBahasaTamil", "#BahasaTamil", "#TamilMalaysia", "#ApaKhabarTamil", "#TamilBridge"],
+      "cta": "Simpan & komen jawapan anda!",
+      "quiz_prompt": "Bagaimana hendak jawab 'Saya sihat' dalam Bahasa Tamil?",
+      "reel_production_instructions": "9:16 Reel (20s). Malay badge '🇲🇾 BM → தமிழ்'."
+    },
+    "fr": {
+      "localized_title": "Ne vous arrêtez pas à « Vanakkam » : dites ceci ensuite !",
+      "natural_explanation": "Comme en français où « Bonjour » est suivi de « Comment allez-vous ? », en tamoul parlé on ajoute aussitôt « எப்படி இருக்கீங்க? » (ép-pa-di i-rouk-kîn-ga). Le suffixe « -nga » joue le rôle de notre « vous » de politesse !",
+      "tamil_script": "வணக்கம்! எப்படி இருக்கீங்க?",
+      "pronunciation_guide": "va-ṇak-kam! ép-pa-di i-rouk-kîn-ga?",
+      "voiceover_script": "Ne dites pas seulement « Vanakkam » ! En tamoul parlé, on enchaîne tout de suite avec : எப்படி இருக்கீங்க? (Comment allez-vous ?). Le '-nga' à la fin marque le vouvoiement. Et pour répondre : நல்லா இருக்கேன்! (Je vais bien !). À vous de répondre en commentaire !",
+      "onscreen_text": {
+        "hook": "Le Vrai Tamoul Parlé Dès le Début",
+        "hero_tamil": "எப்படி இருக்கீங்க?",
+        "phonetic": "ép-pa-di i-rouk-kîn-ga? (Comment allez-vous ?)",
+        "example": "நல்லா இருக்கேன்! (Je vais bien !)",
+        "quiz": "Répondez : நல்லா இருக்கேன்!"
+      },
+      "subtitles": [
+        { "start": 0.0, "end": 4.0, "text": "Ne vous arrêtez pas à « Vanakkam » !" },
+        { "start": 4.0, "end": 9.0, "text": "எப்படி இருக்கீங்க? = Comment allez-vous ? (vouvoiement)" },
+        { "start": 9.0, "end": 14.5, "text": "Réponse naturelle : நல்லா இருக்கேன்! (Je vais bien !)" },
+        { "start": 14.5, "end": 20.0, "text": "Au Sri Lanka, on entend aussi beaucoup « சுகமா? » !" }
+      ],
+      "caption": "Votre premier vrai dialogue en tamoul oral 🇫🇷\n\nA : வணக்கம்! எப்படி இருக்கீங்க? (Bonjour ! Comment allez-vous ?)\nB : நல்லா இருக்கேன்! (Je vais bien !)\n\nAstuce : le suffixe « -nga » est l'équivalent du vouvoiement français.\n\nEnregistrez ce Reel et répondez en commentaire !",
+      "keywords_hashtags": ["#ApprendreLeTamoul", "#TamoulOral", "#TamoulDébutant", "#BonjourEnTamoul", "#TamilBridge"],
+      "cta": "Enregistrez et répondez en commentaire !",
+      "quiz_prompt": "Comment dit-on « Je vais bien » en tamoul parlé ?",
+      "reel_production_instructions": "9:16 Reel (20s). French badge '🇫🇷 FR → தமிழ்'."
+    },
+    "de": {
+      "localized_title": "Sag nicht nur „Vanakkam“ – frag direkt so weiter!",
+      "natural_explanation": "Im Alltag folgt auf „Vanakkam“ sofort die Frage „எப்படி இருக்கீங்க?“ (Wie geht es Ihnen / dir?). Die Endung „-nga“ zeigt Respekt – genau wie das deutsche „Sie“! Im Sri-Lanka-Tamil hört man auch sehr oft „சுகமா இருக்கிறீங்களா?“.",
+      "tamil_script": "வணக்கம்! எப்படி இருக்கீங்க?",
+      "pronunciation_guide": "wa-nak-kam! ep-pa-di i-ruk-kiin-ga?",
+      "voiceover_script": "Sag im echten Alltag nicht nur Vanakkam! Direkt danach fragt man im gesprochenen Tamil: எப்படி இருக்கீங்க? (Wie geht es Ihnen?). Die Antwort ist ganz leicht: நல்லா இருக்கேன்! (Mir geht es gut!). Schreib deine Antwort in die Kommentare und speichere dieses Video!",
+      "onscreen_text": {
+        "hook": "Echtes Gesprochenes Tamil Ab Tag 1",
+        "hero_tamil": "எப்படி இருக்கீங்க?",
+        "phonetic": "ep-pa-di i-ruk-kiin-ga? (Wie geht's?)",
+        "example": "நல்லா இருக்கேன்! (Mir geht's gut!)",
+        "quiz": "Antworte: நல்லா இருக்கேன்!"
+      },
+      "subtitles": [
+        { "start": 0.0, "end": 4.0, "text": "Sag nicht nur Vanakkam – so geht das Gespräch weiter:" },
+        { "start": 4.0, "end": 9.0, "text": "எப்படி இருக்கீங்க? = Wie geht es Ihnen? (Höflich mit -nga)" },
+        { "start": 9.0, "end": 14.5, "text": "Antwort: நல்லா இருக்கேன்! (Mir geht's gut!)" },
+        { "start": 14.5, "end": 20.0, "text": "Im Sri-Lanka-Tamil sagt man auch oft „சுகமா?“!" }
+      ],
+      "caption": "Dein erster echter Dialog auf gesprochenem Tamil 🇩🇪🇨🇭🇦🇹\n\nA: வணக்கம்! எப்படி இருக்கீங்க? (Hallo! Wie geht es Ihnen?)\nB: நல்லா இருக்கேன்! (Mir geht es gut!)\n\nRegionaler Hinweis: Im Sri-Lanka-Tamil hörst du ebenfalls oft „சுகமா இருக்கிறீங்களா?“ (Geht es Ihnen gut?).\n\nSpeichere diesen Beitrag zum Üben!",
+      "keywords_hashtags": ["#TamilLernen", "#GesprochenesTamil", "#TamilDialog", "#TamilFürAnfänger", "#TamilBridge"],
+      "cta": "Speichern & Antwort kommentieren!",
+      "quiz_prompt": "Welche Endung macht எப்படி இருக்கீங்க höflich?",
+      "reel_production_instructions": "9:16 Reel (20s). German badge '🇩🇪 DE → தமிழ்'."
+    },
+    "ja": {
+      "localized_title": "「ワナッカム」だけで終わらない！自然なタミル語の挨拶",
+      "natural_explanation": "「வணக்கம்（こんにちは）」のあとに、日常会話ではすぐ「எப்படி இருக்கீங்க?（お元気ですか？）」と続けます。語尾の「-ங்க（-nga）」が日本語の丁寧語「〜ですか」にあたります。",
+      "tamil_script": "வணக்கம்! எப்படி இருக்கீங்க?",
+      "pronunciation_guide": "ワナッカム！ エッパディ・イルッキーンガ？",
+      "voiceover_script": "タミル語の挨拶は「ワナッカム」だけじゃもったいない！会ったらすぐこう言ってみましょう：வணக்கம்! எப்படி இருக்கீங்க?（こんにちは、お元気ですか？）。返事は「நல்லா இருக்கேன்!（元気です！）」です。今すぐ声に出して練習し、保存してくださいね！",
+      "onscreen_text": {
+        "hook": "ネイティブが使う挨拶フレーズ",
+        "hero_tamil": "எப்படி இருக்கீங்க?",
+        "phonetic": "エッパディ・イルッキーンガ？ (お元気ですか？)",
+        "example": "நல்லா இருக்கேன்! (元気です！)",
+        "quiz": "コメントで返事してみよう！"
+      },
+      "subtitles": [
+        { "start": 0.0, "end": 4.0, "text": "「வணக்கம்」のあとに続ける自然な一言！" },
+        { "start": 4.0, "end": 9.0, "text": "எப்படி இருக்கீங்க? ＝ お元気ですか？（丁寧な -nga）" },
+        { "start": 9.0, "end": 14.5, "text": "返事：நல்லா இருக்கேன்! ＝ 元気です！" },
+        { "start": 14.5, "end": 20.0, "text": "スリランカ・タミル語では「சுகமா?」もよく使います！" }
+      ],
+      "caption": "会話がすぐ始まるタミル語挨拶セット 🇯🇵\n\nA: வணக்கம்! எப்படி இருக்கீங்க?（こんにちは！お元気ですか？）\nB: நல்லா இருக்கேன்!（元気です！）\n\n語尾の「-ங்க（-nga）」をつけると丁寧な印象になります。\n\n保存して毎日使ってみましょう！",
+      "keywords_hashtags": ["#タミル語", "#タミル語挨拶", "#タミル語会話", "#インド旅行", "#TamilBridge"],
+      "cta": "保存してコメントで返事してみよう！",
+      "quiz_prompt": "「元気です」をタミル語で何と言いますか？",
+      "reel_production_instructions": "9:16 Reel (20s). Japanese badge '🇯🇵 JP → தமிழ்'."
+    },
+    "ko": {
+      "localized_title": "'와나깜' 다음엔 바로 이 말을 붙여 보세요!",
+      "natural_explanation": "타밀어로 'வணக்கம்(안녕하세요)'만 말하기보다 바로 뒤에 'எப்படி இருக்கீங்க?(잘 지내세요?)'를 붙이면 훨씬 자연스럽습니다. 끝부분 '-ங்க(-nga)'가 한국어의 '-요' 같은 존댓말 역할을 합니다!",
+      "tamil_script": "வணக்கம்! எப்படி இருக்கீங்க?",
+      "pronunciation_guide": "와나깜! 에빠디 이룩끼잉가?",
+      "voiceover_script": "타밀어로 인사할 때 '와나깜'만 하고 멈추지 마세요! 바로 이렇게 이어 말하면 원어민처럼 들립니다: எப்படி இருக்கீங்க? (잘 지내세요?). 대답은 'நல்லா இருக்கேன்!(잘 지내요!)'입니다. 오늘 댓글로 인사 연습해 보고 저장하세요!",
+      "onscreen_text": {
+        "hook": "원어민처럼 자연스러운 첫인사",
+        "hero_tamil": "எப்படி இருக்கீங்க?",
+        "phonetic": "에빠디 이룩끼잉가? (잘 지내세요?)",
+        "example": "நல்லா இருக்கேன்! (잘 지내요!)",
+        "quiz": "댓글로 대답해 보세요!"
+      },
+      "subtitles": [
+        { "start": 0.0, "end": 4.0, "text": "'와나깜' 뒤에 바로 붙이는 자연스러운 인사!" },
+        { "start": 4.0, "end": 9.0, "text": "எப்படி இருக்கீங்க? = 잘 지내세요? (-nga 존댓말)" },
+        { "start": 9.0, "end": 14.5, "text": "대답: நல்லா இருக்கேன்! = 잘 지내요!" },
+        { "start": 14.5, "end": 20.0, "text": "저장해 두고 첸나이·일상 회화에 바로 써보세요!" }
+      ],
+      "caption": "실생활에서 바로 통하는 타밀어 첫인사 2문장 🇰🇷\n\nA: வணக்கம்! எப்படி இருக்கீங்க? (안녕하세요! 잘 지내세요?)\nB: நல்லா இருக்கேன்! (잘 지내요!)\n\n끝의 '-ங்க(-nga)'는 한국어 높임말 '-요'처럼 공손한 표현을 만들어 줍니다.\n\n저장하고 댓글로 'நல்லா இருக்கேன்'을 연습해 보세요!",
+      "keywords_hashtags": ["#타밀어", "#타밀어회화", "#타밀어인사", "#첸나이생활", "#TamilBridge"],
+      "cta": "저장하고 댓글로 인사해 보세요!",
+      "quiz_prompt": "'잘 지내요'를 타밀어로 어떻게 말할까요?",
+      "reel_production_instructions": "9:16 Reel (20s). Korean badge '🇰🇷 KR → தமிழ்'."
+    },
+    "si": {
+      "localized_title": "වනක්කම් විතරක් මදි—ඊළඟට ස්වභාවිකව කතා කරන්නේ මෙහෙමයි!",
+      "natural_explanation": "හමුවුණු ගමන් 'வணக்கம்' කියලා විතරක් නවතින්න එපා. ලංකාවේදී නම් 'சுகமா இருக்கிறீங்களா?' (සනීපෙන්ද?) හෝ ඉන්දියානු/පොදු කතාබහේදී 'எப்படி இருக்கீங்க?' (කොහොමද?) කියලා අහන්න. දෙකම නිවැරදියි සහ ගෞරවනීයයි!",
+      "tamil_script": "வணக்கம்! எப்படி இருக்கீங்க?",
+      "pronunciation_guide": "වනක්කම්! එප්පඩි ඉරුක්කීංග? (ශ්‍රී ලංකා දෙමළ: සුගමා ඉරුක්කිරීංගලා?)",
+      "voiceover_script": "කෙනෙක් හමුවුණාම 'වනක්කම්' කියලා විතරක් නවතින්න එපා! ඊළඟට අහන්න: எப்படி இருக்கீங்க? එහෙමත් නැත්නම් ලංකාවේදී වගේ சுகமா இருக்கிறீங்களா? උත්තරේ හරිම ලේසියි: நல்லா இருக்கேன்! (හොඳින් ඉන්නවා!). දැන් කමෙන්ට් කරලා Save කරගන්න!",
+      "onscreen_text": {
+        "hook": "හමුවුණු ගමන් කතා කරන විදිය",
+        "hero_tamil": "எப்படி இருக்கீங்க?",
+        "phonetic": "එප්පඩි ඉරුක්කීංග? / සුගමා ඉරුක්කිරීංගලා?",
+        "example": "நல்லா இருக்கேன்! (හොඳින් ඉන්නවා!)",
+        "quiz": "ඔබේ උත්තරේ කමෙන්ට් කරන්න!"
+      },
+      "subtitles": [
+        { "start": 0.0, "end": 4.0, "text": "'වනක්කම්' කියලා විතරක් නවතින්න එපා!" },
+        { "start": 4.0, "end": 9.5, "text": "எப்படி இருக்கீங்க? (කොහොමද?) / சுகமா இருக்கிறீங்களா? (සනීපෙන්ද?)" },
+        { "start": 9.5, "end": 14.5, "text": "උත්තරය: நல்லா இருக்கேன்! (හොඳින් ඉන්නවා!)" },
+        { "start": 14.5, "end": 20.0, "text": "මේක Save කරලා හෙටම කෙනෙක් එක්ක පාවිච්චි කරන්න!" }
+      ],
+      "caption": "එදිනෙදා කතාබහට අවශ්‍යම දෙමළ සුබපැතුම 🇱🇰\n\n• வணக்கம்! எப்படி இருக்கீங்க? (ආයුබෝවන්! කොහොමද?)\n• ශ්‍රී ලංකා ව්‍යවහාරය: சுகமா இருக்கிறீங்களா? (සනීපෙන් ඉන්නවාද?)\n• උත්තරය: நல்லா இருக்கேன்! (හොඳින් ඉන්නවා!)\n\nSave කරලා යාලුවෙක් එක්කත් බෙදාගන්න!",
+      "keywords_hashtags": ["#දෙමළඉගෙනගමු", "#සිංහලෙන්දෙමළ", "#TamilSriLanka", "#SpokenTamil", "#TamilBridge"],
+      "cta": "Save කරලා පිළිතුර කමෙන්ට් කරන්න!",
+      "quiz_prompt": "'හොඳින් ඉන්නවා' යන්න දෙමළෙන් කියන්නේ කෙසේද?",
+      "reel_production_instructions": "9:16 Reel (20s). Sinhala badge '🇱🇰 SI → தமிழ்'. Highlight both Indian & Sri Lankan polite options clearly."
+    }
+  }
+}

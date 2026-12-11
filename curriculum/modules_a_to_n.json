@@ -1,0 +1,104 @@
+{
+  "curriculum_version": "1.0",
+  "brand": "TamilBridge",
+  "modules": [
+    {
+      "code": "A",
+      "title": "Tamil Alphabet & Pronunciation",
+      "level": "Beginner",
+      "description": "Vowels, consonants, uyirmei combinations, retroflex sounds, and spoken pronunciation rules.",
+      "lesson_count_target": 6
+    },
+    {
+      "code": "B",
+      "title": "Essential Everyday Vocabulary",
+      "level": "Beginner",
+      "description": "Core pronouns, affirmations, negations, connectors, and survival nouns.",
+      "lesson_count_target": 5
+    },
+    {
+      "code": "C",
+      "title": "Greetings & Introductions",
+      "level": "Beginner",
+      "description": "Natural spoken greetings, introductions, polite departures, and regional nuances.",
+      "lesson_count_target": 5
+    },
+    {
+      "code": "D",
+      "title": "Family, Friends & Relationships",
+      "level": "Beginner",
+      "description": "Kinship terms, social address words (anna, akka), and talking about loved ones.",
+      "lesson_count_target": 4
+    },
+    {
+      "code": "E",
+      "title": "Everyday Conversations",
+      "level": "Beginner",
+      "description": "Small talk, daily routines, polite requests, and pace control in conversation.",
+      "lesson_count_target": 5
+    },
+    {
+      "code": "F",
+      "title": "Food & Restaurants",
+      "level": "Beginner",
+      "description": "Ordering meals, drinks, spice adjustments, dietary needs, and paying.",
+      "lesson_count_target": 5
+    },
+    {
+      "code": "G",
+      "title": "Shopping & Money",
+      "level": "Beginner",
+      "description": "Asking prices, quantities, sizes, colors, and polite negotiation.",
+      "lesson_count_target": 4
+    },
+    {
+      "code": "H",
+      "title": "Travel & Directions",
+      "level": "Beginner",
+      "description": "Transit directions, stops, distance questions, and hotel/airport navigation.",
+      "lesson_count_target": 5
+    },
+    {
+      "code": "I",
+      "title": "Numbers, Dates & Time",
+      "level": "Beginner",
+      "description": "Counting, time expressions, days, and relative time words.",
+      "lesson_count_target": 4
+    },
+    {
+      "code": "J",
+      "title": "Questions & Answers",
+      "level": "Beginner",
+      "description": "Question words and the -aa yes/no question particle.",
+      "lesson_count_target": 4
+    },
+    {
+      "code": "K",
+      "title": "Common Verbs & Sentence Construction",
+      "level": "Beginner-Intermediate",
+      "description": "SOV syntax, spoken present/past/future verb contractions, wants, and negatives.",
+      "lesson_count_target": 6
+    },
+    {
+      "code": "L",
+      "title": "Spoken Tamil vs. Formal Tamil",
+      "level": "Beginner-Intermediate",
+      "description": "Diglossia bridges between Centamil signs/textbooks and everyday spoken Tamil + regional dialects.",
+      "lesson_count_target": 4
+    },
+    {
+      "code": "M",
+      "title": "Cultural Expressions & Polite Language",
+      "level": "Beginner-Intermediate",
+      "description": "Warm cultural idioms, hospitality phrases, apologies, and honorific forms.",
+      "lesson_count_target": 4
+    },
+    {
+      "code": "N",
+      "title": "Intermediate Conversation Practice",
+      "level": "Intermediate",
+      "description": "Multi-turn conversations, storytelling, opinions, conditionals, and phone etiquette.",
+      "lesson_count_target": 5
+    }
+  ]
+}

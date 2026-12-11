@@ -1,0 +1,203 @@
+{
+  "lesson_id": "MOD-B-001",
+  "module": "B",
+  "topic": "4 Essential Daily Replies: Yes, No, Okay, I Don't Know",
+  "learning_objective": "Respond instantly in everyday conversations using spoken Tamil's four highest-frequency replies.",
+  "tamil_phrase": "ஆமா • இல்ல • சரி • தெரியாது",
+  "tamil_script": "ஆமா • இல்ல • சரி • தெரியாது",
+  "transliteration": "aa-maa • il-la • sa-ri • te-ri-yaa-du",
+  "english_meaning": "Yes • No • Okay • I don't know",
+  "spoken_equivalent": "ஆமா (aa-maa), இல்ல (il-la), சரி (sa-ri), தெரியாது (te-ri-yaa-du)",
+  "formal_equivalent": "ஆம் (aam), இல்லை (il-lai), சரி (sa-ri), தெரியாது (te-ri-yaa-du)",
+  "regional_variations": "In Tamil Nadu & Malaysia/Singapore, 'ஆமா' (aa-maa) and 'இல்ல' (il-la) are standard spoken forms. In Sri Lankan / Jaffna Tamil, 'ஓம்' (ōm) is the everyday spoken word for 'Yes' alongside 'இல்லை' (il-lai). Both are deeply authentic Tamil!",
+  "example_sentences": [
+    { "tamil": "ஆமா, அது சரி.", "transliteration": "aa-maa, a-du sa-ri.", "english": "Yes, that's right / okay." },
+    { "tamil": "இல்ல, எனக்கு தெரியாது.", "transliteration": "il-la, e-nak-ku te-ri-yaa-du.", "english": "No, I don't know." }
+  ],
+  "short_dialogue": [
+    { "speaker": "A", "tamil": "கடை திறந்திருக்கா?", "transliteration": "ka-ḍai ti-ṟan-di-ruk-kaa?", "english": "Is the shop open?" },
+    { "speaker": "B", "tamil": "தெரியாது, போய் பாக்கலாமா?", "transliteration": "te-ri-yaa-du, pōy paak-ka-laa-maa?", "english": "I don't know, shall we go check?" },
+    { "speaker": "A", "tamil": "சரி, வாங்க!", "transliteration": "sa-ri, vaaṅ-ga!", "english": "Okay, let's go!" }
+  ],
+  "pronunciation_guidance": "For 'ஆமா' (aa-maa), keep both 'a' sounds open and smooth. For 'தெரியாது' (te-ri-yaa-du), start with a soft dental 't' (tongue behind upper teeth, not English hard 't') and end with soft 'du'.",
+  "common_mistakes": "Saying textbook 'ஆம்' (aam) abruptly can sound robotic; also forgetting that 'சரி' (sa-ri) covers 'okay / alright / deal!'.",
+  "practice_question": "What spoken Tamil word means 'Okay / Alright'?",
+  "answer_key": "சரி (sa-ri).",
+  "localizations": {
+    "en": {
+      "localized_title": "4 Tamil Replies You'll Use Every Single Day",
+      "natural_explanation": "Master these four spoken words first and you can immediately react to almost any question in Tamil—plus know why Sri Lankan speakers say 'ஓம்' (ōm) for yes while Indian/Malaysian speakers say 'ஆமா' (aamaa).",
+      "tamil_script": "ஆமா • இல்ல • சரி • தெரியாது",
+      "pronunciation_guide": "aa-maa (Yes) • il-la (No) • sa-ri (Okay) • te-ri-yaa-du (I don't know)",
+      "voiceover_script": "Four spoken Tamil words you will use every single day! Number 1: Yes is ஆமா (aa-maa)—or ஓம் (ōm) in Sri Lankan Tamil. Number 2: No is இல்ல (il-la). Number 3: Okay is சரி (sa-ri). Number 4: I don't know is தெரியாது (te-ri-yaa-du). Quick check: how do you say 'Okay'? Save this cheat sheet!",
+      "onscreen_text": {
+        "hook": "4 Tamil Survival Replies",
+        "hero_tamil": "ஆமா • இல்ல • சரி • தெரியாது",
+        "phonetic": "aa-maa • il-la • sa-ri • te-ri-yaa-du",
+        "example": "Sri Lankan Tamil 'Yes' = ஓம் (ōm)",
+        "quiz": "Which one means OKAY?"
+      },
+      "subtitles": [
+        { "start": 0.0, "end": 3.5, "text": "4 spoken Tamil replies you'll use every single day:" },
+        { "start": 3.5, "end": 8.0, "text": "Yes = ஆமா (aa-maa) • Sri Lankan = ஓம் (ōm). No = இல்ல (il-la)." },
+        { "start": 8.0, "end": 13.0, "text": "Okay = சரி (sa-ri). I don't know = தெரியாது (te-ri-yaa-du)." },
+        { "start": 13.0, "end": 18.0, "text": "Save this cheat sheet & comment what 'சரி' means!" }
+      ],
+      "caption": "4 essential spoken Tamil words to memorize today 👇\n\n1. ஆமா (aa-maa) = Yes (Sri Lankan Tamil: ஓம் / ōm)\n2. இல்ல (il-la) = No\n3. சரி (sa-ri) = Okay / Alright\n4. தெரியாது (te-ri-yaa-du) = I don't know\n\nSave this post so you never freeze when someone asks a question!",
+      "keywords_hashtags": ["#LearnTamil", "#SpokenTamil", "#TamilVocabulary", "#TamilBasics", "#TamilBridge"],
+      "cta": "Save this & test yourself in the comments!",
+      "quiz_prompt": "How do you say 'I don't know' in spoken Tamil?",
+      "reel_production_instructions": "9:16 Reel (18s). 4-row clean Ivory card reveal with Teal checkmarks & regional pill for ஓம்."
+    },
+    "ms": {
+      "localized_title": "4 Jawapan Pantas Bahasa Tamil Yang Digunakan Setiap Hari",
+      "natural_explanation": "Dengan 4 perkataan ini sahaja, anda sudah boleh menjawab kebanyakan soalan harian dalam Bahasa Tamil: Ya (ஆமா), Tidak (இல்ல), Baik/Okey (சரி), dan Saya tidak tahu (தெரியாது).",
+      "tamil_script": "ஆமா • இல்ல • சரி • தெரியாது",
+      "pronunciation_guide": "aa-maa (Ya) • il-la (Tidak) • sa-ri (Okey) • te-ri-yaa-du (Tak tahu)",
+      "voiceover_script": "Empat perkataan Tamil harian yang wajib anda tahu! Satu: Ya ialah ஆமா (aa-maa). Dua: Tidak ialah இல்ல (il-la). Tiga: Okey ialah சரி (sa-ri). Empat: Tak tahu ialah தெரியாது (te-ri-yaa-du). Cuba komen maksud 'சரி' dan simpan video ni!",
+      "onscreen_text": {
+        "hook": "4 Perkataan Wajib Bahasa Tamil",
+        "hero_tamil": "ஆமா • இல்ல • சரி • தெரியாது",
+        "phonetic": "aa-maa (Ya) • il-la (Tidak) • sa-ri (Okey) • te-ri-yaa-du (Tak tahu)",
+        "example": "சரி = Okey / Baiklah",
+        "quiz": "Apakah maksud தெரியாது?"
+      },
+      "subtitles": [
+        { "start": 0.0, "end": 3.5, "text": "4 perkataan Tamil paling kerap dipakai setiap hari:" },
+        { "start": 3.5, "end": 8.0, "text": "Ya = ஆமா (aa-maa) • Tidak = இல்ல (il-la)." },
+        { "start": 8.0, "end": 13.0, "text": "Okey = சரி (sa-ri) • Tak tahu = தெரியாது (te-ri-yaa-du)." },
+        { "start": 13.0, "end": 18.0, "text": "Simpan nota ini & komen jawapan anda!" }
+      ],
+      "caption": "4 jawapan paling berguna dalam perbualan Tamil harian 🇲🇾\n\n1. ஆமா (aa-maa) = Ya\n2. இல்ல (il-la) = Tidak\n3. சரி (sa-ri) = Okey / Baiklah\n4. தெரியாது (te-ri-yaa-du) = Tidak tahu\n\nSimpan pos ini supaya senang diulang kaji!",
+      "keywords_hashtags": ["#BelajarBahasaTamil", "#BahasaTamil", "#TamilMalaysia", "#KosaKataTamil", "#TamilBridge"],
+      "cta": "Simpan nota ini sekarang!",
+      "quiz_prompt": "Bagaimana sebut 'Okey' dalam Bahasa Tamil?",
+      "reel_production_instructions": "9:16 Reel (18s). Malay badge '🇲🇾 BM → தமிழ்'."
+    },
+    "fr": {
+      "localized_title": "4 réponses indispensables en tamoul de tous les jours",
+      "natural_explanation": "Avec ces quatre mots courants, vous pouvez répondre immédiatement à presque toutes les questions du quotidien : Oui (ஆமா), Non (இல்ல), D'accord (சரி), Je ne sais pas (தெரியாது).",
+      "tamil_script": "ஆமா • இல்ல • சரி • தெரியாது",
+      "pronunciation_guide": "â-mâ (Oui) • il-la (Non) • sa-ri (D'accord) • té-ri-yâ-dou (Je ne sais pas)",
+      "voiceover_script": "Quatre réponses tamoules à connaître dès aujourd'hui ! Oui : ஆமா (â-mâ) — ou ஓம் au Sri Lanka. Non : இல்ல (il-la). D'accord : சரி (sa-ri). Je ne sais pas : தெரியாது (té-ri-yâ-dou). Enregistrez ce mémo et dites en commentaire ce que veut dire « சரி » !",
+      "onscreen_text": {
+        "hook": "4 Réponses Essentielles en Tamoul",
+        "hero_tamil": "ஆமா • இல்ல • சரி • தெரியாது",
+        "phonetic": "â-mâ • il-la • sa-ri • té-ri-yâ-dou",
+        "example": "சரி = D'accord / OK",
+        "quiz": "Que veut dire சரி ?"
+      },
+      "subtitles": [
+        { "start": 0.0, "end": 3.5, "text": "4 mots tamouls indispensables au quotidien :" },
+        { "start": 3.5, "end": 8.0, "text": "Oui = ஆமா (Sri Lanka : ஓம்) • Non = இல்ல (il-la)." },
+        { "start": 8.0, "end": 13.0, "text": "D'accord = சரி (sa-ri) • Je ne sais pas = தெரியாது." },
+        { "start": 13.0, "end": 18.0, "text": "Enregistrez ce Reel pour réviser !" }
+      ],
+      "caption": "4 réponses essentielles en tamoul parlé 🇫🇷\n\n1. ஆமா (â-mâ) = Oui (tamoul sri-lankais : ஓம்)\n2. இல்ல (il-la) = Non\n3. சரி (sa-ri) = D'accord / OK\n4. தெரியாது (té-ri-yâ-dou) = Je ne sais pas\n\nEnregistrez pour ne plus bloquer en conversation !",
+      "keywords_hashtags": ["#ApprendreLeTamoul", "#TamoulOral", "#VocabulaireTamoul", "#TamoulDébutant", "#TamilBridge"],
+      "cta": "Enregistrez ce mémo !",
+      "quiz_prompt": "Comment dit-on « Je ne sais pas » en tamoul ?",
+      "reel_production_instructions": "9:16 Reel (18s). French badge '🇫🇷 FR → தமிழ்'."
+    },
+    "de": {
+      "localized_title": "4 Tamil-Antworten, die du jeden Tag brauchst",
+      "natural_explanation": "Mit diesen vier Alltagswörtern kannst du sofort auf fast jede Frage reagieren: Ja (ஆமா / im Sri-Lanka-Tamil ஓம்), Nein (இல்ல), Okay (சரி) und Ich weiß nicht (தெரியாது).",
+      "tamil_script": "ஆமா • இல்ல • சரி • தெரியாது",
+      "pronunciation_guide": "aa-maa (Ja) • il-la (Nein) • sa-ri (Okay) • te-ri-jaa-du (Weiß nicht)",
+      "voiceover_script": "Vier kurze Wörter, die du im Tamil täglich hörst! Eins: Ja heißt ஆமா – oder ஓம் im Sri-Lanka-Tamil. Zwei: Nein heißt இல்ல. Drei: Okay heißt சரி. Vier: Ich weiß nicht heißt தெரியாது. Speicher dir diese Übersicht und schreib „சரி“ in die Kommentare!",
+      "onscreen_text": {
+        "hook": "4 Tägliche Antworten auf Tamil",
+        "hero_tamil": "ஆமா • இல்ல • சரி • தெரியாது",
+        "phonetic": "aa-maa • il-la • sa-ri • te-ri-jaa-du",
+        "example": "Sri-Lanka-Tamil „Ja“ = ஓம் (oom)",
+        "quiz": "Was heißt சரி?"
+      },
+      "subtitles": [
+        { "start": 0.0, "end": 3.5, "text": "4 Tamil-Antworten für jeden Tag:" },
+        { "start": 3.5, "end": 8.0, "text": "Ja = ஆமா (Sri Lanka: ஓம்) • Nein = இல்ல." },
+        { "start": 8.0, "end": 13.0, "text": "Okay = சரி (sa-ri) • Weiß nicht = தெரியாது." },
+        { "start": 13.0, "end": 18.0, "text": "Speichere dieses Video für deinen Alltag!" }
+      ],
+      "caption": "4 Basis-Antworten im gesprochenen Tamil 🇩🇪🇨🇭🇦🇹\n\n1. ஆமா (aa-maa) = Ja (im Sri-Lanka-Tamil: ஓம்)\n2. இல்ல (il-la) = Nein\n3. சரி (sa-ri) = Okay / Einverstanden\n4. தெரியாது (te-ri-jaa-du) = Ich weiß nicht\n\nSpeichern & direkt üben!",
+      "keywords_hashtags": ["#TamilLernen", "#GesprochenesTamil", "#TamilVokabeln", "#TamilFürAnfänger", "#TamilBridge"],
+      "cta": "Speichern & direkt üben!",
+      "quiz_prompt": "Was bedeutet தெரியாது?",
+      "reel_production_instructions": "9:16 Reel (18s). German badge '🇩🇪 DE → தமிழ்'."
+    },
+    "ja": {
+      "localized_title": "毎日必ず使う！タミル語の基本リアクション4選",
+      "natural_explanation": "まずはこの4つを覚えるだけで会話のテンポが一気に良くなります。「はい（ஆமா）」「いいえ（இல்ல）」「わかりました／OK（சரி）」「わかりません／知りません（தெரியாது）」。",
+      "tamil_script": "ஆமா • இல்ல • சரி • தெரியாது",
+      "pronunciation_guide": "アーマー（はい）・イッラ（いいえ）・サリ（OK）・テリヤードゥ（知らない）",
+      "voiceover_script": "毎日使えるタミル語の基本リアクション4つ！1つ目「はい」は ஆமா（アーマー）。2つ目「いいえ」は இல்ல（イッラ）。3つ目「OK・了解」は சரி（サリ）。4つ目「分かりません」は தெரியாது（テリヤードゥ）。復習用に保存して使ってみましょう！",
+      "onscreen_text": {
+        "hook": "毎日使う基本リアクション4選",
+        "hero_tamil": "ஆமா • இல்ல • சரி • தெரியாது",
+        "phonetic": "アーマー • イッラ • サリ • テリヤードゥ",
+        "example": "சரி (サリ) = OK・了解！",
+        "quiz": "「OK」はどれ？"
+      },
+      "subtitles": [
+        { "start": 0.0, "end": 3.5, "text": "毎日使えるタミル語の基本フレーズ4選：" },
+        { "start": 3.5, "end": 8.0, "text": "はい＝ஆமா（スリランカ：ஓம்）／ いいえ＝இல்ல" },
+        { "start": 8.0, "end": 13.0, "text": "OK＝சரி（サリ）／ 知らない＝தெரியாது" },
+        { "start": 13.0, "end": 18.0, "text": "保存して声に出して覚えてみましょう！" }
+      ],
+      "caption": "タミル語初心者がまず覚えるべき4つの返事 🇯🇵\n\n1. ஆமா (アーマー) = はい（スリランカでは ஓம்）\n2. இல்ல (イッラ) = いいえ\n3. சரி (サリ) = OK・わかりました\n4. தெரியாது (テリヤードゥ) = 知りません\n\n保存して毎日見返してください！",
+      "keywords_hashtags": ["#タミル語", "#タミル語単語", "#タミル語初心者", "#海外旅行", "#TamilBridge"],
+      "cta": "保存して繰り返し見返そう！",
+      "quiz_prompt": "「சரி」の意味は何ですか？",
+      "reel_production_instructions": "9:16 Reel (18s). Japanese badge '🇯🇵 JP → தமிழ்'."
+    },
+    "ko": {
+      "localized_title": "매일 쓰는 타밀어 핵심 대답 4가지!",
+      "natural_explanation": "타밀어 회화를 시작할 때 가장 많이 쓰이는 4가지 대답입니다: 네(ஆமா), 아니요(இல்ல), 좋아요/알겠어요(சரி), 몰라요(தெரியாது).",
+      "tamil_script": "ஆமா • இல்ல • சரி • தெரியாது",
+      "pronunciation_guide": "아마 (네) • 일라 (아니요) • 사리 (좋아요) • 테리야두 (몰라요)",
+      "voiceover_script": "타밀어로 매일 쓰게 되는 핵심 대답 4가지! 첫째, '네'는 ஆமா(아마). 둘째, '아니요'는 இல்ல(일라). 셋째, '좋아요·오케이'는 சரி(사리). 넷째, '모르겠어요'는 தெரியாது(테리야두). 지금 저장하고 댓글로 'சரி'의 뜻을 맞혀보세요!",
+      "onscreen_text": {
+        "hook": "매일 쓰는 타밀어 대답 4가지",
+        "hero_tamil": "ஆமா • இல்ல • சரி • தெரியாது",
+        "phonetic": "아마 • 일라 • 사리 • 테리야두",
+        "example": "சரி (사리) = 좋아요 / OK",
+        "quiz": "'சரி'는 무슨 뜻일까요?"
+      },
+      "subtitles": [
+        { "start": 0.0, "end": 3.5, "text": "매일 쓰는 타밀어 핵심 리액션 4가지:" },
+        { "start": 3.5, "end": 8.0, "text": "네 = ஆமா (스리랑카: ஓம்) • 아니요 = இல்ல" },
+        { "start": 8.0, "end": 13.0, "text": "오케이 = சரி (사리) • 몰라요 = தெரியாது" },
+        { "start": 13.0, "end": 18.0, "text": "저장해 두고 바로 써보세요!" }
+      ],
+      "caption": "타밀어 초보 생존 필수 표현 4가지 🇰🇷\n\n1. ஆமா (아마) = 네\n2. இல்ல (일라) = 아니요\n3. சரி (사리) = 좋아요 / 알겠어요\n4. தெரியாது (테리야두) = 잘 몰라요\n\n저장해 두고 오늘 바로 활용해 보세요!",
+      "keywords_hashtags": ["#타밀어", "#타밀어기초", "#타밀어단어", "#타밀어회화", "#TamilBridge"],
+      "cta": "저장하고 댓글로 복습해 보세요!",
+      "quiz_prompt": "'모르겠어요'를 타밀어로 뭐라고 할까요?",
+      "reel_production_instructions": "9:16 Reel (18s). Korean badge '🇰🇷 KR → தமிழ்'."
+    },
+    "si": {
+      "localized_title": "හැමදාම ඕන වෙන දෙමළ පිළිතුරු 4ක්!",
+      "natural_explanation": "ඕනෑම කතාබහකදී වැඩිපුරම ඕන වෙන වචන 4: ඔව් (ලංකාවේ 'ஓம்' / ඉන්දියාවේ 'ஆமா'), නැහැ ('இல்ல'), හරි ('சரி'), සහ දන්නේ නෑ ('தெரியாது').",
+      "tamil_script": "ஆமா (ஓம்) • இல்ல • சரி • தெரியாது",
+      "pronunciation_guide": "ඕම් / ආමා (ඔව්) • ඉල්ල (නැහැ) • සරි (හරි) • තෙරියාදු (දන්නේ නෑ)",
+      "voiceover_script": "දෙමළ කතාබහේදී හැමදාම ඕන වෙන වචන 4ක්! ඔව් කියන්න ලංකාවේදී 'ஓம்' (ඉන්දියාවේදී 'ஆமா'). නැහැ කියන්න 'இல்ல'. හරි කියන්න 'சரி' (සරි). දන්නේ නෑ කියන්න 'தெரியாது' (තෙරියාදු). මේක Save කරගෙන කමෙන්ට් කරන්න!",
+      "onscreen_text": {
+        "hook": "දෙමළ කතාබහේ ප්‍රධාන වචන 4",
+        "hero_tamil": "ஓம் / ஆமா • இல்ல • சரி • தெரியாது",
+        "phonetic": "ඕම්/ආමා • ඉල්ල • සරි • තෙරියාදු",
+        "example": "ශ්‍රී ලංකා ව්‍යවහාරය: ඔව් = ஓம் (ඕම්)",
+        "quiz": "'දන්නේ නෑ' කියන්නේ කොහොමද?"
+      },
+      "subtitles": [
+        { "start": 0.0, "end": 3.5, "text": "හැමදාම ඕන වෙන දෙමළ වචන 4ක්:" },
+        { "start": 3.5, "end": 8.0, "text": "ඔව් = ஓம் (ලංකාව) / ஆமா (ඉන්දියාව) • නැහැ = இல்ல." },
+        { "start": 8.0, "end": 13.0, "text": "හරි = சரி (සරි) • දන්නේ නෑ = தெரியாது (තෙරියාදු)." },
+        { "start": 13.0, "end": 18.0, "text": "මේක Save කරලා හෙටම පාවිච්චි කරන්න!" }
+      ],
+      "caption": "එදිනෙදා දෙමළ කතාබහට අත්‍යවශ්‍ය වචන 4 🇱🇰\n\n1. ஓம் / ஆமா = ඔව් (ලංකාවේදී 'ஓம்' වැඩියෙන්ම භාවිතා වේ)\n2. இல்ல = නැහැ\n3. சரி = හරි\n4. தெரியாது = දන්නේ නැහැ\n\nSave කරගෙන අනිත් අයත් එක්ක බෙදාගන්න!",
+      "keywords_hashtags": ["#දෙමළඉගෙනගමු", "#සිංහලෙන්දෙමළ", "#TamilSriLanka", "#SpokenTamil", "#TamilBridge"],
+      "cta": "Save කරගෙන කමෙන්ට් කරන්න!",
+      "quiz_prompt": "ශ්‍රී ලංකාවේ කතා කරන දෙමළෙන් 'ඔව්' යන්නට වැඩිපුර භාවිතා කරන වචනය කුමක්ද?",
+      "reel_production_instructions": "9:16 Reel (18s). Sinhala badge '🇱🇰 SI → தமிழ்'. Emphasize ஓம் alongside ஆமா."
+    }
+  }
+}
