@@ -79,6 +79,14 @@ def validate_deterministic(lesson: dict[str, Any], lang_code: str) -> list[str]:
     if not TAMIL_RE.search(loc.get("tamil_script", "")):
         errors.append(f"[{lang_code}] Localization tamil_script lacks Tamil characters.")
 
+    vo_text = str(loc.get("voiceover_script", "")).strip()
+    if not TAMIL_RE.search(vo_text):
+        errors.append(f"[{lang_code}] voiceover_script must contain Tamil Unicode script so Tamil pronunciation plays accurately.")
+    if lang_code in ("en", "ms", "fr", "de") and len(vo_text.split()) > 105:
+        errors.append(f"[{lang_code}] voiceover_script too long ({len(vo_text.split())} words; max 105).")
+    elif lang_code in ("ja", "ko", "si") and len(vo_text) > 380:
+        errors.append(f"[{lang_code}] voiceover_script too long ({len(vo_text)} chars; max 380).")
+
     onscreen = loc.get("onscreen_text") or {}
     for key in ("hook", "hero_tamil", "phonetic"):
         if not str(onscreen.get(key, "")).strip():

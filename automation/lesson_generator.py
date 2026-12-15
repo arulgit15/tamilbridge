@@ -57,10 +57,12 @@ def localize_master_via_gemini(master: dict[str, Any], target_lang: str, qa_feed
 Localize this master Tamil lesson into {target_lang} ({lang_label}):
 {json.dumps({k: v for k, v in master.items() if k != 'localizations'}, ensure_ascii=False, indent=2)}
 {feedback_note}
-IMPORTANT GROWTH RULES:
+IMPORTANT GROWTH & VOICEOVER RULES:
 - Do NOT mention any PDF or link-in-bio download.
 - End with a comment-first & save-first CTA in {lang_label} (e.g. ask viewers to comment their answer or comment their language for Part 2, and save the post).
 - Make the hook curiosity-driven so viewers watch to the end.
+- Keep `voiceover_script` concise: 50 to 75 words (around 20-28 seconds spoken). NEVER exceed 85 words.
+- In `voiceover_script`, ALWAYS write every spoken Tamil word in Tamil Unicode script (e.g. வணக்கம், வேணும், இல்ல) — NEVER write bare Latin transliteration inside `voiceover_script`, so TTS pronounces Tamil authentically!
 
 Return STRICT JSON for ONLY this localization object:
 {{
@@ -98,23 +100,36 @@ def obtain_verified_lesson(
     day_index: int = 0,
     allow_offline_deterministic: bool = True,
     used_pairs: set[tuple[str, str]] | None = None,
+    recent_lesson_ids: set[str] | None = None,
 ) -> tuple[dict[str, Any], QAResult]:
     """
-    Pick a non-duplicate lesson from the 31-lesson catalog; auto-localize via Gemini if needed
-    and enforce Strict QA (up to 3 attempts).
+    Pick a non-duplicate lesson from the 31-lesson catalog; prefers lessons not
+    recently used in ANY language first, then avoids exact (lesson_id, lang) repeats.
     """
     all_lessons = load_seeded_lessons()
     if not all_lessons:
         raise RuntimeError("No curriculum lessons found in curriculum/.")
 
     used = used_pairs or set()
+    recent_ids = recent_lesson_ids or set()
     start_idx = (day_index + slot_num - 1) % len(all_lessons)
-    candidate = all_lessons[start_idx]
+    candidate = None
+
+    # Pass 1: prefer lesson_id not posted recently in ANY language
     for offset in range(len(all_lessons)):
         probe = all_lessons[(start_idx + offset) % len(all_lessons)]
-        if (probe["lesson_id"], target_lang) not in used:
+        if probe["lesson_id"] not in recent_ids and (probe["lesson_id"], target_lang) not in used:
             candidate = probe
             break
+
+    # Pass 2: fallback to any lesson not yet posted in target_lang
+    if candidate is None:
+        candidate = all_lessons[start_idx]
+        for offset in range(len(all_lessons)):
+            probe = all_lessons[(start_idx + offset) % len(all_lessons)]
+            if (probe["lesson_id"], target_lang) not in used:
+                candidate = probe
+                break
 
     # 1) Already has cached localization for target_lang
     if target_lang in (candidate.get("localizations") or {}):

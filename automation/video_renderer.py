@@ -306,13 +306,28 @@ def render_reel_video(
     """Render 4 timed beat PNGs in Chromium and compile into 1080x1920 MP4 + SRT."""
     style_variant = SLOT_REEL_STYLE.get(slot_num, "classic_ivory")
     loc = lesson["localizations"][lang_code]
-    subtitles = loc.get("subtitles") or [
-        {"start": 0.0, "end": audio_duration * 0.25, "text": loc.get("localized_title", "")},
-        {"start": audio_duration * 0.25, "end": audio_duration * 0.55, "text": loc.get("pronunciation_guide", "")},
-        {"start": audio_duration * 0.55, "end": audio_duration * 0.8, "text": (loc.get("onscreen_text") or {}).get("example", "")},
-        {"start": audio_duration * 0.8, "end": audio_duration, "text": loc.get("cta", "")},
+    total_dur = max(audio_duration, 12.0)
+    beat_weights = [0.22, 0.30, 0.26, 0.22]
+
+    raw_subs = loc.get("subtitles") or []
+    texts = [str(s.get("text", "")).strip() for s in raw_subs if str(s.get("text", "")).strip()]
+    fallback_texts = [
+        str(loc.get("localized_title", "")),
+        str(loc.get("pronunciation_guide", "")),
+        str((loc.get("onscreen_text") or {}).get("example", "")),
+        str(loc.get("cta", "")),
     ]
-    write_srt(subtitles, out_srt_path)
+    while len(texts) < 4:
+        texts.append(fallback_texts[len(texts)])
+
+    # Scale subtitle timestamps proportionally to actual audio duration so SRT never drifts
+    synced_subtitles: list[dict[str, Any]] = []
+    cursor = 0.0
+    for txt, w in zip(texts[:4], beat_weights):
+        end_t = cursor + total_dur * w
+        synced_subtitles.append({"start": cursor, "end": end_t, "text": txt})
+        cursor = end_t
+    write_srt(synced_subtitles, out_srt_path)
 
     modes = ["hook", "drill", "example", "quiz"]
     os.makedirs(work_dir, exist_ok=True)
@@ -323,7 +338,7 @@ def render_reel_video(
         browser = p.chromium.launch()
         page = browser.new_page(viewport={"width": W, "height": H})
         for idx, mode in enumerate(modes):
-            sub_txt = str(subtitles[min(idx, len(subtitles) - 1)].get("text", ""))
+            sub_txt = str(synced_subtitles[idx].get("text", ""))
             doc = _build_beat_html(lesson, loc, lang_code, idx, len(modes), sub_txt, mode, style_variant)
             page.set_content(doc, wait_until="load")
             frame_file = os.path.join(work_dir, f"beat_{idx}.png")
@@ -331,8 +346,6 @@ def render_reel_video(
             frame_paths.append(frame_file)
         browser.close()
 
-    total_dur = max(audio_duration, 12.0)
-    beat_weights = [0.22, 0.30, 0.26, 0.22]
     concat_file = os.path.join(work_dir, "frames.txt")
     with open(concat_file, "w", encoding="utf-8") as f:
         for path, w in zip(frame_paths, beat_weights):

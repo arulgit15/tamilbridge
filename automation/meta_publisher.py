@@ -27,7 +27,7 @@ def _gh_pages_base_url(repo_slug: str) -> str:
     return f"https://{owner}.github.io/{repo}"
 
 
-def _wait_for_public_url(url: str, timeout_sec: int = 150) -> None:
+def _wait_for_public_url(url: str, timeout_sec: int = 240) -> None:
     deadline = time.time() + timeout_sec
     while time.time() < deadline:
         try:
@@ -133,13 +133,26 @@ def _poll_ig_container(creation_id: str, token: str, timeout_sec: int = 180) -> 
     raise TimeoutError(f"Timed out waiting for IG container {creation_id}")
 
 
+def _meta_post(url: str, *, data: dict | None = None, json_body: dict | None = None, max_retries: int = 3) -> requests.Response:
+    """POST to Meta Graph API with exponential backoff on transient 5xx errors."""
+    last_resp = None
+    for attempt in range(1, max_retries + 1):
+        resp = requests.post(url, data=data, json=json_body, timeout=60)
+        last_resp = resp
+        if resp.status_code not in (500, 502, 503):
+            return resp
+        if attempt < max_retries:
+            time.sleep(4 * attempt)
+    return last_resp
+
+
 def publish_reel(video_url: str, caption: str) -> dict[str, str]:
     """Publish a 9:16 Reel to both Instagram and Facebook Page."""
     token = os.environ["META_ACCESS_TOKEN"]
     ig_id = os.environ["INSTAGRAM_ACCOUNT_ID"]
     page_id = os.environ["FACEBOOK_PAGE_ID"]
 
-    ig_create = requests.post(
+    ig_create = _meta_post(
         f"{GRAPH_BASE}/{ig_id}/media",
         data={
             "media_type": "REELS",
@@ -148,16 +161,14 @@ def publish_reel(video_url: str, caption: str) -> dict[str, str]:
             "share_to_feed": "true",
             "access_token": token,
         },
-        timeout=60,
     )
     ig_create.raise_for_status()
     creation_id = ig_create.json()["id"]
     _poll_ig_container(creation_id, token)
 
-    ig_pub = requests.post(
+    ig_pub = _meta_post(
         f"{GRAPH_BASE}/{ig_id}/media_publish",
         data={"creation_id": creation_id, "access_token": token},
-        timeout=60,
     )
     ig_pub.raise_for_status()
     ig_media_id = ig_pub.json()["id"]
@@ -190,15 +201,14 @@ def publish_carousel(image_urls: list[str], caption: str) -> dict[str, str]:
 
     children_ids: list[str] = []
     for url in image_urls:
-        c = requests.post(
+        c = _meta_post(
             f"{GRAPH_BASE}/{ig_id}/media",
             data={"image_url": url, "is_carousel_item": "true", "access_token": token},
-            timeout=60,
         )
         c.raise_for_status()
         children_ids.append(c.json()["id"])
 
-    parent = requests.post(
+    parent = _meta_post(
         f"{GRAPH_BASE}/{ig_id}/media",
         data={
             "media_type": "CAROUSEL",
@@ -206,16 +216,14 @@ def publish_carousel(image_urls: list[str], caption: str) -> dict[str, str]:
             "caption": caption,
             "access_token": token,
         },
-        timeout=60,
     )
     parent.raise_for_status()
     parent_id = parent.json()["id"]
     _poll_ig_container(parent_id, token)
 
-    ig_pub = requests.post(
+    ig_pub = _meta_post(
         f"{GRAPH_BASE}/{ig_id}/media_publish",
         data={"creation_id": parent_id, "access_token": token},
-        timeout=60,
     )
     ig_pub.raise_for_status()
     ig_media_id = ig_pub.json()["id"]

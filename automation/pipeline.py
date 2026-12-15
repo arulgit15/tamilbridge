@@ -52,26 +52,29 @@ def pick_language(slot_num: int, day_index: int, override: str | None) -> str:
     return pool[day_index % len(pool)]
 
 
-def fetch_recent_used_pairs() -> set[tuple[str, str]]:
-    """Fetch recently published (lesson_id, language_code) pairs from Google Sheet to prevent duplicates."""
+def fetch_recent_history() -> tuple[set[tuple[str, str]], set[str]]:
+    """Fetch published (lesson_id, language_code) pairs and last 5 lesson_ids to avoid repetition."""
     webhook = os.environ.get("APPS_SCRIPT_WEBHOOK_URL", "").strip()
     if not webhook:
-        return set()
+        return set(), set()
     try:
         r = requests.get(webhook, timeout=15)
         if not r.ok:
-            return set()
+            return set(), set()
         runs = r.json().get("runs") or []
         used: set[tuple[str, str]] = set()
+        recent_ids: list[str] = []
         for row in runs:
             if row.get("Status") == "published":
                 lid = str(row.get("Lesson ID", "")).strip()
                 lang = str(row.get("Language", "")).strip().lower()
                 if lid and lang:
                     used.add((lid, lang))
-        return used
+                    if lid not in recent_ids and len(recent_ids) < 5:
+                        recent_ids.append(lid)
+        return used, set(recent_ids)
     except Exception:
-        return set()
+        return set(), set()
 
 
 def log_run(payload: dict) -> None:
@@ -111,13 +114,14 @@ def main() -> None:
 
     print(f"=== TAMILBRIDGE ZERO-DB PIPELINE | Slot {args.slot} ({fmt}) | Lang={lang} | DryRun={is_dry} ===")
 
-    used_pairs = fetch_recent_used_pairs()
+    used_pairs, recent_ids = fetch_recent_history()
     lesson, qa = obtain_verified_lesson(
         slot_num=args.slot,
         target_lang=lang,
         day_index=day_index,
         allow_offline_deterministic=True,
         used_pairs=used_pairs,
+        recent_lesson_ids=recent_ids,
     )
     lesson_id = lesson.get("lesson_id", "UNKNOWN")
 
