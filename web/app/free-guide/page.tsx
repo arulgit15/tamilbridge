@@ -4,18 +4,7 @@ import React, { useState } from "react";
 import Link from "next/link";
 import { ArrowLeft, Download, CheckCircle2, FileText } from "lucide-react";
 
-const LANG_OPTIONS = [
-  { code: "en", label: "English" },
-  { code: "ms", label: "Bahasa Melayu" },
-  { code: "fr", label: "Français" },
-  { code: "de", label: "Deutsch" },
-  { code: "ja", label: "日本語" },
-  { code: "ko", label: "한국어" },
-  { code: "si", label: "සිංහල" },
-];
-
 export default function FreeGuidePage() {
-  const [lang, setLang] = useState("en");
   const [email, setEmail] = useState("");
   const [country, setCountry] = useState("");
   const [unlocked, setUnlocked] = useState(false);
@@ -27,7 +16,7 @@ export default function FreeGuidePage() {
     const res = await fetch("/api/subscribe", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ email, native_language: lang, country }),
+      body: JSON.stringify({ email, country }),
     });
     const data = await res.json();
     if (!res.ok) {
@@ -47,29 +36,18 @@ export default function FreeGuidePage() {
 
         <div className="bg-white border-2 border-[#E5E0D8] border-l-8 border-l-[#C84B31] rounded-3xl p-8 space-y-6">
           <div className="text-xs font-bold uppercase tracking-wider text-[#146C78]">
-            Free Beginner Resource • 7 Languages
+            Free Beginner Resource • English → Tamil
           </div>
           <h1 className="text-3xl sm:text-4xl font-extrabold">
-            Free 7-Language Spoken Tamil Starter PDF & Worksheets
+            Free Spoken Tamil Starter PDF & Practice Worksheets
           </h1>
           <p className="text-[#5C645E] leading-relaxed">
-            Includes 31 foundational spoken Tamil phrases with authentic Tamil script, clear phonetics,
-            Indian & Sri Lankan regional notes, plus printable beginner practice worksheets with answer keys.
+            Includes 31 foundational spoken Tamil phrases with authentic Tamil script, clear English phonetics,
+            Indian & Sri Lankan regional notes, plus printable practice worksheets with answer keys.
           </p>
 
           <form onSubmit={handleUnlock} className="space-y-4">
-            <div className="grid sm:grid-cols-3 gap-3">
-              <select
-                value={lang}
-                onChange={(e) => setLang(e.target.value)}
-                className="px-4 py-3 rounded-xl border border-[#E5E0D8] bg-[#FAF7F2] text-sm font-semibold"
-              >
-                {LANG_OPTIONS.map((l) => (
-                  <option key={l.code} value={l.code}>
-                    {l.label}
-                  </option>
-                ))}
-              </select>
+            <div className="grid sm:grid-cols-2 gap-3">
               <input
                 type="email"
                 required

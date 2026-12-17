@@ -5,7 +5,6 @@ export async function POST(req: NextRequest) {
     const body = await req.json();
     const email = String(body.email || "").trim().toLowerCase();
     const name = String(body.name || "").trim();
-    const nativeLanguage = String(body.native_language || "en").trim();
     const country = String(body.country || "").trim();
 
     if (!email || !email.includes("@")) {
@@ -28,7 +27,6 @@ export async function POST(req: NextRequest) {
         type: "subscriber",
         name,
         email,
-        native_language: nativeLanguage,
         country,
         pdf_downloaded: true,
         course_waitlist: Boolean(body.course_waitlist),

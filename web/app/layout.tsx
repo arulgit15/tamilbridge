@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "TamilBridge — Learn Real Spoken Tamil From Your Own Language",
+  title: "TamilBridge — Learn Real Spoken Tamil in Plain English",
   description:
-    "Practical spoken Tamil lessons taught naturally in English, Malay, French, German, Japanese, Korean, and Sinhala.",
+    "Practical everyday spoken Tamil lessons taught clearly in plain English with Tamil script, phonetics, and respectful regional notes.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

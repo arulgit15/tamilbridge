@@ -1,5 +1,5 @@
 """
-Generate Printable Lead Magnet PDFs for TamilBridge using Playwright Chromium:
+Generate Printable English -> Tamil Starter PDFs using Playwright Chromium:
   1) web/public/downloads/tamilbridge-7-language-starter-guide.pdf
   2) web/public/downloads/tamilbridge-7-day-worksheets.pdf
 """
@@ -42,7 +42,6 @@ def build_starter_guide_pdf() -> str:
   .hero {{ background: #FAF7F2; border: 2px solid #E5E0D8; border-left: 8px solid #C84B31; padding: 20px; border-radius: 12px; margin-bottom: 18px; }}
   h1 {{ margin: 0 0 6px 0; font-size: 24px; color: #C84B31; }}
   .sub {{ font-size: 13px; color: #5C645E; margin: 0; }}
-  .lang-strip {{ margin-top: 10px; font-size: 12px; font-weight: 700; color: #146C78; }}
   table {{ width: 100%; border-collapse: collapse; font-size: 12px; }}
   th {{ background: #161B18; color: #FAF7F2; text-align: left; padding: 8px; font-size: 11px; }}
   td {{ border-bottom: 1px solid #E5E0D8; padding: 8px; vertical-align: top; }}
@@ -51,11 +50,8 @@ def build_starter_guide_pdf() -> str:
 </head>
 <body>
   <div class="hero">
-    <h1>TamilBridge: 30 Essential Spoken Tamil Phrases</h1>
-    <p class="sub">"Learn real spoken Tamil from your own language, wherever you live."</p>
-    <div class="lang-strip">
-      Welcome • Selamat Datang • Bienvenue • Willkommen • ようこそ • 환영합니다 • සාදරයෙන් පිළිගනිමු
-    </div>
+    <h1>TamilBridge: 31 Essential Spoken Tamil Phrases</h1>
+    <p class="sub">"Sound like a native Tamil speaker, not a textbook." (English → Spoken Tamil)</p>
   </div>
   <table>
     <thead>
@@ -63,14 +59,14 @@ def build_starter_guide_pdf() -> str:
         <th style="width:12%;">ID</th>
         <th style="width:22%;">Spoken Tamil</th>
         <th style="width:22%;">Pronunciation</th>
-        <th style="width:20%;">Meaning</th>
+        <th style="width:20%;">English Meaning</th>
         <th style="width:24%;">Regional & Spoken Notes</th>
       </tr>
     </thead>
     <tbody>{rows_html}</tbody>
   </table>
   <div class="footer">
-    © TamilBridge (@tamilbridge.global) • Original Educational Resource • Spoken & Regional Variations Included
+    © TamilBridge (@tamilbridge) • Original Educational Resource • Spoken & Regional Variations Included
   </div>
 </body>
 </html>"""
@@ -101,8 +97,8 @@ def build_worksheets_pdf() -> str:
 </style>
 </head>
 <body>
-  <h1>TamilBridge — 7-Day Beginner Practice Worksheets</h1>
-  <p style="font-size:12px;color:#5C645E;">Print or fill out on your tablet. Speak every Tamil line aloud 3 times.</p>
+  <h1>TamilBridge — 7-Day Spoken Tamil Practice Worksheets</h1>
+  <p style="font-size:12px;color:#5C645E;">Speak every Tamil line aloud 3 times to build spoken muscle memory.</p>
 
   <h2>Part 1: Spoken vs. Meaning Match</h2>
   <div class="box">

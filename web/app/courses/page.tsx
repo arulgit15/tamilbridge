@@ -8,7 +8,7 @@ const WEEKS = [
   {
     week: "Week 1: Sounds, Greetings & Real Speech",
     topics: [
-      "Spoken vs. Formal Tamil (Centamil) + Regional awareness",
+      "Spoken vs. Textbook Tamil (Centamil) + Regional awareness",
       "Short vs. Long vowels & curled ழ (zha) pronunciation",
       "Natural greetings, introductions & essential daily replies",
     ],
@@ -41,7 +41,6 @@ const WEEKS = [
 
 export default function CoursesPage() {
   const [email, setEmail] = useState("");
-  const [lang, setLang] = useState("en");
   const [joined, setJoined] = useState(false);
 
   async function joinWaitlist(e: React.FormEvent) {
@@ -49,7 +48,7 @@ export default function CoursesPage() {
     const res = await fetch("/api/subscribe", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ email, native_language: lang, course_waitlist: true }),
+      body: JSON.stringify({ email, course_waitlist: true }),
     });
     if (res.ok) {
       setJoined(true);
@@ -72,9 +71,8 @@ export default function CoursesPage() {
             30-Day Real Spoken Tamil Course
           </h1>
           <p className="text-lg text-[#5C645E] max-w-3xl">
-            Step-by-step video lessons, native-language explanations (EN, MS, FR, DE, JP, KR, SI),
-            audio drills, and printable worksheets—built for complete beginners who want real conversation,
-            not textbook stiffness.
+            Step-by-step video lessons taught in plain English, audio drills, and printable worksheets—built
+            for complete beginners who want real conversation, not textbook stiffness.
           </p>
         </div>
 
@@ -97,23 +95,9 @@ export default function CoursesPage() {
         <div className="bg-[#161B18] text-[#FAF7F2] rounded-3xl p-8 space-y-5">
           <h2 className="text-2xl font-extrabold">Join the Early Cohort Waitlist</h2>
           <p className="text-sm text-[#D4CFC7]">
-            No false urgency or countdown timers—we are launching structured language editions based on
-            learner feedback and early demand.
+            No false urgency or countdown timers—join to get notified when the 30-Day Spoken Tamil cohort opens.
           </p>
           <form onSubmit={joinWaitlist} className="flex flex-wrap gap-3">
-            <select
-              value={lang}
-              onChange={(e) => setLang(e.target.value)}
-              className="px-4 py-3 rounded-xl bg-white/10 border border-white/20 text-white text-sm"
-            >
-              <option value="en" className="text-black">English</option>
-              <option value="ms" className="text-black">Malay</option>
-              <option value="fr" className="text-black">French</option>
-              <option value="de" className="text-black">German</option>
-              <option value="ja" className="text-black">Japanese</option>
-              <option value="ko" className="text-black">Korean</option>
-              <option value="si" className="text-black">Sinhala</option>
-            </select>
             <input
               type="email"
               required
@@ -132,7 +116,7 @@ export default function CoursesPage() {
           {joined && (
             <div className="flex items-center gap-2 text-sm font-semibold text-[#E6A817]">
               <CheckCircle2 className="w-4 h-4" />
-              <span>Added to waitlist! Meanwhile, grab the Free Starter PDF.</span>
+              <span>Added to waitlist!</span>
             </div>
           )}
         </div>

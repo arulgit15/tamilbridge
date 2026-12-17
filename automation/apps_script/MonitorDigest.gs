@@ -1,11 +1,10 @@
 /**
- * TamilBridge Zero-DB Operations Monitor, Analytics & Lead Sheet (Google Apps Script)
+ * TamilBridge Operations Monitor, Analytics & Lead Sheet (English -> Tamil)
  * Deploy as a Web App attached to a Google Sheet ("Execute as: Me", "Who has access: Anyone").
  * Tabs auto-created:
- *   1) "Upload_Log"       - Daily Slot 1-5 status, QA score, IG/FB URLs, errors
- *   2) "Daily_Analytics"  - Account followers, views, reach, saves, shares, country JSON
- *   3) "Market_Scorecard" - Per-language aggregate (Views, Saves/1k, Shares/1k, Follows)
- *   4) "Subscribers"      - Email + native language + country from /free-guide & /courses
+ *   1) "Upload_Log"      - Daily Slot 1-5 status, QA score, IG/FB URLs, errors
+ *   2) "Daily_Analytics" - Account followers, views, reach, saves/1k, shares/1k, countries
+ *   3) "Subscribers"     - Email + country from web funnel
  */
 
 function _getOrCreateSheet(ss, name, headers) {
@@ -34,7 +33,7 @@ function doPost(e) {
       data.slot_number || '',
       data.format || '',
       data.lesson_id || '',
-      data.language_code || '',
+      'en',
       data.qa_score || '',
       data.status || '',
       data.ig_post_url || '',
@@ -45,7 +44,7 @@ function doPost(e) {
     var aSheet = _getOrCreateSheet(ss, 'Daily_Analytics', [
       'Date', 'IG Followers', 'FB Followers', 'Posts Synced',
       'Total Views', 'Total Reach', 'Total Saves', 'Total Shares',
-      'Saves Per 1k', 'Shares Per 1k', 'Country Breakdown'
+      'Total Comments', 'Saves Per 1k', 'Shares Per 1k', 'Country Breakdown'
     ]);
     var views = Number(data.total_views || 0);
     var saves = Number(data.total_saves || 0);
@@ -62,40 +61,19 @@ function doPost(e) {
       data.total_reach || 0,
       saves,
       shares,
+      data.total_comments || 0,
       saves1k,
       shares1k,
       JSON.stringify(data.country_breakdown || {})
     ]);
-
-    if (Array.isArray(data.language_breakdown)) {
-      var mSheet = _getOrCreateSheet(ss, 'Market_Scorecard', [
-        'Date', 'Language', 'Posts', 'Views', 'Reach', 'Saves', 'Shares', 'Comments', 'Saves/1k', 'Shares/1k'
-      ]);
-      data.language_breakdown.forEach(function(item) {
-        var v = Number(item.views || 0);
-        mSheet.appendRow([
-          data.date || new Date(),
-          item.language_code || '',
-          item.posts || 0,
-          v,
-          item.reach || 0,
-          item.saves || 0,
-          item.shares || 0,
-          item.comments || 0,
-          v > 0 ? ((Number(item.saves || 0) / v) * 1000).toFixed(2) : '0.00',
-          v > 0 ? ((Number(item.shares || 0) / v) * 1000).toFixed(2) : '0.00'
-        ]);
-      });
-    }
   } else if (data.type === 'subscriber') {
     var sSheet = _getOrCreateSheet(ss, 'Subscribers', [
-      'Timestamp', 'Name', 'Email', 'Native Language', 'Country', 'PDF Unlocked', 'Course Waitlist'
+      'Timestamp', 'Name', 'Email', 'Country', 'Guide Unlocked', 'Course Waitlist'
     ]);
     sSheet.appendRow([
       new Date(),
       data.name || '',
       data.email || '',
-      data.native_language || 'en',
       data.country || '',
       data.pdf_downloaded ? 'YES' : 'NO',
       data.course_waitlist ? 'YES' : 'NO'
@@ -127,7 +105,6 @@ function doGet() {
   var payload = {
     runs: _sheetToObjects(ss.getSheetByName('Upload_Log'), 40),
     analytics: _sheetToObjects(ss.getSheetByName('Daily_Analytics'), 30),
-    markets: _sheetToObjects(ss.getSheetByName('Market_Scorecard'), 70),
     subscribers_count: Math.max(0, (ss.getSheetByName('Subscribers') ? ss.getSheetByName('Subscribers').getLastRow() - 1 : 0))
   };
   return ContentService
@@ -150,7 +127,7 @@ function sendDailyHealthEmail() {
   var body = 'TamilBridge Daily Automation Report (' + todayStr + ')\n\n';
   body += 'Runs today: ' + todayRows.length + ' / 5 slots\n\n';
   todayRows.forEach(function(r) {
-    body += 'Slot ' + r[2] + ' [' + r[3] + ' | ' + r[5] + '] -> ' + r[7] +
+    body += 'Slot ' + r[2] + ' [' + r[3] + '] -> ' + r[7] +
             (r[10] ? (' | Error: ' + r[10]) : '') + '\n';
   });
 

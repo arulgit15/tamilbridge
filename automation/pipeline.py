@@ -1,18 +1,17 @@
 """
-TamilBridge Zero-DB Automated 5-Slot Daily Content Pipeline.
+TamilBridge English -> Tamil Automated 5-Slot Daily Content Pipeline.
 Slots:
   Slot 1 (09:00 AM IST): Carousel #1 (Ivory Editorial)
   Slot 2 (12:30 PM IST): Reel #1 (Classic Ivory Spoken Drill)
-  Slot 3 (03:30 PM IST): Reel #2 (Spoken vs Formal Contrast)
+  Slot 3 (03:30 PM IST): Reel #2 (Spoken vs Textbook Contrast)
   Slot 4 (06:30 PM IST): Carousel #2 (Teal Grammar/Regional)
-  Slot 5 (09:00 PM IST): Reel #3 (Dark Charcoal Recall Quiz)
+  Slot 5 (09:00 PM IST): Reel #3 (Dark Charcoal 3-Second Quiz)
 """
 
 import argparse
 from datetime import date
 import os
 import sys
-import time
 import requests
 
 from carousel_renderer import render_carousel
@@ -33,48 +32,24 @@ SLOT_FORMAT = {
     5: "REEL",
 }
 
-LANG_ROTATION = ["en", "ms", "fr", "de", "ja", "ko", "si"]
 
-
-SLOT_LANG_POOLS = {
-    1: ["ja", "ko", "ms"],          # 09:00 AM IST -> Tokyo/Seoul/KL midday
-    2: ["en"],                      # 12:30 PM IST -> Global EN + EU morning
-    3: ["fr", "de", "si", "ms"],    # 03:30 PM IST -> EU late morning + LK/MY afternoon
-    4: ["en", "fr", "de", "si"],    # 06:30 PM IST -> US morning + EU afternoon + LK evening
-    5: ["si", "en", "fr", "de"],    # 09:00 PM IST -> LK prime time + US/EU daytime
-}
-
-
-def pick_language(slot_num: int, day_index: int, override: str | None) -> str:
-    if override:
-        return override
-    pool = SLOT_LANG_POOLS.get(slot_num, LANG_ROTATION)
-    return pool[day_index % len(pool)]
-
-
-def fetch_recent_history() -> tuple[set[tuple[str, str]], set[str]]:
-    """Fetch published (lesson_id, language_code) pairs and last 5 lesson_ids to avoid repetition."""
+def fetch_recent_published_ids() -> set[str]:
+    """Fetch published lesson_ids from Google Sheet Upload_Log to avoid duplicates."""
     webhook = os.environ.get("APPS_SCRIPT_WEBHOOK_URL", "").strip()
     if not webhook:
-        return set(), set()
+        return set()
     try:
         r = requests.get(webhook, timeout=15)
         if not r.ok:
-            return set(), set()
+            return set()
         runs = r.json().get("runs") or []
-        used: set[tuple[str, str]] = set()
-        recent_ids: list[str] = []
-        for row in runs:
-            if row.get("Status") == "published":
-                lid = str(row.get("Lesson ID", "")).strip()
-                lang = str(row.get("Language", "")).strip().lower()
-                if lid and lang:
-                    used.add((lid, lang))
-                    if lid not in recent_ids and len(recent_ids) < 5:
-                        recent_ids.append(lid)
-        return used, set(recent_ids)
+        return {
+            str(row.get("Lesson ID", "")).strip()
+            for row in runs
+            if row.get("Status") == "published" and str(row.get("Lesson ID", "")).strip()
+        }
     except Exception:
-        return set(), set()
+        return set()
 
 
 def log_run(payload: dict) -> None:
@@ -90,13 +65,11 @@ def log_run(payload: dict) -> None:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="TamilBridge Zero-DB Publishing Pipeline")
+    parser = argparse.ArgumentParser(description="TamilBridge English -> Tamil Publishing Pipeline")
     parser.add_argument("--slot", type=int, default=2, choices=[1, 2, 3, 4, 5])
-    parser.add_argument("--lang", type=str, default=None, choices=LANG_ROTATION)
     parser.add_argument("--dry-run", action="store_true", help="Render & validate without posting to Meta")
     args = parser.parse_args()
 
-    # Ramp-up gate: optionally restrict active slots via ACTIVE_SLOTS env (e.g. "2,4")
     active_raw = os.environ.get("ACTIVE_SLOTS", "").strip()
     if active_raw:
         allowed = {int(x.strip()) for x in active_raw.split(",") if x.strip().isdigit()}
@@ -104,24 +77,20 @@ def main() -> None:
             print(f"[SKIP] Slot {args.slot} not in ACTIVE_SLOTS={sorted(allowed)}.")
             return
 
-    start_ts = time.time()
     today = date.today()
     day_index = today.toordinal()
     fmt = SLOT_FORMAT[args.slot]
-    lang = pick_language(args.slot, day_index, args.lang)
     auto_publish = os.environ.get("AUTO_PUBLISH", "false").lower() == "true"
     is_dry = args.dry_run or not auto_publish
 
-    print(f"=== TAMILBRIDGE ZERO-DB PIPELINE | Slot {args.slot} ({fmt}) | Lang={lang} | DryRun={is_dry} ===")
+    print(f"=== TAMILBRIDGE EN->TA PIPELINE | Slot {args.slot} ({fmt}) | DryRun={is_dry} ===")
 
-    used_pairs, recent_ids = fetch_recent_history()
+    used_ids = fetch_recent_published_ids()
     lesson, qa = obtain_verified_lesson(
         slot_num=args.slot,
-        target_lang=lang,
         day_index=day_index,
         allow_offline_deterministic=True,
-        used_pairs=used_pairs,
-        recent_lesson_ids=recent_ids,
+        used_lesson_ids=used_ids,
     )
     lesson_id = lesson.get("lesson_id", "UNKNOWN")
 
@@ -133,25 +102,24 @@ def main() -> None:
             "slot_number": args.slot,
             "format": fmt,
             "lesson_id": lesson_id,
-            "language_code": lang,
+            "language_code": "en",
             "status": "qa_failed",
             "qa_score": qa.score,
             "error_message": err,
         })
         sys.exit(1)
 
-    print(f"[QA PASS] {lesson_id} ({lang}) | Score={qa.score} | {qa.summary}")
+    print(f"[QA PASS] {lesson_id} (en->ta) | Score={qa.score} | {qa.summary}")
 
-    loc = lesson["localizations"][lang]
+    loc = lesson["localizations"]["en"]
     full_caption = f"{loc['caption']}\n\n{' '.join(loc.get('keywords_hashtags', []))}"
-    slug = f"{today}_{lesson_id}_{lang}_slot{args.slot}"
+    slug = f"{today}_{lesson_id}_en_slot{args.slot}"
 
     if fmt == "REEL":
         audio_dir = os.path.join(OUTPUT_DIR, "audio", slug)
         audio_path, duration = build_lesson_audio(
             loc["voiceover_script"],
             lesson["tamil_phrase"],
-            lang,
             audio_dir,
             slug,
         )
@@ -159,7 +127,6 @@ def main() -> None:
         srt_path = os.path.join(OUTPUT_DIR, "reels", f"{slug}.srt")
         render_reel_video(
             lesson=lesson,
-            lang_code=lang,
             audio_path=audio_path,
             audio_duration=duration,
             out_mp4_path=mp4_path,
@@ -171,7 +138,7 @@ def main() -> None:
         upload_files = [(mp4_path, "reel.mp4")]
     else:
         c_dir = os.path.join(OUTPUT_DIR, "carousels", slug)
-        slide_paths = render_carousel(lesson, lang, c_dir, slot_num=args.slot)
+        slide_paths = render_carousel(lesson, c_dir, slot_num=args.slot)
         print(f"[RENDERED CAROUSEL] {len(slide_paths)} slides in {c_dir}")
         upload_files = [(p, f"slide_{i}.png") for i, p in enumerate(slide_paths, start=1)]
 
@@ -181,7 +148,7 @@ def main() -> None:
             "slot_number": args.slot,
             "format": fmt,
             "lesson_id": lesson_id,
-            "language_code": lang,
+            "language_code": "en",
             "status": "dry_run",
             "qa_score": qa.score,
         })
@@ -196,7 +163,7 @@ def main() -> None:
         "slot_number": args.slot,
         "format": fmt,
         "lesson_id": lesson_id,
-        "language_code": lang,
+        "language_code": "en",
         "status": "published",
         "qa_score": qa.score,
         "ig_post_url": result.get("ig_post_url"),

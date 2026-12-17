@@ -1,8 +1,8 @@
 """
-Lesson Loader & Gemini Free-Tier Auto-Localizer for TamilBridge (Zero-DB).
-Loads curated 7-language lessons from curriculum/lessons/*.json and the 31-lesson
-master catalog from curriculum/lessons_30_master.json. If a master lesson lacks
-a cached localization for target_lang, localizes via Gemini Free Tier + Strict QA.
+English -> Tamil Lesson Loader & Retention-Optimized Generator for TamilBridge.
+Loads curated lessons from curriculum/lessons/*.json and the 31-lesson master
+catalog from curriculum/lessons_30_master.json. Generates high-retention English
+lessons via Gemini Free Tier + Strict QA when a master lesson lacks an 'en' block.
 """
 
 import glob
@@ -17,16 +17,6 @@ from strict_qa_validator import QAResult, run_strict_qa
 ROOT_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 LESSONS_DIR = os.path.join(ROOT_DIR, "curriculum", "lessons")
 MASTER_30_FILE = os.path.join(ROOT_DIR, "curriculum", "lessons_30_master.json")
-
-LANGUAGE_NAMES = {
-    "en": "English (Global)",
-    "ms": "Malay (Malaysia & Brunei)",
-    "fr": "French (France & Francophone)",
-    "de": "German (Germany, Austria, Switzerland)",
-    "ja": "Japanese (Japan)",
-    "ko": "Korean (South Korea)",
-    "si": "Sinhala (Sri Lanka)",
-}
 
 
 def load_seeded_lessons() -> list[dict[str, Any]]:
@@ -44,49 +34,54 @@ def load_seeded_lessons() -> list[dict[str, Any]]:
     return sorted(by_id.values(), key=lambda x: x["lesson_id"])
 
 
-def localize_master_via_gemini(master: dict[str, Any], target_lang: str, qa_feedback: str = "") -> dict[str, Any]:
-    """Localize an existing master lesson into target_lang via Gemini Free Tier."""
-    lang_label = LANGUAGE_NAMES.get(target_lang, target_lang)
+def generate_english_lesson_via_gemini(master: dict[str, Any], qa_feedback: str = "") -> dict[str, Any]:
+    """Generate a psychology-driven English -> Tamil Reel & Carousel script via Gemini."""
     system_prompt = (
-        "You are a senior Tamil educator and native multilingual editor for TamilBridge. "
-        "Write natural, native-quality explanations (never literal MT), preserve the exact Tamil script, "
-        "highlight spoken vs. formal Tamil + regional awareness, and write high-retention hooks + SEO captions."
+        "You are a viral short-form Tamil language creator and Instagram growth strategist for TamilBridge. "
+        "Teach practical SPOKEN Tamil in plain English. Apply viewer psychology: "
+        "1) Open in 0-2s with a Mistake Callout, Social Stakes, or Counter-Intuitive POV hook (never a dry textbook greeting). "
+        "2) Contrast stiff textbook Tamil vs. warm everyday spoken Tamil + respectful regional notes (Indian & Sri Lankan). "
+        "3) Optimize for DM Shares (relatable partner/friend/travel moments) and Saves (crisp cheat-sheet takeaway)."
     )
     feedback_note = f"\nFIX THESE PREVIOUS QA ISSUES:\n{qa_feedback}\n" if qa_feedback else ""
     prompt = f"""
-Localize this master Tamil lesson into {target_lang} ({lang_label}):
+Create a high-retention English -> Tamil Reel/Carousel lesson JSON for:
 {json.dumps({k: v for k, v in master.items() if k != 'localizations'}, ensure_ascii=False, indent=2)}
 {feedback_note}
-IMPORTANT GROWTH & VOICEOVER RULES:
+STRICT RULES:
 - Do NOT mention any PDF or link-in-bio download.
-- End with a comment-first & save-first CTA in {lang_label} (e.g. ask viewers to comment their answer or comment their language for Part 2, and save the post).
-- Make the hook curiosity-driven so viewers watch to the end.
-- Keep `voiceover_script` concise: 50 to 75 words (around 20-28 seconds spoken). NEVER exceed 85 words.
-- In `voiceover_script`, ALWAYS write every spoken Tamil word in Tamil Unicode script (e.g. வணக்கம், வேணும், இல்ல) — NEVER write bare Latin transliteration inside `voiceover_script`, so TTS pronounces Tamil authentically!
+- Use a comment-first + DM-share/save CTA (e.g., "Send this to someone learning Tamil & comment 'PART 2'!").
+- Keep `voiceover_script` punchy: 45 to 65 words (~20-25 seconds spoken). Never exceed 75 words.
+- In `voiceover_script`, ALWAYS write every spoken Tamil word in Tamil Unicode script (e.g. வணக்கம், வேணும், இல்ல) — NEVER bare Latin transliteration inside `voiceover_script`.
+- Provide 8 concise caption cues (`subtitles`) matching the 8 fast visual beats (~2.5s each).
 
-Return STRICT JSON for ONLY this localization object:
+Return STRICT JSON for ONLY this 'en' object:
 {{
   "localized_title": "...",
-  "natural_explanation": "...",
+  "natural_explanation": "concise 1-2 sentence relatable English explanation",
   "tamil_script": "{master['tamil_script']}",
-  "pronunciation_guide": "...",
-  "voiceover_script": "20-30s spoken hook, Tamil pronunciation cue, explanation, example, 2s recall quiz, comment+save CTA",
+  "pronunciation_guide": "clean syllable-hyphenated phonetic guide",
+  "voiceover_script": "45-65 word punchy script: 2s mistake/POV hook -> textbook vs spoken reveal -> real example -> 2s recall challenge -> share/save/comment CTA",
   "onscreen_text": {{
-    "hook": "<= 70 chars scroll-stopping hook in {lang_label}",
+    "hook": "<= 65 chars scroll-stopping Mistake/POV hook (NO lesson IDs)",
     "hero_tamil": "{master['tamil_script']}",
-    "phonetic": "hyphenated phonetic guide",
-    "example": "short example in Tamil + target language",
-    "quiz": "short active recall prompt"
+    "phonetic": "syllable-hyphenated phonetic guide",
+    "example": "short relatable example in Tamil + English",
+    "quiz": "short 3-second active recall challenge"
   }},
   "subtitles": [
-    {{"start": 0.0, "end": 4.0, "text": "..."}},
-    {{"start": 4.0, "end": 9.0, "text": "..."}},
-    {{"start": 9.0, "end": 14.0, "text": "..."}},
-    {{"start": 14.0, "end": 19.0, "text": "..."}}
+    {{"start": 0.0, "end": 2.5, "text": "Beat 1 hook line"}},
+    {{"start": 2.5, "end": 5.0, "text": "Beat 2 textbook mistake"}},
+    {{"start": 5.0, "end": 8.0, "text": "Beat 3 real spoken Tamil"}},
+    {{"start": 8.0, "end": 11.0, "text": "Beat 4 syllable breakdown"}},
+    {{"start": 11.0, "end": 14.5, "text": "Beat 5 real-life POV example"}},
+    {{"start": 14.5, "end": 17.5, "text": "Beat 6 say it out loud challenge"}},
+    {{"start": 17.5, "end": 20.5, "text": "Beat 7 quick recap to save"}},
+    {{"start": 20.5, "end": 23.5, "text": "Beat 8 send to a friend & comment CTA"}}
   ],
-  "caption": "SEO line 1 searchable hook + value bullets + engagement question + comment-for-Part-2 & save CTA (NO PDF mention)",
-  "keywords_hashtags": ["#LearnTamil", "#SpokenTamil", "..."],
-  "cta": "Save this & comment your answer below!",
+  "caption": "Line 1 searchable hook + quick spoken vs textbook recap + comment prompt + DM share/save CTA (NO PDF)",
+  "keywords_hashtags": ["#LearnTamil", "#SpokenTamil", "#TamilForBeginners", "#TamilLanguage", "#TamilBridge"],
+  "cta": "Save this & send to a friend learning Tamil!",
   "quiz_prompt": "...",
   "reel_production_instructions": "..."
 }}
@@ -96,68 +91,51 @@ Return STRICT JSON for ONLY this localization object:
 
 def obtain_verified_lesson(
     slot_num: int,
-    target_lang: str,
     day_index: int = 0,
     allow_offline_deterministic: bool = True,
-    used_pairs: set[tuple[str, str]] | None = None,
-    recent_lesson_ids: set[str] | None = None,
+    used_lesson_ids: set[str] | None = None,
 ) -> tuple[dict[str, Any], QAResult]:
     """
-    Pick a non-duplicate lesson from the 31-lesson catalog; prefers lessons not
-    recently used in ANY language first, then avoids exact (lesson_id, lang) repeats.
+    Pick an English -> Tamil lesson from the 31-lesson catalog, avoiding recently posted
+    lesson IDs, auto-generating missing 'en' scripts via Gemini + Strict QA (up to 3 tries).
     """
     all_lessons = load_seeded_lessons()
     if not all_lessons:
         raise RuntimeError("No curriculum lessons found in curriculum/.")
 
-    used = used_pairs or set()
-    recent_ids = recent_lesson_ids or set()
+    used = used_lesson_ids or set()
     start_idx = (day_index + slot_num - 1) % len(all_lessons)
-    candidate = None
-
-    # Pass 1: prefer lesson_id not posted recently in ANY language
+    candidate = all_lessons[start_idx]
     for offset in range(len(all_lessons)):
         probe = all_lessons[(start_idx + offset) % len(all_lessons)]
-        if probe["lesson_id"] not in recent_ids and (probe["lesson_id"], target_lang) not in used:
+        if probe["lesson_id"] not in used:
             candidate = probe
             break
 
-    # Pass 2: fallback to any lesson not yet posted in target_lang
-    if candidate is None:
-        candidate = all_lessons[start_idx]
-        for offset in range(len(all_lessons)):
-            probe = all_lessons[(start_idx + offset) % len(all_lessons)]
-            if (probe["lesson_id"], target_lang) not in used:
-                candidate = probe
-                break
-
-    # 1) Already has cached localization for target_lang
-    if target_lang in (candidate.get("localizations") or {}):
-        qa = run_strict_qa(candidate, target_lang, allow_offline_deterministic=allow_offline_deterministic)
+    if "en" in (candidate.get("localizations") or {}):
+        qa = run_strict_qa(candidate, allow_offline_deterministic=allow_offline_deterministic)
         if qa.passed:
             return candidate, qa
 
-    # 2) If Gemini key is configured, auto-localize candidate into target_lang (up to 3 QA retries)
     if is_configured():
         work_lesson = dict(candidate)
         work_lesson["localizations"] = dict(candidate.get("localizations") or {})
         feedback = ""
         last_qa = QAResult(passed=False, score=0.0, summary="Not run")
         for _ in range(3):
-            loc = localize_master_via_gemini(work_lesson, target_lang, qa_feedback=feedback)
-            work_lesson["localizations"][target_lang] = loc
-            qa = run_strict_qa(work_lesson, target_lang, allow_offline_deterministic=False)
+            en_loc = generate_english_lesson_via_gemini(work_lesson, qa_feedback=feedback)
+            work_lesson["localizations"]["en"] = en_loc
+            qa = run_strict_qa(work_lesson, allow_offline_deterministic=False)
             last_qa = qa
             if qa.passed:
                 return work_lesson, qa
             feedback = "; ".join(qa.deterministic_errors + qa.llm_issues)
         return work_lesson, last_qa
 
-    # 3) Offline dry-run fallback: pick from pre-localized 7-language lessons
-    pre_localized = [l for l in all_lessons if target_lang in (l.get("localizations") or {})]
+    pre_localized = [l for l in all_lessons if "en" in (l.get("localizations") or {})]
     if pre_localized:
         picked = pre_localized[(day_index + slot_num - 1) % len(pre_localized)]
-        qa = run_strict_qa(picked, target_lang, allow_offline_deterministic=True)
+        qa = run_strict_qa(picked, allow_offline_deterministic=True)
         return picked, qa
 
-    raise RuntimeError(f"No cached localization for '{target_lang}' and GOOGLE_API_KEY is not set.")
+    raise RuntimeError("No cached English lesson found and GOOGLE_API_KEY is not set.")

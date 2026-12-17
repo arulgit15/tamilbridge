@@ -27,7 +27,6 @@ export async function GET() {
 
   let runs: Record<string, unknown>[] = [];
   let analytics: Record<string, unknown>[] = [];
-  let markets: Record<string, unknown>[] = [];
   let subscribersCount = 0;
   let source = "local_json";
 
@@ -39,7 +38,6 @@ export async function GET() {
         const sheetData = await res.json();
         runs = sheetData.runs || [];
         analytics = sheetData.analytics || [];
-        markets = sheetData.markets || [];
         subscribersCount = Number(sheetData.subscribers_count || 0);
         source = "google_sheets + local_json";
       }
@@ -53,7 +51,6 @@ export async function GET() {
     lessons,
     runs,
     analytics,
-    markets,
     subscribersCount,
   });
 }
