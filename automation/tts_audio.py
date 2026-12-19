@@ -83,19 +83,12 @@ def _try_gemini_tts(
         return None
 
     clean_tamil = tamil_phrase.replace("vs", " ").replace("•", ",").strip()
-    if clean_tamil:
-        tts_prompt = (
-            f"Speak this short Reel voiceover warmly, briskly, and clearly in natural English, "
-            f"pronouncing every Tamil word authentically. After the script, pause briefly and repeat "
-            f"the key Tamil phrase slowly once: '{clean_tamil}'.\n\n"
-            f"SCRIPT:\n{voiceover_text}"
-        )
-    else:
-        tts_prompt = (
-            "Speak this short educational Reel voiceover warmly, briskly, and clearly in natural English "
-            "with crisp pacing and helpful emphasis for parents and students.\n\n"
-            f"SCRIPT:\n{voiceover_text}"
-        )
+    tts_prompt = (
+        f"Speak this short Reel voiceover warmly, briskly, and clearly in natural English, "
+        f"pronouncing every Tamil word authentically. After the script, pause briefly and repeat "
+        f"the key Tamil phrase slowly once: '{clean_tamil}'.\n\n"
+        f"SCRIPT:\n{voiceover_text}"
+    )
 
     for model_name in GEMINI_TTS_MODELS:
         try:
