@@ -104,8 +104,8 @@ def validate_packet(packet: dict[str, Any], topic_obj: dict[str, Any], fmt: str)
                 if not sub or not vo or not ost:
                     errors.append(f"reel beat {idx + 1} missing subtitle_tanglish, voiceover_phonetic, or on_screen_text")
                 total_words += len(vo.split())
-            if total_words < 32 or total_words > 115:
-                errors.append(f"reel total voiceover word count {total_words} outside 20-35s budget (32..115)")
+            if total_words < 28 or total_words > 78:
+                errors.append(f"reel total voiceover word count {total_words} outside 20-35s budget (28..78)")
         if not packet.get("hook"):
             errors.append("reel missing hook")
     elif fmt == "carousel":

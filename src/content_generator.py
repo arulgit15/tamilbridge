@@ -424,7 +424,7 @@ AVOID REPEATING RECENT HOOKS: {json.dumps(recent_hooks[-6:])}
 LANGUAGE & BRAND RULES:
 1. Target Tamil business owners, startups, and e-commerce founders using natural SMART TANGLISH:
    - Spoken Tanglish hooks & subtitles (Roman script Tamil + English tech words like website, speed, leads, SEO, AEO, GEO, WhatsApp).
-   - For Reels ONLY, every beat MUST include BOTH `subtitle_tanglish` (Roman Tanglish for subtitles) AND `voiceover_phonetic` (Tamil Unicode script for Tamil words + English words, so Tamil+English TTS pronounces every word cleanly!). Total Reel voiceover across all 4 beats must be 45 to 95 words (fits 20-35 seconds).
+   - For Reels ONLY, every beat MUST include BOTH `subtitle_tanglish` (Roman Tanglish for subtitles) AND `voiceover_phonetic` (Tamil Unicode script for Tamil words + English words, so Tamil+English TTS pronounces every word cleanly!). Keep each beat tight (9-15 words) so total Reel voiceover across all 4 beats is 36 to 68 words (fits cleanly in 20-32 seconds).
    - Carousel slides (6-8 slides) & single-image cards: crisp Tanglish hooks paired with clean plain-English / simple Tanglish bullets so the design stays modern, minimal, and readable.
 2. STRICT ACCURACY: Never invent client results, testimonials, or percentages not in FACT BASIS. Never promise "guaranteed #1 on Google" or "viral".
 3. ZERO AI CLICHÉS: elevate, seamless, unleash, next-gen, game-changer, revolutionary, delve, tapestry, supercharge, cutting-edge.
