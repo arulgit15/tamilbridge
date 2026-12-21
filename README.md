@@ -1,19 +1,21 @@
-# TamilBridge — English-to-Tamil Spoken Tamil Automation
+# Ostrune Digital — Instagram & Facebook Automation (Tamil & Tanglish)
 
-> **"Sound like a native Tamil speaker, not a textbook."**
+Automated **6-post/week** Meta publishing engine for **Ostrune** (`https://ostrune.netlify.app/`), targeting Tamil business owners, startups, e-commerce founders, and creators using natural **Tanglish + English clarity**.
 
-Zero-database, retention-engineered English → Spoken Tamil education engine on Instagram & Facebook (`@tamilbridge`).
+## Weekly Schedule (`IST = UTC+5:30`)
+- **Monday 06:30 PM:** Reel #1 (`ostrune-website-teardown-reel`)
+- **Tuesday 06:30 PM:** Carousel #1 (`1080×1350`, 6–8 slides)
+- **Wednesday 06:30 PM:** Reel #2 (`ostrune-ai-search-seo-reel`)
+- **Thursday 06:30 PM:** Single-Image Post (`1080×1350`)
+- **Friday 06:30 PM:** Reel #3 (`ostrune-founder-whiteboard-reel`)
+- **Saturday 11:00 AM:** Carousel #2 (`1080×1350`, 6–8 slides)
+- **Sunday:** Weekly Meta Insights sync (`sync_meta_analytics.yml`)
 
-## Stack
-- **Lesson Catalog:** Git-tracked JSON in `curriculum/` (31 modules A–N master lessons)
-- **Script Generation & Strict QA:** Google Gemini API Free Tier (`GOOGLE_API_KEY`)
-- **Voice-Over:** `gemini-3.8-flash-tts` primary + inline English/Tamil `edge-tts` fallback
-- **Video & Carousel Engine:** 8-beat 9:16 Reels (`video_renderer.py`) + 6-slide Carousels (`carousel_renderer.py`) via Playwright + FFmpeg
-- **Public Media CDN:** GitHub Pages (`gh-pages` branch, auto-pruned after 14 days)
-- **Scheduler & Monitoring:** GitHub Actions (5 daily slots) + Google Sheets Apps Script (`MonitorDigest.gs`)
-
-## Quick Test
+## Local Dry-Run Testing
 ```bash
-python automation/pipeline.py --slot 2 --dry-run
-python automation/pipeline.py --slot 1 --dry-run
+python src/pipeline.py --format reel --style teardown --dry-run
+python src/pipeline.py --format reel --style ai_search --dry-run
+python src/pipeline.py --format reel --style whiteboard --dry-run
+python src/pipeline.py --format carousel --dry-run
+python src/pipeline.py --format single_image --dry-run
 ```
