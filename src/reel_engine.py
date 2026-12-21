@@ -1,10 +1,11 @@
 """
 Ostrune 9:16 Vertical Reel Motion Engine (1080x1920).
-Implements all 3 custom Ostrune Reel skills via deterministic DirectorTimeline.setTime(t):
+High-contrast mobile-first typography (#6D28D9 royal purple, #18181B deep charcoal,
+#DC2626 crimson, #059669 emerald) implementing all 3 custom Ostrune Reel skills via
+deterministic DirectorTimeline.setTime(t):
   - "teardown"   (ostrune-website-teardown-reel)
   - "ai_search"  (ostrune-ai-search-seo-reel)
   - "whiteboard" (ostrune-founder-whiteboard-reel)
-Captures headless Chromium frames and pipes directly into FFmpeg MP4 muxing with -14 LUFS audio.
 """
 
 import base64
@@ -49,13 +50,13 @@ def _build_reel_html(packet: dict[str, Any], beat_timings: list[dict], total_dur
     font_css, logo_data = _embedded_assets()
     style = packet.get("reel_style", "teardown")
     category = html.escape(str(packet.get("category", "Ostrune Digital")))
-    audience = html.escape(str(packet.get("target_audience", "Tamil Business Owners")))
+    audience = html.escape(str(packet.get("target_audience", "Tamil Founders")))
     timings_json = json.dumps(beat_timings, ensure_ascii=False)
 
     logo_img = (
-        f'<img src="{logo_data}" style="width:38px;height:38px;border-radius:8px;object-fit:contain;" />'
+        f'<img src="{logo_data}" style="width:44px;height:44px;border-radius:10px;object-fit:contain;" />'
         if logo_data
-        else '<div style="width:38px;height:38px;border-radius:8px;background:#9B59B6;"></div>'
+        else '<div style="width:44px;height:44px;border-radius:10px;background:#6D28D9;"></div>'
     )
 
     return f"""<!DOCTYPE html>
@@ -70,7 +71,7 @@ def _build_reel_html(packet: dict[str, Any], beat_timings: list[dict], total_dur
     height: 1920px;
     overflow: hidden;
     background: #FAF8F4;
-    color: #2A2A2A;
+    color: #18181B;
     font-family: 'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   }}
   .canvas {{
@@ -78,25 +79,24 @@ def _build_reel_html(packet: dict[str, Any], beat_timings: list[dict], total_dur
     width: 1080px;
     height: 1920px;
     background:
-      radial-gradient(ellipse 68% 42% at 15% 12%, rgba(155, 89, 182, 0.14) 0%, transparent 70%),
-      radial-gradient(ellipse 58% 40% at 88% 82%, rgba(155, 89, 182, 0.10) 0%, transparent 70%),
+      radial-gradient(ellipse 68% 42% at 15% 12%, rgba(109, 40, 217, 0.14) 0%, transparent 70%),
+      radial-gradient(ellipse 58% 40% at 88% 82%, rgba(124, 58, 237, 0.12) 0%, transparent 70%),
       #FAF8F4;
   }}
   .grid-bg {{
     position: absolute;
     inset: 0;
     background-image:
-      linear-gradient(to right, rgba(155, 89, 182, 0.05) 1px, transparent 1px),
-      linear-gradient(to bottom, rgba(155, 89, 182, 0.05) 1px, transparent 1px),
-      radial-gradient(rgba(107, 114, 128, 0.24) 1.3px, transparent 1.3px);
+      linear-gradient(to right, rgba(109, 40, 217, 0.055) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(109, 40, 217, 0.055) 1px, transparent 1px),
+      radial-gradient(rgba(55, 65, 81, 0.24) 1.4px, transparent 1.4px);
     background-size: 108px 108px, 108px 108px, 24px 24px;
   }}
-  /* Top IG Safe Zone ends ~150px */
   .topbar {{
     position: absolute;
-    top: 155px;
-    left: 60px;
-    right: 85px;
+    top: 145px;
+    left: 56px;
+    right: 82px;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -105,57 +105,56 @@ def _build_reel_html(packet: dict[str, Any], beat_timings: list[dict], total_dur
   .brand-pill {{
     display: flex;
     align-items: center;
-    gap: 12px;
+    gap: 14px;
     background: #FFFFFF;
-    border: 2.5px solid #2A2A2A;
-    border-radius: 14px;
-    padding: 10px 18px;
-    box-shadow: 4px 4px 0px #9B59B6;
+    border: 3px solid #18181B;
+    border-radius: 16px;
+    padding: 11px 20px;
+    box-shadow: 5px 5px 0px #6D28D9;
   }}
-  .brand-title {{ font-size: 23px; font-weight: 800; color: #2A2A2A; line-height: 1.1; }}
-  .brand-sub {{ font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 700; color: #6B7280; text-transform: uppercase; }}
+  .brand-title {{ font-size: 27px; font-weight: 800; color: #18181B; line-height: 1.1; }}
+  .brand-sub {{ font-family: 'JetBrains Mono', monospace; font-size: 15px; font-weight: 800; color: #374151; text-transform: uppercase; }}
   .beat-pill {{
     font-family: 'JetBrains Mono', monospace;
-    font-size: 16px;
+    font-size: 19px;
     font-weight: 800;
-    padding: 10px 18px;
-    border-radius: 12px;
-    border: 2.5px solid #2A2A2A;
-    background: #9B59B6;
+    padding: 12px 22px;
+    border-radius: 14px;
+    border: 3px solid #18181B;
+    background: #6D28D9;
     color: #FFFFFF;
-    box-shadow: 4px 4px 0px #2A2A2A;
+    box-shadow: 5px 5px 0px #18181B;
     text-transform: uppercase;
   }}
   .progress-wrap {{
     position: absolute;
     top: 232px;
-    left: 60px;
-    right: 85px;
-    height: 8px;
+    left: 56px;
+    right: 82px;
+    height: 10px;
     border-radius: 99px;
-    background: #E5E7EB;
-    border: 1.5px solid #2A2A2A;
+    background: #E4E4E7;
+    border: 2px solid #18181B;
     overflow: hidden;
     z-index: 10;
   }}
   .progress-fill {{
     height: 100%;
     width: 0%;
-    background: #9B59B6;
+    background: #6D28D9;
   }}
 
-  /* Main Visual Stage strictly inside safe bounds y: 265..1310, right margin 115px */
   .stage-card {{
     position: absolute;
-    top: 265px;
-    left: 60px;
-    right: 85px;
-    height: 1035px;
+    top: 264px;
+    left: 56px;
+    right: 82px;
+    height: 1040px;
     background: #FFFFFF;
-    border: 3px solid #2A2A2A;
+    border: 3px solid #18181B;
     border-radius: 22px;
-    box-shadow: 10px 10px 0px #D6D2CA;
-    padding: 44px 44px;
+    box-shadow: 10px 10px 0px #D4D4D8;
+    padding: 40px 44px;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -167,155 +166,155 @@ def _build_reel_html(packet: dict[str, Any], beat_timings: list[dict], total_dur
     align-items: center;
     justify-content: space-between;
     gap: 12px;
+    flex-wrap: wrap;
   }}
   .cat-tag {{
     font-family: 'JetBrains Mono', monospace;
-    font-size: 14px;
+    font-size: 17px;
     font-weight: 800;
-    color: #9B59B6;
-    background: #F3EAF8;
-    border: 2px dashed #9B59B6;
-    padding: 7px 14px;
-    border-radius: 8px;
+    color: #5B21B6;
+    background: #EDE9FE;
+    border: 2px solid #7C3AED;
+    padding: 8px 16px;
+    border-radius: 10px;
     text-transform: uppercase;
   }}
   .aud-tag {{
     font-family: 'JetBrains Mono', monospace;
-    font-size: 13px;
-    font-weight: 700;
-    color: #4B5563;
-    background: #F3F4F6;
-    padding: 7px 12px;
+    font-size: 16px;
+    font-weight: 800;
+    color: #18181B;
+    background: #F4F4F5;
+    border: 2px solid #D4D4D8;
+    padding: 8px 14px;
     border-radius: 99px;
   }}
   .headline-wrap {{
-    position: relative;
-    margin: 12px 0;
+    margin: 10px 0 4px;
   }}
   .on-screen-title {{
-    position: relative;
-    z-index: 2;
-    font-size: 56px;
+    font-size: 60px;
     font-weight: 800;
-    line-height: 1.14;
+    line-height: 1.13;
     letter-spacing: -1.2px;
-    color: #2A2A2A;
+    color: #18181B;
   }}
-  .hl-wipe {{
-    position: absolute;
-    left: -6px;
-    bottom: 2px;
-    height: 22px;
-    width: 0%;
-    background: rgba(155, 89, 182, 0.24);
-    border-radius: 6px;
-    z-index: 1;
+  .title-bar {{
+    height: 8px;
+    width: 0px;
+    margin-top: 14px;
+    background: #6D28D9;
+    border-radius: 99px;
   }}
   .visual-box {{
     flex: 1;
     display: flex;
     flex-direction: column;
     justify-content: center;
-    gap: 22px;
-    padding: 18px 0;
+    gap: 24px;
+    padding: 14px 0;
   }}
   .stage-footer {{
     display: flex;
     align-items: center;
     justify-content: space-between;
     padding-top: 16px;
-    border-top: 2px dashed #D6D2CA;
+    border-top: 2.5px dashed #A1A1AA;
     font-family: 'JetBrains Mono', monospace;
-    font-size: 16px;
-    font-weight: 700;
-    color: #6B7280;
+    font-size: 21px;
+    font-weight: 800;
+    color: #18181B;
   }}
 
-  /* Subtitle Safe Zone y: 1335..1540 */
+  /* Subtitle Safe Zone y: 1330..1535 */
   .subtitle-box {{
     position: absolute;
-    top: 1335px;
-    left: 60px;
-    right: 85px;
-    min-height: 145px;
+    top: 1330px;
+    left: 56px;
+    right: 82px;
+    min-height: 155px;
     display: flex;
     align-items: center;
     justify-content: center;
     z-index: 15;
   }}
   .subtitle-pill {{
-    background: #2A2A2A;
+    background: #18181B;
     color: #FFFFFF;
-    border: 2.5px solid #9B59B6;
-    box-shadow: 6px 6px 0px #9B59B6;
-    border-radius: 16px;
-    padding: 20px 28px;
-    font-size: 32px;
-    font-weight: 700;
+    border: 3px solid #7C3AED;
+    box-shadow: 7px 7px 0px #6D28D9;
+    border-radius: 18px;
+    padding: 22px 30px;
+    font-size: 35px;
+    font-weight: 800;
     line-height: 1.32;
     text-align: center;
   }}
 
-  /* Skill-specific widgets */
+  /* High-contrast, phone-sized visual widgets */
   .phone-frame {{
-    width: 390px;
+    width: 520px;
     margin: 0 auto;
-    border: 3.5px solid #2A2A2A;
-    border-radius: 30px;
-    background: #FAF8F4;
-    padding: 22px;
-    box-shadow: 8px 8px 0px #E5E1D8;
+    border: 4px solid #18181B;
+    border-radius: 32px;
+    background: #F4F4F5;
+    padding: 26px;
+    box-shadow: 9px 9px 0px #D4D4D8;
   }}
   .phone-bar {{
-    height: 12px;
-    width: 90px;
+    height: 14px;
+    width: 110px;
     border-radius: 99px;
-    background: #D1D5DB;
-    margin: 0 auto 18px;
+    background: #A1A1AA;
+    margin: 0 auto 20px;
   }}
   .timer-readout {{
     font-family: 'JetBrains Mono', monospace;
-    font-size: 74px;
+    font-size: 88px;
     font-weight: 800;
-    color: #E74C3C;
+    color: #DC2626;
     text-align: center;
     font-variant-numeric: tabular-nums;
+    margin: 6px 0 14px;
   }}
   .meter-track {{
     width: 100%;
-    height: 30px;
-    border: 2.5px solid #2A2A2A;
-    border-radius: 10px;
+    height: 36px;
+    border: 3px solid #18181B;
+    border-radius: 12px;
     background: #FFFFFF;
-    padding: 3px;
+    padding: 4px;
     overflow: hidden;
   }}
   .meter-fill {{
     height: 100%;
-    border-radius: 5px;
-    background: #E74C3C;
+    border-radius: 6px;
+    background: #DC2626;
   }}
   .card-row {{
     display: flex;
     align-items: center;
-    gap: 16px;
-    padding: 20px 24px;
-    border-radius: 14px;
-    border: 2.5px solid #2A2A2A;
+    gap: 18px;
+    padding: 24px 26px;
+    border-radius: 16px;
+    border: 3px solid #18181B;
     background: #FAF8F4;
-    box-shadow: 5px 5px 0px #E5E1D8;
-    font-size: 25px;
-    font-weight: 700;
+    box-shadow: 6px 6px 0px #D4D4D8;
+    font-size: 29px;
+    font-weight: 800;
+    color: #18181B;
+    line-height: 1.28;
   }}
   .num-chip {{
-    width: 44px;
-    height: 44px;
-    border-radius: 10px;
-    border: 2px solid #2A2A2A;
-    background: #9B59B6;
+    min-width: 54px;
+    height: 50px;
+    padding: 0 12px;
+    border-radius: 12px;
+    border: 2.5px solid #18181B;
+    background: #6D28D9;
     color: #FFFFFF;
     font-family: 'JetBrains Mono', monospace;
-    font-size: 20px;
+    font-size: 22px;
     font-weight: 800;
     display: flex;
     align-items: center;
@@ -324,42 +323,45 @@ def _build_reel_html(packet: dict[str, Any], beat_timings: list[dict], total_dur
   }}
   .hand-note {{
     font-family: 'Caveat', 'Patrick Hand', cursive;
-    font-size: 38px;
+    font-size: 44px;
     font-weight: 700;
-    color: #9B59B6;
-    transform: rotate(-1.2deg);
+    color: #6D28D9;
+    transform: rotate(-1deg);
     text-align: center;
+    line-height: 1.15;
   }}
   .search-bar {{
-    border: 2.5px solid #2A2A2A;
-    border-radius: 14px;
-    background: #FAF8F4;
-    padding: 20px 24px;
+    border: 3px solid #18181B;
+    border-radius: 16px;
+    background: #FFFFFF;
+    box-shadow: 6px 6px 0px #D4D4D8;
+    padding: 24px 26px;
     font-family: 'JetBrains Mono', monospace;
-    font-size: 24px;
-    font-weight: 700;
+    font-size: 28px;
+    font-weight: 800;
+    color: #18181B;
     display: flex;
     align-items: center;
-    gap: 14px;
+    gap: 16px;
   }}
   .sticky-box {{
     position: relative;
-    padding: 36px 34px;
-    border: 3px solid #2A2A2A;
-    border-radius: 16px;
-    background: #FEF9E7;
-    box-shadow: 8px 8px 0px #F39C12;
+    padding: 40px 38px;
+    border: 3.5px solid #18181B;
+    border-radius: 18px;
+    background: #FEF9C3;
+    box-shadow: 9px 9px 0px #D97706;
     transform: rotate(-0.8deg);
   }}
   .tape {{
     position: absolute;
-    top: -15px;
+    top: -16px;
     left: 50%;
     transform: translateX(-50%);
-    width: 150px;
-    height: 28px;
-    background: rgba(243, 156, 18, 0.36);
-    border: 1.5px dashed rgba(42, 42, 42, 0.5);
+    width: 170px;
+    height: 30px;
+    background: rgba(217, 119, 6, 0.35);
+    border: 2px dashed rgba(24, 24, 27, 0.55);
     border-radius: 4px;
   }}
 </style>
@@ -389,7 +391,7 @@ def _build_reel_html(packet: dict[str, Any], beat_timings: list[dict], total_dur
 
       <div class="headline-wrap">
         <div class="on-screen-title" id="beat-title"></div>
-        <div class="hl-wipe" id="hl-wipe"></div>
+        <div class="title-bar" id="title-bar"></div>
       </div>
 
       <div class="visual-box" id="visual-stage"></div>
@@ -416,21 +418,21 @@ function escapeHtml(s) {{
 
 function renderVisual(beatIdx, p) {{
   const stage = document.getElementById("visual-stage");
-  const slideOpacity = Math.min(1, p * 4.5);
+  const slideOpacity = Math.min(1, 0.45 + p * 3.5);
 
   if (STYLE === "teardown") {{
     if (beatIdx === 0) {{
       const rot = Math.round(p * 720);
       stage.innerHTML = `
-        <div class="phone-frame" style="opacity:${{slideOpacity}};transform:translateY(${{(1-slideOpacity)*18}}px);">
+        <div class="phone-frame" style="opacity:${{slideOpacity}};">
           <div class="phone-bar"></div>
-          <div style="background:#FFFFFF;border:2px solid #2A2A2A;border-radius:16px;padding:34px 24px;text-align:center;">
-            <svg width="68" height="68" viewBox="0 0 64 64" style="transform:rotate(${{rot}}deg);margin-bottom:16px;">
-              <circle cx="32" cy="32" r="24" stroke="#E5E7EB" stroke-width="7" fill="none"/>
-              <path d="M32 8 A24 24 0 0 1 56 32" stroke="#9B59B6" stroke-width="7" stroke-linecap="round" fill="none"/>
+          <div style="background:#FFFFFF;border:3px solid #18181B;border-radius:18px;padding:42px 28px;text-align:center;">
+            <svg width="88" height="88" viewBox="0 0 64 64" style="transform:rotate(${{rot}}deg);margin-bottom:18px;">
+              <circle cx="32" cy="32" r="24" stroke="#E4E4E7" stroke-width="7" fill="none"/>
+              <path d="M32 8 A24 24 0 0 1 56 32" stroke="#6D28D9" stroke-width="7" stroke-linecap="round" fill="none"/>
             </svg>
-            <div style="font-size:24px;font-weight:800;color:#2A2A2A;">Loading on 4G...</div>
-            <div style="font-size:18px;color:#E74C3C;margin-top:8px;font-weight:700;">Ad Click Waiting</div>
+            <div style="font-size:32px;font-weight:800;color:#18181B;">Loading on 4G...</div>
+            <div style="font-size:24px;color:#DC2626;margin-top:10px;font-weight:800;">Paid Click Waiting</div>
           </div>
         </div>
         <div class="hand-note">Paid click wasted before screen opens</div>`;
@@ -438,122 +440,123 @@ function renderVisual(beatIdx, p) {{
     }}
     if (beatIdx === 1) {{
       const secs = (Math.min(1, p * 1.25) * 4.2).toFixed(1);
-      const pct = Math.min(92, Math.round(p * 105));
+      const pct = Math.min(92, Math.max(12, Math.round(p * 105)));
       stage.innerHTML = `
-        <div style="border:2.5px solid #2A2A2A;border-radius:18px;background:#FEF6F5;padding:30px;box-shadow:6px 6px 0px #FADBD8;">
-          <div style="font-family:'JetBrains Mono',monospace;font-size:16px;font-weight:800;color:#E74C3C;">4G MOBILE LOAD WATERFALL</div>
+        <div style="border:3px solid #18181B;border-radius:20px;background:#FEF2F2;padding:34px;box-shadow:8px 8px 0px #FCA5A5;">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:20px;font-weight:800;color:#B91C1C;">4G MOBILE LOAD WATERFALL</div>
           <div class="timer-readout">${{secs}}s</div>
           <div class="meter-track"><div class="meter-fill" style="width:${{pct}}%;"></div></div>
-          <div style="margin-top:16px;font-size:22px;font-weight:700;color:#2A2A2A;text-align:center;">Heavy images + unused scripts block the Buy button</div>
+          <div style="margin-top:20px;font-size:27px;font-weight:800;color:#18181B;text-align:center;line-height:1.3;">Heavy images + unused scripts block the Buy button</div>
         </div>
-        <div class="hand-note" style="color:#E74C3C;">Every extra second loses warm buyers</div>`;
+        <div class="hand-note" style="color:#DC2626;">Every extra second loses warm buyers</div>`;
       return;
     }}
     if (beatIdx === 2) {{
-      const s1 = p > 0.05 ? 1 : 0.2;
-      const s2 = p > 0.30 ? 1 : 0.2;
-      const s3 = p > 0.55 ? 1 : 0.2;
+      const c1 = p > 0.02;
+      const c2 = p > 0.28;
+      const c3 = p > 0.54;
       stage.innerHTML = `
-        <div class="card-row" style="opacity:${{s1}};"><span class="num-chip">01</span><span>Compress giant hero PNGs to WebP</span></div>
-        <div class="card-row" style="opacity:${{s2}};"><span class="num-chip">02</span><span>Defer blocking tracking scripts</span></div>
-        <div class="card-row" style="opacity:${{s3}};"><span class="num-chip">03</span><span>Show clear offer + CTA on screen 1</span></div>
-        <div class="hand-note" style="color:#1ABC9C;">Target: Under 1.0s clean mobile load</div>`;
+        <div class="card-row" style="opacity:${{c1 ? 1 : 0.65}};border-color:${{c1 ? "#6D28D9" : "#18181B"}};background:${{c1 ? "#F5F3FF" : "#FAF8F4"}};"><span class="num-chip">01</span><span>Compress giant hero PNGs to WebP</span></div>
+        <div class="card-row" style="opacity:${{c2 ? 1 : 0.65}};border-color:${{c2 ? "#6D28D9" : "#18181B"}};background:${{c2 ? "#F5F3FF" : "#FAF8F4"}};"><span class="num-chip">02</span><span>Defer blocking tracking scripts</span></div>
+        <div class="card-row" style="opacity:${{c3 ? 1 : 0.65}};border-color:${{c3 ? "#6D28D9" : "#18181B"}};background:${{c3 ? "#F5F3FF" : "#FAF8F4"}};"><span class="num-chip">03</span><span>Show clear offer + CTA on screen 1</span></div>
+        <div class="hand-note" style="color:#059669;">Target: Under 1.0s clean mobile load</div>`;
       return;
     }}
   }} else if (STYLE === "ai_search") {{
     if (beatIdx === 0) {{
       const query = "Best web & SEO studio near me...";
-      const chars = Math.max(4, Math.floor(query.length * Math.min(1, p * 1.4)));
+      const chars = Math.max(5, Math.floor(query.length * Math.min(1, p * 1.4)));
       stage.innerHTML = `
         <div class="search-bar">
-          <span style="color:#9B59B6;font-size:28px;">Q</span>
+          <span style="color:#6D28D9;font-size:34px;font-weight:900;">Q</span>
           <span>${{escapeHtml(query.slice(0, chars))}}|</span>
         </div>
-        <div style="border:2.5px solid #2A2A2A;border-radius:16px;background:#F3EAF8;padding:28px;opacity:${{slideOpacity}};">
-          <div style="font-family:'JetBrains Mono',monospace;font-size:15px;font-weight:800;color:#9B59B6;">GOOGLE AI + CHATGPT DISCOVERY</div>
-          <div style="font-size:26px;font-weight:800;margin-top:10px;">Buyers ask AI before clicking 10 links.</div>
+        <div style="border:3px solid #18181B;border-radius:18px;background:#EDE9FE;padding:34px;box-shadow:7px 7px 0px #6D28D9;">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:19px;font-weight:800;color:#5B21B6;">GOOGLE AI + CHATGPT DISCOVERY</div>
+          <div style="font-size:31px;font-weight:800;margin-top:12px;color:#18181B;line-height:1.28;">Buyers ask AI before clicking 10 links.</div>
         </div>
         <div class="hand-note">SEO alone isn't enough in 2026</div>`;
       return;
     }}
     if (beatIdx === 1) {{
+      const c2 = p > 0.30;
       stage.innerHTML = `
-        <div class="card-row" style="background:#FEF6F5;border-color:#E74C3C;opacity:${{slideOpacity}};">
-          <span style="color:#E74C3C;font-weight:900;">✕</span>
+        <div class="card-row" style="background:#FEF2F2;border-color:#DC2626;">
+          <span style="color:#DC2626;font-weight:900;font-size:32px;">✕</span>
           <span>Vague slogans & keyword stuffing -> Skipped by AI</span>
         </div>
-        <div class="card-row" style="background:#F1FBF8;border-color:#1ABC9C;opacity:${{p > 0.35 ? 1 : 0.25}};">
-          <span style="color:#1ABC9C;font-weight:900;">✓</span>
+        <div class="card-row" style="background:#ECFDF5;border-color:#059669;opacity:${{c2 ? 1 : 0.65}};">
+          <span style="color:#059669;font-weight:900;font-size:32px;">✓</span>
           <span>Direct Q&A answers + real proof -> Cited cleanly</span>
         </div>
-        <div class="hand-note" style="color:#E74C3C;">Clarity beats long fluff</div>`;
+        <div class="hand-note" style="color:#DC2626;">Clarity beats long fluff</div>`;
       return;
     }}
     if (beatIdx === 2) {{
-      const s1 = p > 0.05 ? 1 : 0.2;
-      const s2 = p > 0.30 ? 1 : 0.2;
-      const s3 = p > 0.55 ? 1 : 0.2;
+      const c1 = p > 0.02;
+      const c2 = p > 0.28;
+      const c3 = p > 0.54;
       stage.innerHTML = `
-        <div class="card-row" style="opacity:${{s1}};"><span class="num-chip">SEO</span><span>Clean headings + local Google profile</span></div>
-        <div class="card-row" style="opacity:${{s2}};"><span class="num-chip">AEO</span><span>40-word answer-first FAQ blocks</span></div>
-        <div class="card-row" style="opacity:${{s3}};"><span class="num-chip">GEO</span><span>Schema markup + llms.txt trust facts</span></div>`;
+        <div class="card-row" style="opacity:${{c1 ? 1 : 0.65}};background:${{c1 ? "#F5F3FF" : "#FAF8F4"}};"><span class="num-chip">SEO</span><span>Clean headings + local Google profile</span></div>
+        <div class="card-row" style="opacity:${{c2 ? 1 : 0.65}};background:${{c2 ? "#F5F3FF" : "#FAF8F4"}};"><span class="num-chip">AEO</span><span>40-word answer-first FAQ blocks</span></div>
+        <div class="card-row" style="opacity:${{c3 ? 1 : 0.65}};background:${{c3 ? "#F5F3FF" : "#FAF8F4"}};"><span class="num-chip">GEO</span><span>Schema markup + llms.txt trust facts</span></div>`;
       return;
     }}
   }} else {{
-    /* whiteboard */
     const drawOff = Math.round(320 * (1 - Math.min(1, p * 1.6)));
     if (beatIdx === 0) {{
       stage.innerHTML = `
-        <div class="sticky-box" style="opacity:${{slideOpacity}};">
+        <div class="sticky-box">
           <div class="tape"></div>
-          <div style="font-family:'Caveat',cursive;font-size:46px;font-weight:700;line-height:1.15;">
+          <div style="font-family:'Caveat',cursive;font-size:52px;font-weight:700;line-height:1.15;color:#18181B;">
             "${{escapeHtml(BEATS[0].subtitle_tanglish)}}"
           </div>
         </div>
-        <svg width="340" height="24" viewBox="0 0 340 24" style="margin:0 auto;">
-          <path d="M8 14 Q170 4 332 14" stroke="#9B59B6" stroke-width="6" stroke-linecap="round" fill="none" stroke-dasharray="320" stroke-dashoffset="${{drawOff}}"/>
+        <svg width="360" height="24" viewBox="0 0 360 24" style="margin:0 auto;">
+          <path d="M8 14 Q180 4 352 14" stroke="#6D28D9" stroke-width="7" stroke-linecap="round" fill="none" stroke-dasharray="340" stroke-dashoffset="${{drawOff}}"/>
         </svg>
         <div class="hand-note">Quick reality check for founders</div>`;
       return;
     }}
     if (beatIdx === 1) {{
+      const c2 = p > 0.30;
       stage.innerHTML = `
-        <div class="card-row" style="background:#FEF6F5;border-color:#E74C3C;">
-          <span style="color:#E74C3C;font-weight:900;">✕</span>
+        <div class="card-row" style="background:#FEF2F2;border-color:#DC2626;">
+          <span style="color:#DC2626;font-weight:900;font-size:32px;">✕</span>
           <span>No domain ownership or slow template code</span>
         </div>
-        <div class="card-row" style="background:#FEF6F5;border-color:#E74C3C;opacity:${{p > 0.35 ? 1 : 0.25}};">
-          <span style="color:#E74C3C;font-weight:900;">✕</span>
+        <div class="card-row" style="background:#FEF2F2;border-color:#DC2626;opacity:${{c2 ? 1 : 0.65}};">
+          <span style="color:#DC2626;font-weight:900;font-size:32px;">✕</span>
           <span>Zero analytics or search visibility setup</span>
         </div>
-        <div class="hand-note" style="color:#E74C3C;">Cheap upfront often costs 2x to rebuild</div>`;
+        <div class="hand-note" style="color:#DC2626;">Cheap upfront often costs 2x to rebuild</div>`;
       return;
     }}
     if (beatIdx === 2) {{
-      const s1 = p > 0.05 ? 1 : 0.2;
-      const s2 = p > 0.30 ? 1 : 0.2;
-      const s3 = p > 0.55 ? 1 : 0.2;
+      const c1 = p > 0.02;
+      const c2 = p > 0.28;
+      const c3 = p > 0.54;
       stage.innerHTML = `
-        <div class="card-row" style="background:#F1FBF8;opacity:${{s1}};"><span class="num-chip" style="background:#1ABC9C;">✓</span><span>Verify domain & source access upfront</span></div>
-        <div class="card-row" style="background:#F1FBF8;opacity:${{s2}};"><span class="num-chip" style="background:#1ABC9C;">✓</span><span>Demand clean 4G mobile load speed</span></div>
-        <div class="card-row" style="background:#F1FBF8;opacity:${{s3}};"><span class="num-chip" style="background:#1ABC9C;">✓</span><span>Build SEO + AEO + GEO from day one</span></div>`;
+        <div class="card-row" style="background:#ECFDF5;border-color:#059669;opacity:${{c1 ? 1 : 0.65}};"><span class="num-chip" style="background:#059669;">✓</span><span>Verify domain & source access upfront</span></div>
+        <div class="card-row" style="background:#ECFDF5;border-color:#059669;opacity:${{c2 ? 1 : 0.65}};"><span class="num-chip" style="background:#059669;">✓</span><span>Demand clean 4G mobile load speed</span></div>
+        <div class="card-row" style="background:#ECFDF5;border-color:#059669;opacity:${{c3 ? 1 : 0.65}};"><span class="num-chip" style="background:#059669;">✓</span><span>Build SEO + AEO + GEO from day one</span></div>`;
       return;
     }}
   }}
 
-  /* Shared Beat 3 (index 3) CTA Lockup across all 3 skills */
-  const curX = Math.round(70 + Math.min(1, p * 1.4) * 260);
-  const curY = Math.round(140 - Math.min(1, p * 1.4) * 80);
+  /* Shared Beat 3 (index 3) CTA Lockup — cursor points cleanly at bottom-right corner */
+  const curRight = Math.round(48 - Math.min(1, p * 1.4) * 56);
+  const curBot = Math.round(-28 + Math.min(1, p * 1.4) * 18);
   stage.innerHTML = `
-    <div style="position:relative;border:3px solid #2A2A2A;border-radius:18px;background:#F3EAF8;padding:38px 34px;box-shadow:8px 8px 0px #9B59B6;text-align:center;">
-      <div style="font-family:'JetBrains Mono',monospace;font-size:17px;font-weight:800;color:#9B59B6;">NEXT STEP</div>
-      <div style="font-size:38px;font-weight:800;margin:14px 0;color:#2A2A2A;">Free Website & SEO Review</div>
-      <div style="display:inline-block;margin-top:8px;padding:16px 32px;background:#9B59B6;color:#FFFFFF;border:2.5px solid #2A2A2A;border-radius:12px;font-size:24px;font-weight:800;">
+    <div style="border:3px solid #18181B;border-radius:20px;background:#EDE9FE;padding:44px 36px;box-shadow:9px 9px 0px #6D28D9;text-align:center;">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:21px;font-weight:800;color:#5B21B6;">NEXT STEP</div>
+      <div style="font-size:44px;font-weight:800;margin:14px 0 22px;color:#18181B;line-height:1.18;">Free Website & SEO Review</div>
+      <div style="position:relative;display:inline-block;padding:20px 38px;background:#6D28D9;color:#FFFFFF;border:3px solid #18181B;border-radius:14px;font-size:28px;font-weight:800;box-shadow:4px 4px 0px #18181B;">
         DM "AUDIT" or Link in Bio
+        <svg width="40" height="40" viewBox="0 0 24 24" style="position:absolute;right:${{curRight}}px;bottom:${{curBot}}px;">
+          <path d="M4 2 L20 11 L12 13 L10 21 Z" fill="#FFFFFF" stroke="#18181B" stroke-width="2.2"/>
+        </svg>
       </div>
-      <svg width="36" height="36" viewBox="0 0 24 24" style="position:absolute;left:${{curX}}px;bottom:${{curY}}px;">
-        <path d="M4 2 L20 11 L12 13 L10 21 Z" fill="#FFFFFF" stroke="#2A2A2A" stroke-width="2"/>
-      </svg>
     </div>
     <div class="hand-note">Save this Reel & share with a Tamil business owner</div>`;
 }}
@@ -571,7 +574,7 @@ window.DirectorTimeline = {{
     const p = Math.max(0, Math.min(1, (t - b.start) / Math.max(0.1, b.duration)));
     document.getElementById("global-progress").style.width = `${{Math.min(100, (t / TOTAL_DUR) * 100).toFixed(1)}}%`;
     document.getElementById("beat-title").textContent = b.on_screen_text;
-    document.getElementById("hl-wipe").style.width = `${{Math.min(100, Math.round(p * 180))}}%`;
+    document.getElementById("title-bar").style.width = `${{Math.min(260, Math.max(60, Math.round(p * 320)))}}px`;
     document.getElementById("sub-text").textContent = b.subtitle_tanglish;
     document.getElementById("metric-badge").textContent = b.metric_badge || b.label;
     document.getElementById("beat-counter").textContent = `0${{activeIdx + 1}} / 0${{BEATS.length}}`;
@@ -594,8 +597,7 @@ def render_reel_video(
 ) -> tuple[str, str]:
     """
     Renders 1080x1920 Reel via Playwright DirectorTimeline -> FFmpeg MP4 + audio track.
-    Also saves a cover/preview frame (cover.png) for quick visual QA.
-    Returns (mp4_path, cover_png_path).
+    Also saves a cover/preview frame (reel_cover.png) for quick visual QA.
     """
     os.makedirs(out_dir, exist_ok=True)
     total_dur = max(2.5, beat_timings[-1]["end"])
@@ -648,7 +650,6 @@ def render_reel_video(
         page = browser.new_page(viewport={"width": 1080, "height": 1920}, device_scale_factor=1)
         page.set_content(html_str, wait_until="load")
 
-        # Save beat 1 cover preview frame
         page.evaluate("window.DirectorTimeline.setTime(0.9)")
         page.screenshot(path=cover_path)
 

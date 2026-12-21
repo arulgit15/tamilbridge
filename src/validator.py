@@ -53,6 +53,11 @@ BANNED_FAKE_CLAIMS = [
     "aura & co",
     "finpulse",
     "payease",
+    "ostaaroon",
+    "ostaaaroon",
+    "ostroon",
+    "astrune",
+    "austrun",
 ]
 
 

@@ -49,7 +49,7 @@ def _base_card_css(font_css: str) -> str:
     height: 1350px;
     overflow: hidden;
     background: #FAF8F4;
-    color: #2A2A2A;
+    color: #18181B;
     font-family: 'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   }}
   .canvas {{
@@ -58,17 +58,17 @@ def _base_card_css(font_css: str) -> str:
     height: 1350px;
     padding: 50px 54px;
     background:
-      radial-gradient(ellipse 65% 45% at 12% 10%, rgba(155, 89, 182, 0.13) 0%, transparent 70%),
-      radial-gradient(ellipse 55% 45% at 90% 88%, rgba(155, 89, 182, 0.09) 0%, transparent 70%),
+      radial-gradient(ellipse 65% 45% at 12% 10%, rgba(109, 40, 217, 0.13) 0%, transparent 70%),
+      radial-gradient(ellipse 55% 45% at 90% 88%, rgba(124, 58, 237, 0.09) 0%, transparent 70%),
       #FAF8F4;
   }}
   .dots {{
     position: absolute;
     inset: 0;
     background-image:
-      linear-gradient(to right, rgba(155, 89, 182, 0.045) 1px, transparent 1px),
-      linear-gradient(to bottom, rgba(155, 89, 182, 0.045) 1px, transparent 1px),
-      radial-gradient(rgba(107, 114, 128, 0.24) 1.3px, transparent 1.3px);
+      linear-gradient(to right, rgba(109, 40, 217, 0.05) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(109, 40, 217, 0.05) 1px, transparent 1px),
+      radial-gradient(rgba(55, 65, 81, 0.24) 1.4px, transparent 1.4px);
     background-size: 120px 120px, 120px 120px, 24px 24px;
   }}
   .frame {{
@@ -77,9 +77,9 @@ def _base_card_css(font_css: str) -> str:
     width: 100%;
     height: 100%;
     background: #FFFFFF;
-    border: 2.5px solid #2A2A2A;
+    border: 3px solid #18181B;
     border-radius: 18px;
-    box-shadow: 10px 10px 0px #D6D2CA;
+    box-shadow: 10px 10px 0px #D4D4D8;
     padding: 44px 48px;
     display: flex;
     flex-direction: column;
@@ -90,20 +90,20 @@ def _base_card_css(font_css: str) -> str:
     align-items: center;
     justify-content: space-between;
     padding-bottom: 18px;
-    border-bottom: 2px dashed #D6D2CA;
+    border-bottom: 2.5px dashed #A1A1AA;
   }}
   .brand {{ display: flex; align-items: center; gap: 14px; }}
-  .brand-name {{ font-size: 24px; font-weight: 800; color: #2A2A2A; }}
-  .brand-sub {{ font-family: 'JetBrains Mono', monospace; font-size: 12.5px; font-weight: 700; color: #6B7280; text-transform: uppercase; }}
+  .brand-name {{ font-size: 26px; font-weight: 800; color: #18181B; }}
+  .brand-sub {{ font-family: 'JetBrains Mono', monospace; font-size: 15px; font-weight: 800; color: #374151; text-transform: uppercase; }}
   .pill {{
     font-family: 'JetBrains Mono', monospace;
-    font-size: 16px;
+    font-size: 18px;
     font-weight: 800;
-    padding: 9px 18px;
+    padding: 10px 18px;
     border-radius: 10px;
-    border: 2px solid #2A2A2A;
-    background: #F3EAF8;
-    color: #9B59B6;
+    border: 2.5px solid #18181B;
+    background: #EDE9FE;
+    color: #5B21B6;
   }}
   .content {{
     flex: 1;
@@ -116,46 +116,47 @@ def _base_card_css(font_css: str) -> str:
   .eyebrow {{
     align-self: flex-start;
     font-family: 'JetBrains Mono', monospace;
-    font-size: 15px;
+    font-size: 17px;
     font-weight: 800;
-    padding: 8px 16px;
+    padding: 9px 16px;
     border-radius: 8px;
-    border: 2px dashed #9B59B6;
-    color: #9B59B6;
-    background: #FAF8F4;
+    border: 2px solid #7C3AED;
+    color: #5B21B6;
+    background: #EDE9FE;
     text-transform: uppercase;
   }}
   .headline {{
-    font-size: 50px;
+    font-size: 52px;
     font-weight: 800;
     line-height: 1.15;
     letter-spacing: -1px;
-    color: #2A2A2A;
+    color: #18181B;
   }}
   .body-txt {{
-    font-size: 26px;
-    font-weight: 500;
-    line-height: 1.44;
-    color: #4B5563;
+    font-size: 27px;
+    font-weight: 600;
+    line-height: 1.42;
+    color: #374151;
   }}
   .pt-card {{
     display: flex;
     align-items: center;
     gap: 16px;
-    padding: 20px 24px;
+    padding: 22px 24px;
     border-radius: 12px;
-    border: 2px solid #2A2A2A;
+    border: 2.5px solid #18181B;
     background: #FAF8F4;
-    box-shadow: 5px 5px 0px #E5E1D8;
-    font-size: 23px;
-    font-weight: 600;
-    line-height: 1.34;
+    box-shadow: 5px 5px 0px #D4D4D8;
+    font-size: 25px;
+    font-weight: 700;
+    color: #18181B;
+    line-height: 1.32;
   }}
   .hand-note {{
     font-family: 'Caveat', 'Patrick Hand', cursive;
-    font-size: 36px;
+    font-size: 40px;
     font-weight: 700;
-    color: #9B59B6;
+    color: #6D28D9;
     transform: rotate(-1deg);
   }}
   .footer {{
@@ -163,11 +164,11 @@ def _base_card_css(font_css: str) -> str:
     align-items: center;
     justify-content: space-between;
     padding-top: 18px;
-    border-top: 2px dashed #D6D2CA;
+    border-top: 2.5px dashed #A1A1AA;
     font-family: 'JetBrains Mono', monospace;
-    font-size: 15.5px;
-    font-weight: 700;
-    color: #5A626A;
+    font-size: 18px;
+    font-weight: 800;
+    color: #18181B;
   }}
 """
 

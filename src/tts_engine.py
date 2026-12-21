@@ -52,7 +52,7 @@ def _synth_gemini_tts(text: str, out_wav: str) -> bool:
     for model in GEMINI_TTS_MODELS:
         url = f"{GEMINI_API_BASE}/{model}:generateContent?key={api_key}"
         payload = {
-            "contents": [{"parts": [{"text": f"Speak naturally and clearly like a friendly modern tech founder: {text}"}]}],
+            "contents": [{"parts": [{"text": text}]}],
             "generationConfig": {
                 "responseModalities": ["AUDIO"],
                 "speechConfig": {
@@ -165,7 +165,19 @@ def synthesize_reel_audio(beats: list[dict], out_dir: str) -> tuple[str, list[di
         if ok_gem:
             used_engine = "gemini-tts"
             subprocess.run(
-                ["ffmpeg", "-y", "-i", raw_wav, "-ar", "44100", "-ac", "1", norm_wav],
+                [
+                    "ffmpeg",
+                    "-y",
+                    "-i",
+                    raw_wav,
+                    "-af",
+                    "silenceremove=start_periods=1:start_duration=0:start_threshold=-42dB:stop_periods=-1:stop_duration=0.06:stop_threshold=-42dB",
+                    "-ar",
+                    "44100",
+                    "-ac",
+                    "1",
+                    norm_wav,
+                ],
                 capture_output=True,
                 check=True,
             )
@@ -241,6 +253,17 @@ def synthesize_reel_audio(beats: list[dict], out_dir: str) -> tuple[str, list[di
         check=True,
     )
 
+    # Gentle tempo trim only if Gemini TTS still runs past 33s
+    tempo_filter = ""
+    if cursor > 33.0:
+        tempo = min(1.18, round(cursor / 29.0, 3))
+        tempo_filter = f"atempo={tempo},"
+        cursor = round(cursor / tempo, 3)
+        for bt in beat_timings:
+            bt["start"] = round(bt["start"] / tempo, 3)
+            bt["end"] = round(bt["end"] / tempo, 3)
+            bt["duration"] = round(bt["end"] - bt["start"], 3)
+
     if len(beat_timings) >= 2:
         inputs = ["-i", merged_wav]
         filter_parts = []
@@ -251,7 +274,7 @@ def synthesize_reel_audio(beats: list[dict], out_dir: str) -> tuple[str, list[di
             lbl = f"[p{k}]"
             filter_parts.append(f"[{k}:a]adelay={delay_ms}|{delay_ms}{lbl}")
             mix_labels.append(lbl)
-        filter_complex = ";".join(filter_parts) + f";{''.join(mix_labels)}amix=inputs={len(mix_labels)}:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[aout]"
+        filter_complex = ";".join(filter_parts) + f";{''.join(mix_labels)}amix=inputs={len(mix_labels)}:normalize=0,{tempo_filter}loudnorm=I=-14:TP=-1.5:LRA=11[aout]"
         subprocess.run(
             ["ffmpeg", "-y", *inputs, "-filter_complex", filter_complex, "-map", "[aout]", "-c:a", "libmp3lame", "-b:a", "192k", mastered_mp3],
             capture_output=True,
@@ -259,7 +282,7 @@ def synthesize_reel_audio(beats: list[dict], out_dir: str) -> tuple[str, list[di
         )
     else:
         subprocess.run(
-            ["ffmpeg", "-y", "-i", merged_wav, "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:a", "libmp3lame", "-b:a", "192k", mastered_mp3],
+            ["ffmpeg", "-y", "-i", merged_wav, "-af", f"{tempo_filter}loudnorm=I=-14:TP=-1.5:LRA=11", "-c:a", "libmp3lame", "-b:a", "192k", mastered_mp3],
             capture_output=True,
             check=True,
         )
