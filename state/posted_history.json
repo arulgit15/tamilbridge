@@ -9,5 +9,16 @@
     "status": "published",
     "ig_post_url": "https://www.instagram.com/reel/18118926539135692/",
     "fb_post_url": ""
+  },
+  {
+    "date": "2026-12-23",
+    "id": "OS-REEL-AI-01",
+    "category_num": 7,
+    "format": "reel",
+    "reel_style": "ai_search",
+    "hook": "Keywords mattum potta ChatGPT unga brand-a recommend pannuma?",
+    "status": "published",
+    "ig_post_url": "https://www.instagram.com/reel/17986393623132052/",
+    "fb_post_url": ""
   }
 ]
