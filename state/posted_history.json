@@ -20,5 +20,16 @@
     "status": "published",
     "ig_post_url": "https://www.instagram.com/reel/17986393623132052/",
     "fb_post_url": ""
+  },
+  {
+    "date": "2026-12-24",
+    "id": "OS-SINGLE-VIZHI-01",
+    "category_num": 12,
+    "format": "single_image",
+    "reel_style": "",
+    "hook": "Verified Ostrune Case Study: VizhiTn Civic News Portal",
+    "status": "published",
+    "ig_post_url": "https://www.instagram.com/p/18111646885984724/",
+    "fb_post_url": ""
   }
 ]
