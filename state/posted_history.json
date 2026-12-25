@@ -42,5 +42,16 @@
     "status": "published",
     "ig_post_url": "https://www.instagram.com/reel/18032981372875687/",
     "fb_post_url": ""
+  },
+  {
+    "date": "2026-12-26",
+    "id": "OS-CAR-SEO-01",
+    "category_num": 6,
+    "format": "carousel",
+    "reel_style": "",
+    "hook": "SEO vs AEO vs GEO: Why 2026 search needs all three",
+    "status": "published",
+    "ig_post_url": "https://www.instagram.com/p/18097477679694817/",
+    "fb_post_url": ""
   }
 ]
