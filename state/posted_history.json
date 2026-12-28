@@ -64,5 +64,16 @@
     "status": "published",
     "ig_post_url": "https://www.instagram.com/p/18141916198657146/",
     "fb_post_url": ""
+  },
+  {
+    "date": "2026-12-29",
+    "id": "OS-CAR-ECOM-01",
+    "category_num": 3,
+    "format": "carousel",
+    "reel_style": "",
+    "hook": "Instagram DM Orders vs Dedicated E-Commerce Store",
+    "status": "published",
+    "ig_post_url": "https://www.instagram.com/p/18137728003795167/",
+    "fb_post_url": ""
   }
 ]
