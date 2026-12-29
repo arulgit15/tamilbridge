@@ -75,5 +75,16 @@
     "status": "published",
     "ig_post_url": "https://www.instagram.com/p/18137728003795167/",
     "fb_post_url": ""
+  },
+  {
+    "date": "2026-12-30",
+    "id": "OS-REEL-SEO-02",
+    "category_num": 5,
+    "format": "reel",
+    "reel_style": "ai_search",
+    "hook": "Google-la 'near me' search panna unga shop ஏன் varala?",
+    "status": "published",
+    "ig_post_url": "https://www.instagram.com/reel/18183554353390074/",
+    "fb_post_url": ""
   }
 ]
