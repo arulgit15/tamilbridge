@@ -86,5 +86,16 @@
     "status": "published",
     "ig_post_url": "https://www.instagram.com/reel/18183554353390074/",
     "fb_post_url": ""
+  },
+  {
+    "date": "2026-12-31",
+    "id": "OS-SINGLE-YCP-01",
+    "category_num": 12,
+    "format": "single_image",
+    "reel_style": "",
+    "hook": "Verified Ostrune Case Study: Yourchoiceproperties Booking Engine",
+    "status": "published",
+    "ig_post_url": "https://www.instagram.com/p/18098851610275337/",
+    "fb_post_url": ""
   }
 ]
