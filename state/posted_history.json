@@ -108,5 +108,16 @@
     "status": "published",
     "ig_post_url": "https://www.instagram.com/reel/18045208091903729/",
     "fb_post_url": ""
+  },
+  {
+    "date": "2027-01-02",
+    "id": "OS-CAR-WEB-01",
+    "category_num": 1,
+    "format": "carousel",
+    "reel_style": "",
+    "hook": "How to Choose: Custom Website vs Shopify vs WordPress",
+    "status": "published",
+    "ig_post_url": "https://www.instagram.com/p/17984631849144239/",
+    "fb_post_url": ""
   }
 ]
